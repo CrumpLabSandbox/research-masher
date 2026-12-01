@@ -1,5 +1,58 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>research-masher</title></head>
-<body><h1>research-masher</h1><p>Coming soon.</p></body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Masher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,800;1,9..144,500&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="scene"></canvas>
+
+<div id="intro">
+  <div class="intro-inner">
+    <div class="eyebrow">Research Masher</div>
+    <h1 id="intro-name">Loading specimens…</h1>
+    <p id="intro-blurb"></p>
+    <div id="intro-topics" class="chips"></div>
+    <button id="enter" disabled>Enter the masher</button>
+    <p class="hint">Sound on. Drag to orbit, scroll to zoom, WASD / QE to fly, click anything that glows.</p>
+  </div>
+</div>
+
+<header id="hud">
+  <div class="brand">
+    <span class="eyebrow">Research Masher</span>
+    <span id="creature-name"></span>
+  </div>
+  <select id="run-select" aria-label="Choose a research run"></select>
+</header>
+
+<nav id="legend" aria-label="Topics"></nav>
+
+<aside id="card" hidden>
+  <button class="close" id="card-close" aria-label="Close">×</button>
+  <div id="card-body"></div>
+</aside>
+
+<div id="tooltip" hidden></div>
+
+<footer id="keys">
+  <button data-act="discover" title="Space">⟡ Discover</button>
+  <button data-act="tour" title="T">▶ Tour</button>
+  <button data-act="home" title="R">⌂ Home</button>
+  <button data-act="mute" title="M">♪ Sound</button>
+  <button data-act="credits">Credits</button>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
 </html>

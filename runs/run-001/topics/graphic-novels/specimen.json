@@ -1,0 +1,727 @@
+{
+  "topic": "Graphic novels",
+  "slug": "graphic-novels",
+  "tagline": "Stories chopped into boxes, glued together by the white gutter your brain fills in, printed in four inks and a fog of dots.",
+  "summary": "Graphic novels grew out of a long tangle: Mesoamerican speech scrolls, a Genevan schoolteacher's pen-on-litho-paper picture stories that Goethe pushed into print, a Glasgow magazine of 1825, and the Sunday colour supplements of 1890s New York where the Yellow Kid wore his dialogue on his nightshirt and Little Nemo fell out of bed every week.\n\nIn between came wordless woodcut novels from Masereel and Lynd Ward, Hokusai's 'brush gone wild' sketchbooks, the Comics Code's war on werewolves, and the long-form books - Eisner's tenement at 55 Dropsie Avenue, Spiegelman's mice and cats - that made 'graphic novel' a shelf category. Japan built an industry on it: one weekly magazine once sold 6.53 million copies a week, and one manga artist drew 150,000 pages.\n\nUnder all of it is a physical craft: CMYK process inks, Ben-Day dots at the same size everywhere, 85-line newsprint screens, hand lettering (which accidentally gave the world Comic Sans), and sound words for things that make no sound at all.",
+  "style": {
+    "palette": [
+      "#111111",
+      "#00AEEF",
+      "#EC008C",
+      "#FFF200",
+      "#F3E9C6",
+      "#E8262B",
+      "#FFFFFF"
+    ],
+    "materials": [
+      "newsprint",
+      "India ink",
+      "woodblock",
+      "lithographic stone",
+      "rice paper",
+      "acetate dot screen"
+    ],
+    "textures": [
+      "Ben-Day dots",
+      "halftone rosette",
+      "cross-hatching",
+      "woodgrain gouge",
+      "off-register colour",
+      "yellowed pulp fibres"
+    ],
+    "motion": "snap",
+    "motionNotes": "jumps panel to panel with no in-between frames; parts hold still, then cut instantly to the next pose, like reading across a gutter",
+    "primitive": "panel",
+    "geometryNotes": "flat rectangular panels hinged by white gutters, stacked in grids that fan out like a page spread; speech-balloon blobs with pointed tails sprout off edges; burst-shaped sound-effect stars",
+    "speed": 0.55,
+    "roughness": 0.45,
+    "glow": 0.2,
+    "density": 0.7,
+    "sound": {
+      "character": "crisp page turns, scratching dip pens, and punchy onomatopoeia hits (BAM, KRAK) on a hard rhythm",
+      "baseFreqHz": 330,
+      "waveform": "square",
+      "noise": 0.45,
+      "rhythm": "pulsing",
+      "tempoBpm": 104
+    },
+    "keywords": [
+      "gutter",
+      "panel",
+      "speech balloon",
+      "Ben-Day",
+      "halftone",
+      "CMYK",
+      "newsprint",
+      "woodcut",
+      "grawlix",
+      "onomatopoeia",
+      "ligne claire",
+      "inking",
+      "splash page",
+      "shiin",
+      "closure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "graphic-novels-01",
+      "kind": "timeline",
+      "title": "Goethe talked him into it",
+      "text": "In 1831 Goethe persuaded the Genevan schoolmaster Rodolphe Töpffer to publish his comic picture stories. Goethe died before seeing any of them in print.",
+      "year": 1831,
+      "source": {
+        "title": "Wikipedia: Rodolphe Töpffer",
+        "url": "https://en.wikipedia.org/wiki/Rodolphe_T%C3%B6pffer"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "graphic-novels-02",
+      "kind": "object",
+      "title": "Mr. Vieux Bois becomes Obadiah Oldbuck",
+      "text": "Töpffer's Histoire de Mr. Vieux Bois resurfaced on 14 September 1842 as 'The Adventures of Obadiah Oldbuck', a supplement to the New York paper Brother Jonathan - often called the first American comic book.",
+      "year": 1842,
+      "source": {
+        "title": "Wikipedia: Rodolphe Töpffer",
+        "url": "https://en.wikipedia.org/wiki/Rodolphe_T%C3%B6pffer"
+      },
+      "weirdness": 0.7,
+      "image": "img/vieux-bois.jpg"
+    },
+    {
+      "id": "graphic-novels-03",
+      "kind": "word",
+      "title": "Autography",
+      "text": "Töpffer drew with a pen straight onto specially prepared paper, a variant of lithography he called autography - looser and faster than engraving, and the reason his line wobbles so freely.",
+      "source": {
+        "title": "Wikipedia: Rodolphe Töpffer",
+        "url": "https://en.wikipedia.org/wiki/Rodolphe_T%C3%B6pffer"
+      },
+      "weirdness": 0.5,
+      "image": "img/topffer-page.jpg"
+    },
+    {
+      "id": "graphic-novels-04",
+      "kind": "oddity",
+      "title": "A lost sketch nearly starts a world war",
+      "text": "In Töpffer's Monsieur Pencil (created 1831, published 1840), an artist's sketch blows away in the wind and the resulting chain of events almost triggers a global war.",
+      "year": 1840,
+      "source": {
+        "title": "Wikipedia: Rodolphe Töpffer",
+        "url": "https://en.wikipedia.org/wiki/Rodolphe_T%C3%B6pffer"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "graphic-novels-05",
+      "kind": "timeline",
+      "title": "The first comics magazine (and 'To be continued')",
+      "text": "The Glasgow Looking Glass, printed by lithographer John Watson with strips by William Heath, ran fortnightly from 11 June 1825 and is credited with early speech balloons - and is said to have coined 'To be continued'.",
+      "year": 1825,
+      "source": {
+        "title": "Wikipedia: The Glasgow Looking Glass",
+        "url": "https://en.wikipedia.org/wiki/The_Glasgow_Looking_Glass"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "graphic-novels-06",
+      "kind": "timeline",
+      "title": "Speech scrolls, 600-900 CE",
+      "text": "Mesoamerican art used a wispy 'speech scroll' curling from a speaker's mouth centuries before European banderoles and modern word balloons.",
+      "year": 600,
+      "source": {
+        "title": "Wikipedia: Speech balloon",
+        "url": "https://en.wikipedia.org/wiki/Speech_balloon"
+      },
+      "weirdness": 0.6,
+      "image": "img/tepantitla-speech-scroll.jpg"
+    },
+    {
+      "id": "graphic-novels-07",
+      "kind": "oddity",
+      "title": "A thought bubble that confused an army",
+      "text": "During the Gulf War an American leaflet that used a thought bubble confused Iraqi soldiers who had never met the convention.",
+      "year": 1991,
+      "source": {
+        "title": "Wikipedia: Speech balloon",
+        "url": "https://en.wikipedia.org/wiki/Speech_balloon"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "graphic-novels-08",
+      "kind": "oddity",
+      "title": "Snot bubbles vs. Zzz",
+      "text": "American comics draw a snore as 'Z's; Japanese manga shows sleep as a big inflating snot bubble, and embarrassment as a single sweat drop.",
+      "source": {
+        "title": "Wikipedia: Speech balloon",
+        "url": "https://en.wikipedia.org/wiki/Speech_balloon"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "graphic-novels-09",
+      "kind": "word",
+      "title": "Grawlix",
+      "text": "The string of symbols (#@$%!) that stands in for swearing is a grawlix. Spanish Mortadelo y Filemón swears in drawings instead - donkey heads and lightning bolts.",
+      "source": {
+        "title": "Wikipedia: Speech balloon",
+        "url": "https://en.wikipedia.org/wiki/Speech_balloon"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "graphic-novels-10",
+      "kind": "fact",
+      "title": "A comic gave us 'yellow journalism'",
+      "text": "Pulitzer's World and Hearst's Journal both ran rival Yellow Kid strips in 1896-97; the 'yellow kid papers' nickname shrank into 'yellow journalism'. The Kid's words were printed on his oversized nightshirt.",
+      "year": 1896,
+      "source": {
+        "title": "Wikipedia: The Yellow Kid",
+        "url": "https://en.wikipedia.org/wiki/The_Yellow_Kid"
+      },
+      "weirdness": 0.7,
+      "image": "img/yellow-kid.jpg"
+    },
+    {
+      "id": "graphic-novels-11",
+      "kind": "timeline",
+      "title": "Little Nemo in Slumberland",
+      "text": "Winsor McCay's full-page colour Sunday strip debuted in the New York Herald on 15 October 1905. Every episode ends the same way: Nemo wakes up in (or falls out of) bed.",
+      "year": 1905,
+      "source": {
+        "title": "Wikipedia: Little Nemo",
+        "url": "https://en.wikipedia.org/wiki/Little_Nemo"
+      },
+      "weirdness": 0.6,
+      "image": "img/nemo-1905.jpg"
+    },
+    {
+      "id": "graphic-novels-12",
+      "kind": "stat",
+      "title": "4,000 rice-paper drawings",
+      "text": "McCay's 1911 Little Nemo film used about 4,000 drawings on rice paper for roughly four minutes of animation.",
+      "value": 4000,
+      "unit": "drawings",
+      "year": 1911,
+      "source": {
+        "title": "Wikipedia: Little Nemo",
+        "url": "https://en.wikipedia.org/wiki/Little_Nemo"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "graphic-novels-13",
+      "kind": "word",
+      "title": "Nemo = No one",
+      "text": "'Nemo' is Latin for 'no one'. McCay's son Robert was the model for the boy.",
+      "source": {
+        "title": "Wikipedia: Little Nemo",
+        "url": "https://en.wikipedia.org/wiki/Little_Nemo"
+      },
+      "weirdness": 0.5,
+      "image": "img/nemo-1907.jpg"
+    },
+    {
+      "id": "graphic-novels-14",
+      "kind": "word",
+      "title": "Manga: 'brush gone wild'",
+      "text": "Hokusai's 15-volume Hokusai Manga (1814-1878) used the word for loose, unconnected sketches printed in just black, grey and pale flesh tone. Hokusai himself glossed it as 'brush gone wild'.",
+      "year": 1814,
+      "source": {
+        "title": "Wikipedia: Hokusai Manga",
+        "url": "https://en.wikipedia.org/wiki/Hokusai_Manga"
+      },
+      "weirdness": 0.7,
+      "image": "img/hokusai-manga.jpg"
+    },
+    {
+      "id": "graphic-novels-15",
+      "kind": "timeline",
+      "title": "The woodcut novel without words",
+      "text": "Frans Masereel's 25 Images of a Man's Passion (1918) launched the wordless novel: whole stories told in carved woodblocks. His books sold hundreds of thousands of copies in 1920s Germany, with introductions by Thomas Mann and Hermann Hesse.",
+      "year": 1918,
+      "source": {
+        "title": "Wikipedia: Wordless novel",
+        "url": "https://en.wikipedia.org/wiki/Wordless_novel"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "graphic-novels-16",
+      "kind": "stat",
+      "title": "139 engravings, one week before the Crash",
+      "text": "Lynd Ward's Gods' Man - 139 captionless wood engravings about an artist who trades his soul for a magic brush - came out a week before the Wall Street crash of 1929 and still sold over 20,000 copies.",
+      "value": 139,
+      "unit": "wood engravings",
+      "year": 1929,
+      "source": {
+        "title": "Wikipedia: Gods' Man",
+        "url": "https://en.wikipedia.org/wiki/Gods%27_Man"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "graphic-novels-17",
+      "kind": "oddity",
+      "title": "A cat story introduced by Rilke",
+      "text": "Balthus drew a wordless picture story about his cat at age 13; it was published in 1921 with an introduction by Rainer Maria Rilke.",
+      "year": 1921,
+      "source": {
+        "title": "Wikipedia: Wordless novel",
+        "url": "https://en.wikipedia.org/wiki/Wordless_novel"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "graphic-novels-18",
+      "kind": "fact",
+      "title": "Ben-Day dots: pink is just spaced-out magenta",
+      "text": "Benjamin Henry Day Jr. devised his dot process in 1879. Unlike halftone, every dot is the same size; comics got pink from widely spaced magenta dots and green from interleaved cyan and yellow.",
+      "year": 1879,
+      "source": {
+        "title": "Wikipedia: Ben Day process",
+        "url": "https://en.wikipedia.org/wiki/Ben_Day_process"
+      },
+      "weirdness": 0.55,
+      "image": "img/benday-dots.jpg"
+    },
+    {
+      "id": "graphic-novels-19",
+      "kind": "stat",
+      "title": "Newsprint at 85 lines per inch",
+      "text": "Halftone screens for newsprint are typically about 85 lines per inch - coarse enough that the dots are almost visible to the naked eye, the grain of every old comic page.",
+      "value": 85,
+      "unit": "lpi",
+      "source": {
+        "title": "Wikipedia: Halftone",
+        "url": "https://en.wikipedia.org/wiki/Halftone"
+      },
+      "weirdness": 0.4,
+      "image": "img/cmyk-halftone.jpg"
+    },
+    {
+      "id": "graphic-novels-20",
+      "kind": "timeline",
+      "title": "55 Dropsie Avenue",
+      "text": "Will Eisner's A Contract with God (1978) set four linked stories in a Bronx tenement at 55 Dropsie Avenue. He called it a 'graphic novel' partly to get a meeting with a Bantam editor - though Richard Kyle had used the term in a 1964 fan newsletter.",
+      "year": 1978,
+      "source": {
+        "title": "Wikipedia: A Contract with God",
+        "url": "https://en.wikipedia.org/wiki/A_Contract_with_God"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "graphic-novels-21",
+      "kind": "fact",
+      "title": "Mice, cats, pigs",
+      "text": "Art Spiegelman's Maus draws Jews as mice, Germans as cats and Poles as pigs across about 1,500 black-and-white panels. In 1992 it became the first graphic novel to win a Pulitzer (a Special Award).",
+      "year": 1992,
+      "source": {
+        "title": "Wikipedia: Maus",
+        "url": "https://en.wikipedia.org/wiki/Maus"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "graphic-novels-22",
+      "kind": "oddity",
+      "title": "Banned, then No. 1",
+      "text": "After a Tennessee school board pulled Maus from its curriculum in January 2022, it hit No. 1 among all books on Amazon on 30 January 2022.",
+      "year": 2022,
+      "source": {
+        "title": "Wikipedia: Maus",
+        "url": "https://en.wikipedia.org/wiki/Maus"
+      },
+      "weirdness": 0.65
+    },
+    {
+      "id": "graphic-novels-23",
+      "kind": "stat",
+      "title": "150,000 pages",
+      "text": "Osamu Tezuka, the 'God of Manga', drew more than 150,000 pages across 700+ volumes. His reported last words to a nurse: 'I'm begging you, let me work!'",
+      "value": 150000,
+      "unit": "pages",
+      "year": 1989,
+      "source": {
+        "title": "Wikipedia: Osamu Tezuka",
+        "url": "https://en.wikipedia.org/wiki/Osamu_Tezuka"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "graphic-novels-24",
+      "kind": "oddity",
+      "title": "2001 at full volume",
+      "text": "Tezuka played the 2001: A Space Odyssey soundtrack at full volume to stay awake through deadlines; as a child he reportedly watched Bambi more than 80 times.",
+      "source": {
+        "title": "Wikipedia: Osamu Tezuka",
+        "url": "https://en.wikipedia.org/wiki/Osamu_Tezuka"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "graphic-novels-25",
+      "kind": "stat",
+      "title": "The manga that never stops",
+      "text": "Golgo 13 has run since October 1968 and holds the Guinness record for most volumes of a single manga; it kept going after creator Takao Saito died in 2021, produced by his studio.",
+      "value": 201,
+      "unit": "volumes at Guinness record",
+      "year": 2021,
+      "source": {
+        "title": "Wikipedia: Golgo 13",
+        "url": "https://en.wikipedia.org/wiki/Golgo_13"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "graphic-novels-26",
+      "kind": "stat",
+      "title": "300 issues, ~6,000 pages",
+      "text": "Dave Sim self-published Cerebus the Aardvark from 1977 to 2004: exactly 300 issues and about 6,000 pages, planned from the start to end with the aardvark's death.",
+      "value": 6000,
+      "unit": "pages",
+      "year": 2004,
+      "source": {
+        "title": "Wikipedia: Cerebus the Aardvark",
+        "url": "https://en.wikipedia.org/wiki/Cerebus_the_Aardvark"
+      },
+      "weirdness": 0.65
+    },
+    {
+      "id": "graphic-novels-27",
+      "kind": "fact",
+      "title": "No werewolves, no 'terror'",
+      "text": "The 1954 Comics Code banned the words 'horror' and 'terror' from titles and outlawed the walking dead, vampires, ghouls and werewolves. Zombies stayed taboo even after a 1971 relaxation.",
+      "year": 1954,
+      "source": {
+        "title": "Wikipedia: Comics Code Authority",
+        "url": "https://en.wikipedia.org/wiki/Comics_Code_Authority"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "graphic-novels-28",
+      "kind": "oddity",
+      "title": "Comic Sans came from Batman and Watchmen",
+      "text": "Vincent Connare designed Comic Sans in 1994 after seeing Times New Roman in Microsoft Bob's speech balloons, basing it on the hand lettering in The Dark Knight Returns and Watchmen on his desk.",
+      "year": 1994,
+      "source": {
+        "title": "Wikipedia: Comic Sans",
+        "url": "https://en.wikipedia.org/wiki/Comic_Sans"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "graphic-novels-29",
+      "kind": "word",
+      "title": "The sound of silence: shiin",
+      "text": "Japanese has sound words for things that make no sound. Manga uses 'shiin' for a dead-quiet room; gitaigo words describe manners and states, and 'doki doki' is a pounding heart.",
+      "source": {
+        "title": "Wikipedia: Japanese sound symbolism",
+        "url": "https://en.wikipedia.org/wiki/Japanese_sound_symbolism"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "graphic-novels-30",
+      "kind": "stat",
+      "title": "From 10 cents to $15 million",
+      "text": "Action Comics #1 (1938, Superman's debut) cost 10 cents from a 200,000 print run. Nicolas Cage's copy was stolen in 2000, found in a storage locker in 2011, and resold privately for $15 million in January 2026.",
+      "value": 15000000,
+      "unit": "USD",
+      "year": 2026,
+      "source": {
+        "title": "Wikipedia: Action Comics #1",
+        "url": "https://en.wikipedia.org/wiki/Action_Comics_1"
+      },
+      "weirdness": 0.7
+    }
+  ],
+  "datasets": [
+    {
+      "id": "graphic-novels-ds1",
+      "title": "Weekly Shonen Jump circulation (selected years)",
+      "unit": "copies per week",
+      "points": [
+        {
+          "label": "1968",
+          "value": 105000
+        },
+        {
+          "label": "1971",
+          "value": 1158000
+        },
+        {
+          "label": "1974",
+          "value": 1650000
+        },
+        {
+          "label": "1980",
+          "value": 3045000
+        },
+        {
+          "label": "1985",
+          "value": 4500000
+        },
+        {
+          "label": "1989",
+          "value": 5000000
+        },
+        {
+          "label": "1991",
+          "value": 6020000
+        },
+        {
+          "label": "1995",
+          "value": 6530000
+        },
+        {
+          "label": "1997",
+          "value": 4050000
+        },
+        {
+          "label": "2000",
+          "value": 3630000
+        },
+        {
+          "label": "2005",
+          "value": 2950000
+        },
+        {
+          "label": "2010",
+          "value": 2876459
+        },
+        {
+          "label": "2015",
+          "value": 2449792
+        },
+        {
+          "label": "2018",
+          "value": 1773125
+        },
+        {
+          "label": "2022",
+          "value": 1312396
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Weekly Shōnen Jump",
+        "url": "https://en.wikipedia.org/wiki/Weekly_Sh%C5%8Dnen_Jump"
+      }
+    },
+    {
+      "id": "graphic-novels-ds2",
+      "title": "Best-selling manga series",
+      "unit": "million copies in circulation",
+      "points": [
+        {
+          "label": "One Piece",
+          "value": 600
+        },
+        {
+          "label": "Doraemon",
+          "value": 300
+        },
+        {
+          "label": "Golgo 13",
+          "value": 300
+        },
+        {
+          "label": "Detective Conan",
+          "value": 270
+        },
+        {
+          "label": "Dragon Ball",
+          "value": 260
+        },
+        {
+          "label": "Naruto",
+          "value": 250
+        },
+        {
+          "label": "Demon Slayer",
+          "value": 220
+        },
+        {
+          "label": "Slam Dunk",
+          "value": 185
+        },
+        {
+          "label": "KochiKame",
+          "value": 157.2
+        },
+        {
+          "label": "Jujutsu Kaisen",
+          "value": 150
+        },
+        {
+          "label": "Crayon Shin-chan",
+          "value": 148
+        },
+        {
+          "label": "Attack on Titan",
+          "value": 140
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: List of best-selling manga",
+        "url": "https://en.wikipedia.org/wiki/List_of_best-selling_manga"
+      }
+    },
+    {
+      "id": "graphic-novels-ds3",
+      "title": "Action Comics #1 recorded sale prices",
+      "unit": "USD",
+      "points": [
+        {
+          "label": "1938 cover",
+          "value": 0.1
+        },
+        {
+          "label": "Feb 2010",
+          "value": 1000000
+        },
+        {
+          "label": "Mar 2010",
+          "value": 1500000
+        },
+        {
+          "label": "Jul 2010",
+          "value": 436000
+        },
+        {
+          "label": "2011",
+          "value": 2160000
+        },
+        {
+          "label": "2014",
+          "value": 3207852
+        },
+        {
+          "label": "2021",
+          "value": 3250000
+        },
+        {
+          "label": "2024",
+          "value": 6000000
+        },
+        {
+          "label": "Jan 2026",
+          "value": 15000000
+        },
+        {
+          "label": "May 2026",
+          "value": 1400000
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Action Comics #1",
+        "url": "https://en.wikipedia.org/wiki/Action_Comics_1"
+      }
+    },
+    {
+      "id": "graphic-novels-ds4",
+      "title": "Typical halftone screen rulings",
+      "unit": "lines per inch (lpi)",
+      "points": [
+        {
+          "label": "Screen printing (low)",
+          "value": 45
+        },
+        {
+          "label": "Screen printing (high)",
+          "value": 65
+        },
+        {
+          "label": "300 dpi laser",
+          "value": 65
+        },
+        {
+          "label": "Newsprint offset",
+          "value": 85
+        },
+        {
+          "label": "600 dpi laser (high)",
+          "value": 105
+        },
+        {
+          "label": "Coated paper offset (high)",
+          "value": 185
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Halftone",
+        "url": "https://en.wikipedia.org/wiki/Halftone"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/nemo-1905.jpg",
+      "caption": "Little Nemo in Slumberland, New York Herald, 22 October 1905",
+      "author": "Winsor McCay",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Nemo_in_Slumberland_(1905-10-22).jpeg"
+    },
+    {
+      "file": "img/nemo-1907.jpg",
+      "caption": "Little Nemo in Slumberland, 29 September 1907",
+      "author": "Winsor McCay",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Nemo_1907-09-29.jpg"
+    },
+    {
+      "file": "img/yellow-kid.jpg",
+      "caption": "The Yellow Kid by Richard F. Outcault, words printed on his nightshirt",
+      "author": "Richard Felton Outcault",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:YellowKid.jpeg"
+    },
+    {
+      "file": "img/vieux-bois.jpg",
+      "caption": "Rodolphe Töpffer, Les amours de Mr Vieux Bois",
+      "author": "Rodolphe Töpffer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Les_amours_de_Mr_Vieux-Bois.jpg"
+    },
+    {
+      "file": "img/topffer-page.jpg",
+      "caption": "Page of Töpffer's autographed picture story (BnF Gallica scan)",
+      "author": "Rodolphe Töpffer (1799-1846)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Histoire_d%27Albert_-_par_Simon_de_Nantua_(Rodolphe_Toepffer)._Les_amours_de_Mr_Vieux_Bois_-_R._T._(Rodolphe_Toepffer)_-_btv1b85290242_(005_of_166).jpg"
+    },
+    {
+      "file": "img/hokusai-manga.jpg",
+      "caption": "Page from the Hokusai Manga sketchbooks",
+      "author": "Katsushika Hokusai",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokusai_Manga_01.jpg"
+    },
+    {
+      "file": "img/benday-dots.jpg",
+      "caption": "Diagram of Ben-Day dots",
+      "author": "Pbroks13",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benday_Dots.svg"
+    },
+    {
+      "file": "img/cmyk-halftone.jpg",
+      "caption": "CMYK halftone separations and their combined result",
+      "author": "Original: Slippens Vector: Pbroks13",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halftoningcolor.svg"
+    },
+    {
+      "file": "img/tepantitla-speech-scroll.jpg",
+      "caption": "Tepantitla mural, Teotihuacan: ballplayer with a speech scroll",
+      "author": "Daniel Lobo (Daquella manera)",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tepantitla_mural,_Ballplayer_A_(Daquella_manera).jpg"
+    }
+  ]
+}

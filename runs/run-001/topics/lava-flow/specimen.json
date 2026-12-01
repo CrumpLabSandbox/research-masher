@@ -1,0 +1,678 @@
+{
+  "topic": "Lava flow",
+  "slug": "lava-flow",
+  "tagline": "Rock that remembers being a river: it braids itself into glass hair, crusts into rope, and has been bombed, hosed, preached at and posted home with apology notes.",
+  "summary": "Lava is molten rock that has escaped the Earth, and how it behaves depends almost entirely on temperature and silica. Hot, runny basalt pours out at 1,100-1,200 °C as smooth, ropy pāhoehoe, then stiffens into clinkery ʻaʻā; colder, silica-rich rhyolite can be millions of times more viscous. At the extremes sit Tanzania's black-turning-white carbonatite at around 540 °C, Chilean sulfur flows at 113 °C and extinct komatiites at 1,600 °C.\n\nPeople have fought it with seawater (Heimaey, 1973), with bombs (Mauna Loa, 1935) and with a sermon (Laki, 1783). Laki's eight-month fissure poisoned Iceland's pastures and dimmed the sun across Europe, and Kīlauea's 2018 eruption filled a bay in two days and boiled away a lake.\n\nLava leaves strange debris behind: golden Pele's hair snagged on antennas, black Pele's tears, glass 'seaweed', tubes 65 km long, islands of older forest called kīpuka. It also shows up off Earth: a 6,800 km lava channel on Venus and more than 400 active volcanoes on Io.",
+  "style": {
+    "palette": [
+      "#0d0b0a",
+      "#2b2725",
+      "#8b0000",
+      "#ff3d00",
+      "#ff9100",
+      "#ffe066",
+      "#f2efe6"
+    ],
+    "materials": [
+      "molten basalt",
+      "volcanic glass",
+      "cooling crust",
+      "sulfur",
+      "steam"
+    ],
+    "textures": [
+      "ropy folds",
+      "clinker rubble",
+      "glowing cracks",
+      "glass filaments",
+      "pillowed lobes",
+      "salt-crusted"
+    ],
+    "motion": "ooze",
+    "motionNotes": "Slow viscous creep: a crust forms, wrinkles into ropes, then cracks and a glowing toe buds out. Occasional fountains fling droplets that stretch into hair-thin golden threads.",
+    "primitive": "blobby",
+    "geometryNotes": "Lobed pāhoehoe toes budding from each other, hollow tubes with lavacicle teeth on the ceiling, jagged ʻaʻā clinker on the surface, fine golden filaments trailing in the wind.",
+    "speed": 0.15,
+    "roughness": 0.65,
+    "glow": 0.95,
+    "density": 0.6,
+    "sound": {
+      "character": "sub-bass rumble under the glassy tinkle of cooling crust, sudden steam hiss where it meets water",
+      "baseFreqHz": 41,
+      "waveform": "sawtooth",
+      "noise": 0.65,
+      "rhythm": "sparse",
+      "tempoBpm": 36
+    },
+    "keywords": [
+      "pāhoehoe",
+      "ʻaʻā",
+      "incandescent",
+      "viscosity",
+      "Pele's hair",
+      "lava tube",
+      "crust",
+      "basalt",
+      "laze",
+      "kīpuka",
+      "fissure",
+      "fountain",
+      "clinker",
+      "glass"
+    ]
+  },
+  "findings": [
+    {
+      "id": "lava-flow-01",
+      "kind": "word",
+      "title": "Pāhoehoe and ʻaʻā",
+      "text": "Two Hawaiian words became global geology jargon: pāhoehoe means 'smooth, unbroken lava' and ʻaʻā means 'stony rough lava'. Geologist Clarence Dutton brought both into scientific use.",
+      "image": "img/ropy-pahoehoe.jpg",
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "lava-flow-02",
+      "kind": "stat",
+      "title": "The smooth-to-rough tipping point",
+      "text": "Experiments suggest pāhoehoe turns into jagged ʻaʻā somewhere between 1,200 and 1,170 °C, depending partly on how hard the lava is being sheared.",
+      "value": 1170,
+      "unit": "°C",
+      "image": "img/aa-channel.jpg",
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "lava-flow-03",
+      "kind": "word",
+      "title": "Lava once meant rain",
+      "text": "'Lava' comes from Italian, where it first described a stream caused by sudden rain, probably from Latin labes, 'a fall or slide'.",
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "lava-flow-04",
+      "kind": "oddity",
+      "title": "Pele's hair",
+      "text": "Lava fountains spin molten droplets into golden glass threads 1-300 micrometres thick, usually 5-15 cm long but up to 2 m. Wind carries them kilometres, snagging them on treetops, radio antennas and power poles.",
+      "value": 2,
+      "unit": "m",
+      "image": "img/peles-hair.jpg",
+      "source": {
+        "title": "Pele's hair - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pele%27s_hair"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-05",
+      "kind": "object",
+      "title": "Pele's tears",
+      "text": "Jet-black teardrops of volcanic glass, often found stuck to one end of a strand of Pele's hair. Slow ejection makes tears; fast ejection stretches the same melt into hair.",
+      "source": {
+        "title": "Pele's tears - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pele%27s_tears"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "lava-flow-06",
+      "kind": "word",
+      "title": "Limu o Pele",
+      "text": "Hawaiian for 'seaweed of Pele': brownish-green to nearly colourless sheets of glass that form when trapped seawater flashes to steam inside lava and the bubbles burst, scattering flakes downwind.",
+      "image": "img/ocean-entry.jpg",
+      "source": {
+        "title": "Limu o Pele - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Limu_o_Pele"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "lava-flow-07",
+      "kind": "stat",
+      "title": "Kazumura Cave",
+      "text": "A Hawaiian lava tube 65.5 km long, the most extensive known lava tube and the longest linear lava cave on Earth.",
+      "value": 65.5,
+      "unit": "km",
+      "source": {
+        "title": "Lava tube - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava_tube"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "lava-flow-08",
+      "kind": "timeline",
+      "title": "Hosing down a volcano",
+      "text": "In 1973 Icelanders fought the Eldfell flow on Heimaey with seawater: 32 pumps from the US, about 7.3 million cubic metres of water. The lava stopped about 100 m short of closing the harbour mouth, and now works as a breakwater.",
+      "year": 1973,
+      "image": "img/heimaey-house.jpg",
+      "source": {
+        "title": "Eldfell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eldfell"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "lava-flow-09",
+      "kind": "oddity",
+      "title": "220,000 tonnes of salt",
+      "text": "The Heimaey seawater cooling left up to 220,000 tonnes of salt crusted on the new lava. The operation cost US$1,447,742 at the time.",
+      "value": 220000,
+      "unit": "tonnes",
+      "source": {
+        "title": "Eldfell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eldfell"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-10",
+      "kind": "fact",
+      "title": "Central heating from a lava flow",
+      "text": "From 1974 Heimaey tapped its own fresh lava for heat; geothermal plants in the cooling flow could generate up to 40 MW and supplied hot water to nearly every house on the island.",
+      "value": 40,
+      "unit": "MW",
+      "source": {
+        "title": "Eldfell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eldfell"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-11",
+      "kind": "timeline",
+      "title": "Bombing Mauna Loa",
+      "text": "On 27 December 1935 Army planes bombed a Mauna Loa ʻaʻā flow to protect Hilo's water supply, using 600-pound bombs each carrying 300 pounds of TNT. One plane's pair landed a few hundred feet off target.",
+      "year": 1935,
+      "source": {
+        "title": "Volcano Watch: Did aerial bombing stop the 1935 Mauna Loa lava flow? (USGS)",
+        "url": "https://www.usgs.gov/news/volcano-watch-did-aerial-bombing-stop-1935-mauna-loa-lava-flow"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-12",
+      "kind": "quote",
+      "title": "'I am sure it was a coincidence'",
+      "text": "Thomas Jaggar claimed the bombing slowed the flow from about a mile a day to about 1,000 feet a day; geologist Harold Stearns, who flew on a bombing run, called the timing a coincidence, and modern thinking mostly agrees with him.",
+      "source": {
+        "title": "Volcano Watch: Did aerial bombing stop the 1935 Mauna Loa lava flow? (USGS)",
+        "url": "https://www.usgs.gov/news/volcano-watch-did-aerial-bombing-stop-1935-mauna-loa-lava-flow"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "lava-flow-13",
+      "kind": "timeline",
+      "title": "Laki: eight months of fissure",
+      "text": "From 8 June 1783 to 7 February 1784, a 25 km fissure with at least 130 vents poured out an estimated 14 km³ of basalt and about 120 million tonnes of sulfur dioxide.",
+      "year": 1783,
+      "value": 14,
+      "unit": "km³",
+      "source": {
+        "title": "Laki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laki"
+      },
+      "weirdness": 0.6,
+      "image": "img/krafla.jpg"
+    },
+    {
+      "id": "lava-flow-14",
+      "kind": "stat",
+      "title": "Poisoned grass",
+      "text": "Fluorine-laced fallout from Laki contaminated Iceland's pastures; about 80% of the island's sheep (190,500) and half its cattle and horses died, and famine followed.",
+      "value": 80,
+      "unit": "% of sheep",
+      "source": {
+        "title": "Laki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laki"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-15",
+      "kind": "fact",
+      "title": "A blood-coloured sun over Europe",
+      "text": "Laki's haze reached Prague by 17 June 1783, Paris by 20 June and Great Britain by 23 June, turning the sun 'blood coloured'.",
+      "year": 1783,
+      "source": {
+        "title": "Laki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laki"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-16",
+      "kind": "timeline",
+      "title": "The Fire Sermon",
+      "text": "On 20 July 1783 pastor Jón Steingrímsson preached the 'fire mass' (Eldmessa) at Kirkjubæjarklaustur as a lava branch stalled near the church; the spot where it turned is still called Eldmessutangi.",
+      "year": 1783,
+      "source": {
+        "title": "Laki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laki"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "lava-flow-17",
+      "kind": "stat",
+      "title": "Kīlauea 2018: 700 homes",
+      "text": "The 2018 lower Puna eruption destroyed about 700 homes, covered roughly 35 km² and built around 875 acres of new land in the ocean.",
+      "year": 2018,
+      "value": 700,
+      "unit": "homes",
+      "source": {
+        "title": "2018 lower Puna eruption - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2018_lower_Puna_eruption"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "lava-flow-18",
+      "kind": "oddity",
+      "title": "A bay filled in two days, a lake boiled away",
+      "text": "In June 2018 lava reached Kapoho Bay on 3 June and had filled it by 5 June. It also poured into Puʻu Kapoho crater and evaporated Green Lake, Hawaiʻi's largest natural freshwater lake.",
+      "year": 2018,
+      "source": {
+        "title": "2018 lower Puna eruption - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2018_lower_Puna_eruption"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-19",
+      "kind": "timeline",
+      "title": "35 years of Puʻu ʻŌʻō",
+      "text": "Puʻu ʻŌʻō erupted from 3 January 1983 to 30 April 2018, the longest-lived rift-zone eruption in two centuries, burying the villages of Kalapana and Kaimū in 1990.",
+      "year": 1983,
+      "image": "img/pahoehoe-fountain.jpg",
+      "source": {
+        "title": "Puʻu ʻŌʻō - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pu%CA%BBu_%CA%BB%C5%8C%CA%BB%C5%8D"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "lava-flow-20",
+      "kind": "oddity",
+      "title": "Black lava that turns white",
+      "text": "Ol Doinyo Lengai in Tanzania erupts natrocarbonatite, the least viscous lava known: it comes out black or brown at around 540-593 °C, runs like water at 1-5 m/s, and turns white 'like snow' within hours to days.",
+      "value": 540,
+      "unit": "°C",
+      "image": "img/lengai.jpg",
+      "source": {
+        "title": "Ol Doinyo Lengai - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ol_Doinyo_Lengai"
+      },
+      "weirdness": 1.0
+    },
+    {
+      "id": "lava-flow-21",
+      "kind": "oddity",
+      "title": "Rivers of molten sulfur",
+      "text": "At Lastarria in Chile, melted sulfur has run in flows up to 250 m long and 10 m wide at temperatures as low as 113 °C.",
+      "value": 113,
+      "unit": "°C",
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-22",
+      "kind": "fact",
+      "title": "The hottest lava is extinct",
+      "text": "Archean komatiite lavas erupted at up to about 1,600 °C, almost as runny as water but with the density of rock, and flows could be as thin as 10 mm. Their bladed 'spinifex' crystals are named after an Australian grass.",
+      "value": 1600,
+      "unit": "°C",
+      "year": -2700000000,
+      "source": {
+        "title": "Komatiite - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Komatiite"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "lava-flow-23",
+      "kind": "stat",
+      "title": "Nyiragongo 1977",
+      "text": "On 10 January 1977 Nyiragongo's crater wall breached and its lava lake drained in under an hour, sending lava at up to 100 km/h over villages while people slept.",
+      "year": 1977,
+      "value": 100,
+      "unit": "km/h",
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-24",
+      "kind": "fact",
+      "title": "Flood basalts and extinctions",
+      "text": "The Deccan Traps (66 million years ago, 0.5-1 million km³) line up with the Cretaceous-Paleogene extinction that ended the non-bird dinosaurs; the far larger Siberian Traps line up with the end-Permian extinction.",
+      "year": -66000000,
+      "source": {
+        "title": "Large igneous province - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_igneous_province"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-25",
+      "kind": "fact",
+      "title": "A lava river longer than the Nile",
+      "text": "Baltis Vallis on Venus is a channel about 6,800 km long and only 1-3 km wide, thought to have held a river of very low-viscosity lava, possibly carbonatite. It is the longest known channel of any kind in the Solar System.",
+      "value": 6800,
+      "unit": "km",
+      "source": {
+        "title": "Baltis Vallis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baltis_Vallis"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-26",
+      "kind": "fact",
+      "title": "Io: 400 volcanoes",
+      "text": "Jupiter's moon Io has over 400 active volcanoes, squeezed by tides; hotspot lavas reach at least 1,300 K and some up to 1,600 K, and plumes leave red rings more than 1,000 km wide.",
+      "value": 400,
+      "unit": "volcanoes",
+      "source": {
+        "title": "Io (moon) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Io_(moon)"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "lava-flow-27",
+      "kind": "timeline",
+      "title": "A volcano born in a cornfield",
+      "text": "On 20 February 1943 Parícutin opened in farmer Dionisio Pulido's cornfield in Mexico; within 24 hours it was a 50 m cone. Its lava buried San Juan Parangaricutiro, leaving the church poking out of the rock.",
+      "year": 1943,
+      "source": {
+        "title": "Parícutin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Par%C3%ADcutin"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-28",
+      "kind": "word",
+      "title": "Kīpuka",
+      "text": "Hawaiian for an island of older land surrounded by younger lava. Kīpuka populations of the fly Drosophila silvestris let biologists study isolation as if each were a separate island.",
+      "image": "img/pahoehoe-toe.jpg",
+      "source": {
+        "title": "Kīpuka - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K%C4%ABpuka"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "lava-flow-29",
+      "kind": "oddity",
+      "title": "Lava for hot dogs",
+      "text": "At the Syracuse University Lava Project, a sculptor and a geologist melt basalt in a tilt furnace built for pouring metal, up to 800 lb per pour at over 1,200 °C. Between experiments, kids have roasted hot dogs and marshmallows over it.",
+      "value": 1200,
+      "unit": "°C",
+      "source": {
+        "title": "Do-it-yourself lava flows: the Syracuse University Lava Project (EARTH Magazine)",
+        "url": "https://www.earthmagazine.org/article/do-it-yourself-lava-flows"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "lava-flow-30",
+      "kind": "oddity",
+      "title": "Rocks mailed home with apologies",
+      "text": "Tourists post lava rocks back to Hawaiʻi, fearing 'Pele's curse'. One note with black sand read 'Tell Pele I'm so sorry.' Park staff call the curse a myth with no basis in Hawaiian oral tradition.",
+      "source": {
+        "title": "The mysterious reason tourists keep mailing rocks back to Hawaii (Civil Beat)",
+        "url": "https://civilbeat.org/2016/10/the-mysterious-reason-tourists-keep-mailing-rocks-back-to-hawaii/"
+      },
+      "weirdness": 0.9
+    }
+  ],
+  "datasets": [
+    {
+      "id": "lava-flow-ds1",
+      "title": "Eruption temperature by lava type (approx.)",
+      "unit": "°C",
+      "points": [
+        {
+          "label": "Sulfur flow (Lastarria, min)",
+          "value": 113
+        },
+        {
+          "label": "Natrocarbonatite (low)",
+          "value": 491
+        },
+        {
+          "label": "Natrocarbonatite (high)",
+          "value": 544
+        },
+        {
+          "label": "Felsic / rhyolite (low)",
+          "value": 800
+        },
+        {
+          "label": "Intermediate (low)",
+          "value": 850
+        },
+        {
+          "label": "Intermediate (high)",
+          "value": 1100
+        },
+        {
+          "label": "Basalt (low)",
+          "value": 1100
+        },
+        {
+          "label": "Basalt (high)",
+          "value": 1200
+        },
+        {
+          "label": "Komatiite (Archean)",
+          "value": 1600
+        }
+      ],
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      }
+    },
+    {
+      "id": "lava-flow-ds2",
+      "title": "Lava viscosity by type (Pa·s, log-scale spread)",
+      "unit": "Pa·s",
+      "points": [
+        {
+          "label": "Komatiite (low)",
+          "value": 0.1
+        },
+        {
+          "label": "Komatiite (high)",
+          "value": 1
+        },
+        {
+          "label": "Basalt (low)",
+          "value": 10
+        },
+        {
+          "label": "Basalt (high)",
+          "value": 100
+        },
+        {
+          "label": "Intermediate @1200 °C",
+          "value": 3500
+        },
+        {
+          "label": "Rhyolite, hot @1200 °C",
+          "value": 100000
+        },
+        {
+          "label": "Rhyolite, cool @800 °C",
+          "value": 100000000
+        }
+      ],
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      }
+    },
+    {
+      "id": "lava-flow-ds3",
+      "title": "Lava flow speeds",
+      "unit": "km/h",
+      "points": [
+        {
+          "label": "Typical Hawaiian basalt",
+          "value": 0.4
+        },
+        {
+          "label": "Steep slope (low)",
+          "value": 10
+        },
+        {
+          "label": "Nyiragongo lake collapse (low)",
+          "value": 32
+        },
+        {
+          "label": "Steep slope (high)",
+          "value": 48
+        },
+        {
+          "label": "Nyiragongo lake collapse (high)",
+          "value": 97
+        },
+        {
+          "label": "Nyiragongo 1977",
+          "value": 100
+        }
+      ],
+      "source": {
+        "title": "Lava - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lava"
+      }
+    },
+    {
+      "id": "lava-flow-ds4",
+      "title": "Flood basalt volumes (large igneous provinces)",
+      "unit": "km³",
+      "points": [
+        {
+          "label": "Columbia River (17-6 Ma)",
+          "value": 175000
+        },
+        {
+          "label": "Karoo-Ferrar (183-180 Ma, low est.)",
+          "value": 370000
+        },
+        {
+          "label": "Deccan Traps (66 Ma, low est.)",
+          "value": 500000
+        },
+        {
+          "label": "Siberian Traps (250 Ma, low est.)",
+          "value": 900000
+        },
+        {
+          "label": "Paraná-Etendeka (134-129 Ma)",
+          "value": 1000000
+        },
+        {
+          "label": "Central Atlantic (201-197 Ma, best est.)",
+          "value": 2500000
+        },
+        {
+          "label": "North Atlantic (62-55 Ma)",
+          "value": 6600000
+        },
+        {
+          "label": "Ontong Java Plateau (c. 122 Ma)",
+          "value": 8400000
+        }
+      ],
+      "source": {
+        "title": "Large igneous province - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_igneous_province"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/pahoehoe-fountain.jpg",
+      "caption": "Lava fountain feeding a pāhoehoe flow, Puʻu ʻŌʻō, Kīlauea",
+      "author": "J.D. Griggs, HVO (USGS)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pahoeoe_fountain_original.jpg"
+    },
+    {
+      "file": "img/ropy-pahoehoe.jpg",
+      "caption": "Ropy pāhoehoe",
+      "author": "Tari Noelani Mattox, USGS",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ropy_pahoehoe.jpg"
+    },
+    {
+      "file": "img/aa-channel.jpg",
+      "caption": "ʻAʻā channel flow from Mauna Loa",
+      "author": "R.W. Decker (USGS)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aa_channel_flow_from_Mauna_Loa.jpg"
+    },
+    {
+      "file": "img/peles-hair.jpg",
+      "caption": "Pele's hair at Erta Ale, Ethiopia",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erta_Ale-Cheveux_de_Pel%C3%A9_(1).jpg"
+    },
+    {
+      "file": "img/ocean-entry.jpg",
+      "caption": "Pāhoehoe lava meets the Pacific, Hawaiʻi",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_lava_meets_Pacific.jpg"
+    },
+    {
+      "file": "img/pahoehoe-toe.jpg",
+      "caption": "A glowing pāhoehoe toe breaking out of its crust",
+      "author": "Hawaiian Volcano Observatory (USGS)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pahoehoe_toe.jpg"
+    },
+    {
+      "file": "img/lengai.jpg",
+      "caption": "Natrocarbonatite lava at Ol Doinyo Lengai, Tanzania",
+      "author": "Thomas Kraft",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lava_lengai.jpg"
+    },
+    {
+      "file": "img/heimaey-house.jpg",
+      "caption": "House buried by Eldfell tephra, Heimaey eruption museum",
+      "author": "Szilas",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eldfell_-_museum_of_the_eruption,_house_under_the_tefra.jpg"
+    },
+    {
+      "file": "img/krafla.jpg",
+      "caption": "Fissure lava flow at Krafla, Iceland, 1984",
+      "author": "Michael Ryan, USGS",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lava_flow_at_Krafla,_1984.jpg"
+    }
+  ]
+}

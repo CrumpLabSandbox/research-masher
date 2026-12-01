@@ -1,0 +1,715 @@
+{
+  "topic": "Kitchen appliances",
+  "slug": "kitchen-appliances",
+  "tagline": "A dog in a wheel became a magnetron in a box, and the kitchen has been humming at 60 cycles ever since.",
+  "summary": "Kitchen appliances are the machines we let live in the house. Their family tree starts with muscle and fire: turnspit dogs running in wheels to roast meat, Papin's 1679 bone digester (a pressure cooker that went on to inspire the steam engine), Rumford's iron roasters and ice cut from Boston ponds and shipped to the tropics.\n\nIn the twentieth century electricity and enamel took over. Pop-up toasters, interlocking mixer beaters, compressor-topped fridges named after warships, a no-moving-parts refrigerator designed by Einstein, and a 750-pound microwave born from a melted candy bar. Kitchens became Cold War props (the 1959 Kitchen Debate) and fashion statements that came in dated colours: Coppertone, Avocado, Harvest Gold.\n\nThe recent machines are odder still: a coffee pot that became the first webcam, an internet fridge, a Wi-Fi juicer beaten by bare hands, and clay pot-in-pot coolers that chill food with nothing but evaporation.",
+  "style": {
+    "palette": [
+      "#6B7A2A",
+      "#D9A21B",
+      "#B5652B",
+      "#F3EEDC",
+      "#C3C7CA",
+      "#7FC8B8",
+      "#3A2414"
+    ],
+    "materials": [
+      "porcelain enamel",
+      "chrome-plated steel",
+      "bakelite",
+      "cast iron",
+      "terracotta"
+    ],
+    "textures": [
+      "glossy enamel",
+      "brushed chrome",
+      "knurled knobs",
+      "toast-crumb speckle",
+      "rounded streamline edges",
+      "radiating vent slots"
+    ],
+    "motion": "spin",
+    "motionNotes": "constant rotation like a turnspit wheel, mixer beaters or a microwave turntable, broken by sudden spring-loaded pops (toast ejecting) and doors swinging open",
+    "primitive": "panel",
+    "geometryNotes": "rounded enamel boxes with radiused corners, a cylindrical compressor turret on top, twin interlocking beaters, dials and pop-up slots; nested clay pots for the old-world end",
+    "speed": 0.55,
+    "roughness": 0.2,
+    "glow": 0.45,
+    "density": 0.65,
+    "sound": {
+      "character": "60-cycle mains hum and compressor drone, kitchen-timer ticking, mixer whir, toaster pop-clank and a bright microwave ding",
+      "baseFreqHz": 60,
+      "waveform": "square",
+      "noise": 0.25,
+      "rhythm": "pulsing",
+      "tempoBpm": 120
+    },
+    "keywords": [
+      "magnetron",
+      "turnspit",
+      "pop-up",
+      "compressor",
+      "enamel",
+      "avocado",
+      "harvest gold",
+      "Blendor",
+      "Radarange",
+      "Teasmade",
+      "digester",
+      "interlocking beaters",
+      "countertop",
+      "ding"
+    ]
+  },
+  "findings": [
+    {
+      "id": "kitchen-appliances-01",
+      "kind": "fact",
+      "title": "The dog that turned the wheel",
+      "text": "Before motors, big British kitchens roasted meat with a turnspit dog: a short-legged breed that ran inside a wall-mounted wheel to rotate the spit. Its Latin name, vernepator cur, means roughly 'the dog that turns the wheel'; the first known reference is from 1576.",
+      "year": 1576,
+      "image": "img/turnspit.jpg",
+      "source": {
+        "title": "NPR - Turnspit Dogs: The Rise And Fall Of The Vernepator Cur",
+        "url": "https://www.npr.org/sections/thesalt/2014/05/13/311127237/turnspit-dogs-the-rise-and-fall-of-the-vernepator-cur"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "kitchen-appliances-02",
+      "kind": "oddity",
+      "title": "Whiskey, the last turnspit",
+      "text": "The breed died out once mechanical roasting jacks took over. A stuffed turnspit named Whiskey in the Abergavenny Museum, Wales, is the best surviving clue to what the animal looked like.",
+      "source": {
+        "title": "NPR transcript - Turnspit dogs",
+        "url": "https://www.npr.org/transcripts/311127237"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "kitchen-appliances-03",
+      "kind": "timeline",
+      "title": "Papin's bone digester",
+      "text": "In 1679 Denis Papin showed the Royal Society a sealed 'steam digester' that cooked food and softened bones under pressure. Its weighted safety valve later inspired the piston-and-cylinder steam engine: the pressure cooker came before the locomotive.",
+      "year": 1679,
+      "image": "img/papin.jpg",
+      "source": {
+        "title": "Wikipedia - Steam digester",
+        "url": "https://en.wikipedia.org/wiki/Steam_digester"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "kitchen-appliances-04",
+      "kind": "timeline",
+      "title": "Rumford's iron roaster",
+      "text": "Count Rumford (born Benjamin Thompson in New England) built a cast-iron cylinder roaster set into a brick wall over its own firebox, around 1800, part of his campaign against wasteful open-hearth cooking.",
+      "year": 1800,
+      "source": {
+        "title": "Wikipedia - Rumford roaster",
+        "url": "https://en.wikipedia.org/wiki/Rumford_roaster"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "kitchen-appliances-05",
+      "kind": "timeline",
+      "title": "Shipping winter to the tropics",
+      "text": "In February 1806 Frederic Tudor, Boston's 'Ice King', sent the brig Favorite to Martinique loaded with New England pond ice. With no ice house to store it, the cargo melted; by 1833 he was shipping ice to Calcutta.",
+      "year": 1806,
+      "source": {
+        "title": "Wikipedia - Frederic Tudor",
+        "url": "https://en.wikipedia.org/wiki/Frederic_Tudor"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "kitchen-appliances-06",
+      "kind": "timeline",
+      "title": "J.G. Cochran, dishwasher",
+      "text": "Josephine Cochrane filed her dishwasher patent on New Year's Eve 1885 under the gender-neutral 'J.G. Cochran'. Patent 355,139 was granted 28 December 1886; her machine used water pressure instead of scrubbers, and her company eventually became part of KitchenAid's lineage.",
+      "year": 1886,
+      "source": {
+        "title": "USPTO - Josephine Cochran",
+        "url": "https://www.uspto.gov/dwcstories/cochran.html"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "kitchen-appliances-07",
+      "kind": "stat",
+      "title": "Two million Hoosiers",
+      "text": "The Hoosier cabinet, a kitchen-in-a-cupboard with a built-in flour bin and crank sifter, sold so well that the Hoosier Manufacturing Company had shipped two million by 1920. By 1935 they were considered old-fashioned.",
+      "value": 2000000,
+      "unit": "cabinets",
+      "image": "img/hoosier.jpg",
+      "source": {
+        "title": "Wikipedia - Hoosier cabinet",
+        "url": "https://en.wikipedia.org/wiki/Hoosier_cabinet"
+      },
+      "weirdness": 0.45
+    },
+    {
+      "id": "kitchen-appliances-08",
+      "kind": "quote",
+      "title": "'The best kitchen aid I've ever had'",
+      "text": "Company lore says the KitchenAid name came from an employee's wife who tried a prototype Hobart mixer and declared it the best kitchen aid she'd ever had. The first machine to carry the name was the 10-quart C-10 of 1918.",
+      "source": {
+        "title": "Wikipedia - KitchenAid",
+        "url": "https://en.wikipedia.org/wiki/KitchenAid"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "kitchen-appliances-09",
+      "kind": "timeline",
+      "title": "Toast that pops",
+      "text": "Annoyed by burnt toast in a Stillwater, Minnesota factory cafeteria, Charles Strite designed a toaster that heated both sides at once and ejected the slice on a spring and timer. Patent 1,394,450 was granted in October 1921.",
+      "year": 1921,
+      "source": {
+        "title": "Wikipedia - Charles Strite",
+        "url": "https://en.wikipedia.org/wiki/Charles_Strite"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "kitchen-appliances-10",
+      "kind": "object",
+      "title": "Toastmaster 1-A-1",
+      "text": "Strite's pop-up first went to restaurants; in 1926 the Waters-Genter Company of Minneapolis launched the Toastmaster 1-A-1, the first automatic pop-up toaster for the home.",
+      "year": 1926,
+      "image": "img/toaster.jpg",
+      "source": {
+        "title": "MNopedia - Toastmaster (bread toaster)",
+        "url": "https://mnopedia.org/thing/toastmaster-bread-toaster"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "kitchen-appliances-11",
+      "kind": "object",
+      "title": "A fridge named after a warship",
+      "text": "GE's 1927 'Monitor-Top' wore its compressor in a round housing on the roof. It was named for its resemblance to the gun turret of the Civil War ironclad USS Monitor, and launched at around $525.",
+      "year": 1927,
+      "value": 525,
+      "unit": "USD",
+      "image": "img/monitortop.jpg",
+      "source": {
+        "title": "ACHR News - 1927: The First Affordable Fridge Comes to Market",
+        "url": "https://www.achrnews.com/articles/165806-1927-the-first-affordable-fridge-comes-to-market"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "kitchen-appliances-12",
+      "kind": "oddity",
+      "title": "Einstein's fridge",
+      "text": "After reading about a Berlin family killed by fumes from a leaking refrigerator seal, Albert Einstein and Leo Szilard designed an absorption fridge with no moving parts. US patent 1,781,541 was granted in 1930; it flopped commercially, but its electromagnetic pump later cooled breeder reactors.",
+      "year": 1930,
+      "image": "img/einstein.jpg",
+      "source": {
+        "title": "Wikipedia - Einstein refrigerator",
+        "url": "https://en.wikipedia.org/wiki/Einstein_refrigerator"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "kitchen-appliances-13",
+      "kind": "stat",
+      "title": "The Frankfurt kitchen",
+      "text": "Margarete Schütte-Lihotzky's 1926 Frankfurt kitchen, planned like a railway galley with labelled aluminium flour drawers, was installed in some 10,000 social-housing flats. It is the ancestor of the fitted kitchen.",
+      "value": 10000,
+      "unit": "kitchens",
+      "image": "img/frankfurt.jpg",
+      "source": {
+        "title": "Wikipedia - Frankfurt kitchen",
+        "url": "https://en.wikipedia.org/wiki/Frankfurt_kitchen"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "kitchen-appliances-14",
+      "kind": "object",
+      "title": "Two beaters, interlocking",
+      "text": "Sunbeam's Mixmaster, mass-marketed from 1930 and credited to Ivar Jepson, was among the first home mixers with two detachable beaters whose blades interlocked. Its look barely changed until 1967.",
+      "year": 1930,
+      "source": {
+        "title": "Lemelson-MIT - Ivar Jepson",
+        "url": "https://lemelson.mit.edu/resources/ivar-jepson"
+      },
+      "weirdness": 0.35
+    },
+    {
+      "id": "kitchen-appliances-15",
+      "kind": "word",
+      "title": "Blendor",
+      "text": "Bandleader Fred Waring didn't invent the blender (Frederick Osius did), but he bankrolled it and sold it as the 'Waring Blendor'. Jonas Salk later used a Waring aseptic Blendor in his polio vaccine work.",
+      "source": {
+        "title": "Invention & Technology - Fred Waring and the blender",
+        "url": "https://inventionandtech.com/node/85384"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "kitchen-appliances-16",
+      "kind": "oddity",
+      "title": "The melted candy bar",
+      "text": "Raytheon engineer Percy Spencer, standing by a working magnetron in the mid-1940s, found the candy bar in his pocket had melted. Next he aimed it at popcorn kernels. Raytheon filed for a microwave cooking patent on 8 October 1945.",
+      "year": 1945,
+      "source": {
+        "title": "APS News - This Month in Physics History: first patent for microwave",
+        "url": "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "kitchen-appliances-17",
+      "kind": "stat",
+      "title": "The 750-pound microwave",
+      "text": "The first commercial microwave oven, the 1947 Radarange, stood about six feet tall, weighed roughly 750 lb and cost about $5,000.",
+      "value": 750,
+      "unit": "lb",
+      "year": 1947,
+      "image": "img/radarange.jpg",
+      "source": {
+        "title": "Wikipedia - Percy Spencer",
+        "url": "https://en.wikipedia.org/wiki/Percy_Spencer"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "kitchen-appliances-18",
+      "kind": "stat",
+      "title": "From $5,000 to $495",
+      "text": "Twenty years after the six-foot Radarange, a tabletop microwave of the late 1960s would have cost you $495, over $3,600 in 2017 money.",
+      "value": 495,
+      "unit": "USD",
+      "year": 1967,
+      "source": {
+        "title": "Saturday Evening Post - The Evolution of the Microwave",
+        "url": "https://www.saturdayeveningpost.com/2017/09/evolution-microwave-exotic-gadget-ho-hum-appliance/"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "kitchen-appliances-19",
+      "kind": "fact",
+      "title": "Non-stick from fishing tackle",
+      "text": "Engineer Marc Grégoire was coating his fishing tackle with PTFE to stop tangles; his wife Colette challenged him to do the same to a saucepan. He patented a non-stick pan in 1954, and the couple launched Tefal in 1956.",
+      "year": 1954,
+      "source": {
+        "title": "Wikipedia - Marc Grégoire",
+        "url": "https://en.wikipedia.org/wiki/Marc_Gr%C3%A9goire"
+      },
+      "weirdness": 0.65
+    },
+    {
+      "id": "kitchen-appliances-20",
+      "kind": "timeline",
+      "title": "The Kitchen Debate",
+      "text": "On 24 July 1959, in a model American house sliced in half for viewing at a Moscow exhibition, Richard Nixon and Nikita Khrushchev argued capitalism versus communism over a dishwasher, a fridge and a stove.",
+      "year": 1959,
+      "image": "img/kitchendebate.jpg",
+      "source": {
+        "title": "Wikipedia - Kitchen Debate",
+        "url": "https://en.wikipedia.org/wiki/Kitchen_Debate"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "kitchen-appliances-21",
+      "kind": "word",
+      "title": "Coppertone, Avocado, Harvest Gold",
+      "text": "Appliance colours had release dates: Coppertone in 1964, Avocado in 1966 (credited to GE), Harvest Gold in 1968, often shaded darker around the front edges. GE later sold white appliances as 'a far cry from' avocado.",
+      "year": 1966,
+      "source": {
+        "title": "Retro Renovation - When was avocado introduced on kitchen appliances",
+        "url": "https://retrorenovation.com/2020/12/26/when-was-avocado-introduced-as-a-color-on-kitchen-appliances/"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "kitchen-appliances-22",
+      "kind": "oddity",
+      "title": "An oven heated by light bulbs",
+      "text": "Kenner's 1963 Easy-Bake Oven baked tiny cakes with two ordinary 100-watt incandescent bulbs. The federal phase-out of 100 W bulbs forced a redesign around 2011.",
+      "year": 1963,
+      "value": 200,
+      "unit": "W",
+      "source": {
+        "title": "Wikipedia - Easy-Bake Oven",
+        "url": "https://en.wikipedia.org/wiki/Easy-Bake_Oven"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "kitchen-appliances-23",
+      "kind": "fact",
+      "title": "The disposer in the basement",
+      "text": "Racine architect John Hammes, watching his wife scrape dinner scraps, began building a sink grinder in his basement; he had a working disposer by 1927 and patent 2,012,686 in 1935. InSinkErator followed in 1938.",
+      "year": 1927,
+      "source": {
+        "title": "Culinary Lore - Who invented the garbage disposal",
+        "url": "https://culinarylore.com/tools:who-invented-the-garbage-disposal/"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "kitchen-appliances-24",
+      "kind": "word",
+      "title": "Teasmade",
+      "text": "A gunsmith, Frank Clark, dreamt up an automatic alarm-clock tea maker in 1902. Goblin's 1937 'Teasmade' became so common that the name is now a genericised trademark for any bedside tea robot.",
+      "year": 1902,
+      "source": {
+        "title": "Wikipedia - Teasmade",
+        "url": "https://en.wikipedia.org/wiki/Teasmade"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "kitchen-appliances-25",
+      "kind": "oddity",
+      "title": "A webcam for a coffee pot",
+      "text": "In 1991 Cambridge computer scientists pointed a camera at the shared Trojan Room coffee pot so they wouldn't walk upstairs to find it empty. On the web from 1993, it is often called the first webcam; it was switched off in 2001 and the pot sold at auction for £3,350.",
+      "year": 1991,
+      "source": {
+        "title": "Wikipedia - Trojan Room coffee pot",
+        "url": "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "kitchen-appliances-26",
+      "kind": "object",
+      "title": "The pot-in-pot fridge",
+      "text": "Nigerian teacher Mohammed Bah Abba, from a family of potters, spread the zeer: a clay pot inside another, with wet sand between. Evaporation cools the inside by up to 14 °C with no electricity; it won him a Rolex Award.",
+      "value": 14,
+      "unit": "°C",
+      "image": "img/zeer.jpg",
+      "source": {
+        "title": "Wikipedia - Pot-in-pot refrigerator",
+        "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "kitchen-appliances-27",
+      "kind": "timeline",
+      "title": "The fridge goes online",
+      "text": "LG's Internet Digital DIOS, released in June 2000, was an early internet refrigerator. It took 55 researchers three years and about 15 billion won (US$49.2 million) to develop.",
+      "year": 2000,
+      "source": {
+        "title": "Wikipedia - Internet Digital DIOS",
+        "url": "https://en.wikipedia.org/wiki/Internet_Digital_DIOS"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "kitchen-appliances-28",
+      "kind": "stat",
+      "title": "250,000 pressure cookers in a day",
+      "text": "On Amazon Prime Day 2017 Instant Pot sold about 250,000 units across Canada, the US and Europe, a multi-cooker frenzy from a company founded only in 2009.",
+      "value": 250000,
+      "unit": "units",
+      "year": 2017,
+      "source": {
+        "title": "Global News - Instant Pot Prime Day sales",
+        "url": "https://globalnews.ca/news/3592496/amazon-prime-day-canada-instant-pot"
+      },
+      "weirdness": 0.45
+    },
+    {
+      "id": "kitchen-appliances-29",
+      "kind": "oddity",
+      "title": "The $400 juicer you could beat by hand",
+      "text": "In 2017 Bloomberg found that Juicero's Wi-Fi juice packs could be squeezed by bare hands about as well as by the $400 internet-connected press. The design world piled on, and Juicero offered customers refunds.",
+      "year": 2017,
+      "value": 400,
+      "unit": "USD",
+      "source": {
+        "title": "Dezeen - Yves Behar's Juicero juicer has its reputation shredded by social media",
+        "url": "https://www.dezeen.com/2017/04/20/yves-behar-juicero-juicer-reputation-shredded-social-media-design-technology-news/"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "kitchen-appliances-30",
+      "kind": "fact",
+      "title": "Robot chef, baby-food name",
+      "text": "The Thermomix descends from Vorwerk's 1961 VKM5 mixer; heating was added in 1971. In Italy and Portugal it is sold as 'Bimby'.",
+      "year": 1961,
+      "source": {
+        "title": "Wikipedia - Thermomix",
+        "url": "https://en.wikipedia.org/wiki/Thermomix"
+      },
+      "weirdness": 0.45
+    }
+  ],
+  "datasets": [
+    {
+      "id": "kitchen-appliances-ds1",
+      "title": "US households with a refrigerator",
+      "unit": "% of households",
+      "points": [
+        {
+          "label": "1931",
+          "value": 10.0
+        },
+        {
+          "label": "1933",
+          "value": 17.0
+        },
+        {
+          "label": "1935",
+          "value": 24.0
+        },
+        {
+          "label": "1937",
+          "value": 33.0
+        },
+        {
+          "label": "1939",
+          "value": 43.0
+        },
+        {
+          "label": "1941",
+          "value": 47.0
+        },
+        {
+          "label": "1943",
+          "value": 52.0
+        },
+        {
+          "label": "1945",
+          "value": 56.0
+        },
+        {
+          "label": "1947",
+          "value": 67.0
+        },
+        {
+          "label": "1949",
+          "value": 76.0
+        },
+        {
+          "label": "1951",
+          "value": 83.0
+        },
+        {
+          "label": "1953",
+          "value": 88.0
+        },
+        {
+          "label": "1955",
+          "value": 93.0
+        },
+        {
+          "label": "1957",
+          "value": 96.0
+        },
+        {
+          "label": "1960",
+          "value": 97.8
+        },
+        {
+          "label": "1963",
+          "value": 99.0
+        }
+      ],
+      "source": {
+        "title": "Our World in Data - Technology adoption by households in the US (Comin & Hobijn and others)",
+        "url": "https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states"
+      }
+    },
+    {
+      "id": "kitchen-appliances-ds2",
+      "title": "US households with a microwave oven",
+      "unit": "% of households",
+      "points": [
+        {
+          "label": "1975",
+          "value": 3.0
+        },
+        {
+          "label": "1980",
+          "value": 7.0
+        },
+        {
+          "label": "1982",
+          "value": 20.0
+        },
+        {
+          "label": "1983",
+          "value": 34.0
+        },
+        {
+          "label": "1986",
+          "value": 60.0
+        },
+        {
+          "label": "1992",
+          "value": 82.2
+        },
+        {
+          "label": "1998",
+          "value": 90.7
+        },
+        {
+          "label": "2003",
+          "value": 95.9
+        },
+        {
+          "label": "2005",
+          "value": 96.4
+        },
+        {
+          "label": "2010",
+          "value": 97.1
+        },
+        {
+          "label": "2014",
+          "value": 94.4
+        },
+        {
+          "label": "2017",
+          "value": 92.0
+        }
+      ],
+      "source": {
+        "title": "Our World in Data - Technology adoption by households in the US (Comin & Hobijn and others)",
+        "url": "https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states"
+      }
+    },
+    {
+      "id": "kitchen-appliances-ds3",
+      "title": "US households with a dishwasher",
+      "unit": "% of households",
+      "points": [
+        {
+          "label": "1922",
+          "value": 1.1
+        },
+        {
+          "label": "1950",
+          "value": 2.0
+        },
+        {
+          "label": "1955",
+          "value": 4.0
+        },
+        {
+          "label": "1960",
+          "value": 7.1
+        },
+        {
+          "label": "1965",
+          "value": 13.5
+        },
+        {
+          "label": "1970",
+          "value": 26.5
+        },
+        {
+          "label": "1975",
+          "value": 38.3
+        },
+        {
+          "label": "1978",
+          "value": 41.9
+        },
+        {
+          "label": "1992",
+          "value": 49.3
+        },
+        {
+          "label": "1998",
+          "value": 56.0
+        },
+        {
+          "label": "2003",
+          "value": 62.3
+        },
+        {
+          "label": "2010",
+          "value": 69.4
+        }
+      ],
+      "source": {
+        "title": "Our World in Data - Technology adoption by households in the US (Comin & Hobijn and others)",
+        "url": "https://ourworldindata.org/grapher/technology-adoption-by-households-in-the-united-states"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/turnspit.jpg",
+      "caption": "Turnspit dog, engraving after Harrison Weir, 1862",
+      "author": "H. Weir",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turnspitdog-1862.jpg"
+    },
+    {
+      "file": "img/papin.jpg",
+      "caption": "Papin-type steam digester ('marmite'), Musée d'histoire des sciences, Geneva",
+      "author": "Rama",
+      "license": "CC BY-SA 3.0 fr",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papin_Marmite-MHS_574_steam_digester_(cropped).jpg"
+    },
+    {
+      "file": "img/hoosier.jpg",
+      "caption": "Hoosier cabinet with tambour doors and slide-out work table",
+      "author": "Kepster578",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoosier_Cabinet_in_original_condition.jpg"
+    },
+    {
+      "file": "img/monitortop.jpg",
+      "caption": "1929 General Electric 'Monitor Top' refrigerator, Tallahassee Automobile Museum",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1929_General_Electric_%27Monitor_Top%27_Refrigerator,_Tallahassee_Automobile_Museum.jpg"
+    },
+    {
+      "file": "img/einstein.jpg",
+      "caption": "Einstein-Szilard refrigerator, US patent 1,781,541 drawing, annotated with phase colours",
+      "author": "Einstein/Szilard with annotations by P. Brandon Malloy",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Einstein_Refrigerator_pat1781541_clarified.jpg"
+    },
+    {
+      "file": "img/frankfurt.jpg",
+      "caption": "Frankfurt kitchen, 1926, forerunner of the modern fitted kitchen",
+      "author": "Unknown",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurterkueche.jpg"
+    },
+    {
+      "file": "img/radarange.jpg",
+      "caption": "An Amana Radarange microwave oven",
+      "author": "TaurusEmerald",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amana_Radarange_Microwave_Oven.jpg"
+    },
+    {
+      "file": "img/kitchendebate.jpg",
+      "caption": "Nixon and Khrushchev at the American National Exhibition in Moscow, 1959",
+      "author": "Thomas J. O'Halloran",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kitchen_debate.jpg"
+    },
+    {
+      "file": "img/toaster.jpg",
+      "caption": "A later Toastmaster-brand commercial toaster",
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toastmaster_toaster.JPG"
+    },
+    {
+      "file": "img/zeer.jpg",
+      "caption": "Clay pot cooler (pot-in-pot) filled with vegetables",
+      "author": "Peter Rinker",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonkrugk%C3%BChler,_Clay_pot_cooler,_Canari_Frigo.JPG"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+:root {
+  --bg: #07050a;
+  --ink: #f3ecdf;
+  --muted: #a99f92;
+  --panel: rgba(14, 10, 18, 0.86);
+  --line: rgba(255, 255, 255, 0.14);
+  --accent: #ff6a2a;
+  --serif: 'Fraunces', Georgia, serif;
+  --mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink); font-family: var(--serif); }
+canvas#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; }
+canvas#scene.hovering { cursor: pointer; }
+button, select { font: inherit; color: inherit; }
+.eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); }
+
+/* intro */
+#intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; background: radial-gradient(ellipse at center, rgba(20,8,20,0.6), rgba(5,3,8,0.96)); padding: 16px; transition: opacity 0.8s; }
+#intro.gone { opacity: 0; pointer-events: none; }
+.intro-inner { max-width: 640px; text-align: center; }
+#intro h1 { font-size: clamp(36px, 7vw, 76px); font-weight: 800; line-height: 0.95; margin: 12px 0 18px; letter-spacing: -0.02em; }
+#intro p { color: #d9cfc0; font-size: 18px; line-height: 1.5; }
+#intro .hint { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+#enter { margin: 22px 0 10px; padding: 14px 30px; font-size: 18px; background: var(--ink); color: #120a10; border: 0; border-radius: 999px; cursor: pointer; font-weight: 800; }
+#enter:disabled { opacity: 0.4; cursor: wait; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.chip { font-family: var(--mono); font-size: 11px; padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); display: inline-flex; align-items: center; gap: 6px; background: rgba(0,0,0,0.35); }
+.chip i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+/* hud */
+#hud { position: fixed; top: 0; left: 0; right: 0; z-index: 5; display: flex; justify-content: space-between; align-items: flex-start; padding: 14px 16px; pointer-events: none; gap: 12px; }
+#hud > * { pointer-events: auto; }
+.brand { display: flex; flex-direction: column; gap: 2px; }
+#creature-name { font-size: 22px; font-weight: 800; text-shadow: 0 2px 12px #000; }
+#run-select { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-family: var(--mono); font-size: 12px; }
+
+#legend { position: fixed; left: 16px; top: 76px; z-index: 5; display: flex; flex-direction: column; gap: 6px; max-height: calc(100% - 160px); overflow: auto; }
+#legend button { display: flex; align-items: center; gap: 8px; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px 6px 6px; cursor: pointer; text-align: left; font-size: 14px; }
+#legend button:hover { border-color: var(--ink); }
+#legend .sw { width: 22px; height: 22px; border-radius: 50%; flex: none; }
+
+#keys { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); z-index: 5; display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; max-width: calc(100% - 32px); }
+#keys button { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; font-family: var(--mono); font-size: 12px; }
+#keys button:hover, #keys button.on { border-color: var(--ink); background: rgba(255,255,255,0.12); }
+
+#tooltip { position: fixed; z-index: 15; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13px; max-width: 280px; }
+#tooltip .k { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); display: block; }
+
+/* card */
+#card { position: fixed; right: 16px; top: 70px; bottom: 70px; width: min(420px, calc(100% - 32px)); z-index: 10; background: var(--panel); backdrop-filter: blur(10px); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 12px; overflow: auto; padding: 22px 22px 26px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); }
+#card .close { position: absolute; top: 8px; right: 10px; background: none; border: 0; font-size: 26px; cursor: pointer; color: var(--muted); }
+#card h2 { font-size: 26px; line-height: 1.1; margin: 8px 0 12px; font-weight: 800; }
+#card p { line-height: 1.55; font-size: 16px; color: #e7dfd2; }
+#card img { width: 100%; border-radius: 6px; display: block; background: #222; }
+#card .credit { font-family: var(--mono); font-size: 10px; color: var(--muted); margin-top: 4px; }
+#card .big { font-family: var(--mono); font-size: 34px; font-weight: 700; color: var(--accent); }
+#card .src { font-family: var(--mono); font-size: 11px; color: var(--muted); word-break: break-word; }
+#card a { color: var(--accent); }
+#card .row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
+#card .row button { background: rgba(255,255,255,0.08); border: 1px solid var(--line); border-radius: 999px; padding: 7px 12px; cursor: pointer; font-family: var(--mono); font-size: 11px; }
+#card .row button:hover { border-color: var(--ink); }
+#card .mini { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 10px 0; cursor: pointer; }
+#card .mini:hover { border-color: var(--ink); }
+#card .mini b { display: block; margin: 4px 0; }
+#card .swatches { display: flex; gap: 4px; margin: 8px 0 14px; }
+#card .swatches i { flex: 1; height: 26px; border-radius: 4px; }
+#card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 13px; }
+#card dt { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); padding-top: 3px; }
+#card dd { margin: 0; }
+#card svg text { fill: var(--muted); font-family: var(--mono); font-size: 10px; }
+#card .credits-list { font-size: 12px; line-height: 1.45; }
+#card .credits-list li { margin-bottom: 8px; }
+
+@media (max-width: 700px) {
+  #legend { top: auto; bottom: 64px; left: 16px; right: 16px; flex-direction: row; overflow-x: auto; max-height: none; }
+  #legend button span.name { display: none; }
+  #legend button { padding: 4px; }
+  #card { top: auto; bottom: 120px; max-height: 55vh; }
+}

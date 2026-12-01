@@ -1,0 +1,401 @@
+{
+  "creatureName": "The Gall-Basalt Gothamosaur",
+  "blurb": "A feathered thing with a pressure-cooker heart and iron gall ink for blood, eating slowly through its own skin the way lava eats a coastline and builds a new one. It walks Manhattan's landfill shorelines in three-toed Spencerian loops, speaks only in grawlix and speech scrolls, and keeps a stuffed turnspit dog in its chest, still running in place.",
+  "collisions": [
+    {
+      "id": "c01",
+      "a": "penmanship-15",
+      "b": "lava-flow-28",
+      "title": "Doily, meet kīpuka",
+      "text": "Iron gall ink can eat a will until the page looks like a paper doily: islands of old paper ringed by burnt-out letters. A kīpuka is the same map drawn in rock, an island of older land surrounded by younger lava.",
+      "strength": 0.95
+    },
+    {
+      "id": "c02",
+      "a": "penmanship-16",
+      "b": "lava-flow-20",
+      "title": "The colour runs the wrong way",
+      "text": "Iron gall ink goes on pale grey and darkens to purplish black as it oxidises. Ol Doinyo Lengai's lava comes out black and turns white 'like snow'. Two flows that change colour after they land, in opposite directions.",
+      "strength": 0.85
+    },
+    {
+      "id": "c03",
+      "a": "penmanship-19",
+      "b": "dinosaurs-12",
+      "title": "Crow quill, crow sheen",
+      "text": "Crow feathers made the quill for tiny accounting hands; Microraptor's melanosomes say it was black with a crow's blue sheen. The bookkeeper's pen is a dinosaur's plumage, once removed.",
+      "strength": 0.9
+    },
+    {
+      "id": "c04",
+      "a": "penmanship-18",
+      "b": "nyc-history-11",
+      "title": "Same ink, melted king",
+      "text": "The Declaration was written in iron gall ink; in New York, its reading sent George III's gilded lead statue to the melting pot and out as 42,088 musket balls. One document, two ways of turning a king into small dark marks.",
+      "strength": 0.85
+    },
+    {
+      "id": "c05",
+      "a": "penmanship-21",
+      "b": "nyc-history-04",
+      "title": "Picket-fence script",
+      "text": "Minims make Gothic words look like a picket fence of identical strokes. Wall Street began as an actual fence of sharpened timber planks, and like a run of minims it was mostly stripped for parts before anyone could read it properly.",
+      "strength": 0.8
+    },
+    {
+      "id": "c06",
+      "a": "penmanship-22",
+      "b": "dinosaurs-10",
+      "title": "A gait made of ink",
+      "text": "Ductus lets you recognise a writer by the order and speed of their strokes, 'like a gait made of ink'. Hitchcock read three-toed tracks the same way and named a science after it: ichnology is graphology for feet, except it worked.",
+      "strength": 0.9
+    },
+    {
+      "id": "c07",
+      "a": "penmanship-26",
+      "b": "dinosaurs-06",
+      "title": "Read it in the mirror",
+      "text": "Leonardo wrote his private notes backwards; Cope built Elasmosaurus with its head on its tail. Both are reversals, but only one was on purpose.",
+      "strength": 0.75
+    },
+    {
+      "id": "c08",
+      "a": "penmanship-29",
+      "b": "nyc-history-12",
+      "title": "The fool's watermark",
+      "text": "Foolscap paper is named for a jester's cap watermark; Washington Irving named New York 'Gotham' after a village of proverbial fools. The city was printed on fool's paper from the start.",
+      "strength": 0.85
+    },
+    {
+      "id": "c09",
+      "a": "penmanship-02",
+      "b": "graphic-novels-28",
+      "title": "Handwriting goes corporate",
+      "text": "Coca-Cola is a Spencerian penmanship specimen frozen into a brand; Comic Sans is comic-book hand lettering frozen into a font. Both took one person's pen and made it everyone's.",
+      "strength": 0.8
+    },
+    {
+      "id": "c10",
+      "a": "penmanship-12",
+      "b": "graphic-novels-23",
+      "title": "Write until the end",
+      "text": "Madarasz, the fastest pen in America, wrote a Christmas greeting on the day he was stricken. Tezuka, 150,000 pages in, begged his nurse to let him work. Two hands that only stopped when the body did.",
+      "strength": 0.85
+    },
+    {
+      "id": "c11",
+      "a": "penmanship-07",
+      "b": "kitchen-appliances-16",
+      "title": "Radar loops, radar popcorn",
+      "text": "The Palmer Scan swings a radar antenna in schoolroom ovals; a Raytheon magnetron melted Percy Spencer's candy bar. Radar learned its loops from cursive drills and its cooking from a pocket.",
+      "strength": 0.9
+    },
+    {
+      "id": "c12",
+      "a": "penmanship-01",
+      "b": "lava-flow-01",
+      "title": "Pebble versus clinker",
+      "text": "Spencer built a script out of smooth stream-pebble ovals. Hawaiian splits lava into pāhoehoe, smooth and unbroken, and ʻaʻā, stony and rough. Spencerian is a pāhoehoe hand; the Palmer drill is what happens when you shear it.",
+      "strength": 0.8
+    },
+    {
+      "id": "c13",
+      "a": "penmanship-24",
+      "b": "lava-flow-03",
+      "title": "Words that run and fall",
+      "text": "'Cursive' comes from currere, to run; 'lava' first meant a stream caused by sudden rain, from labes, a slide. Both words were born describing something flowing downhill.",
+      "strength": 0.75
+    },
+    {
+      "id": "c14",
+      "a": "penmanship-28",
+      "b": "graphic-novels-07",
+      "title": "Conventions have to be learned",
+      "text": "Only freehand printing lit up four-year-olds' reading circuit; a thought bubble baffled soldiers who had never met one. Neither letters nor balloons are self-explanatory: the brain has to be drawn into them.",
+      "strength": 0.7
+    },
+    {
+      "id": "c15",
+      "a": "kitchen-appliances-03",
+      "b": "lava-flow-06",
+      "title": "Steam with nowhere to go",
+      "text": "Papin's sealed digester softened bones with trapped steam until it needed a safety valve. Limu o Pele forms when trapped seawater flashes to steam inside lava and bursts the bubbles: a digester with no valve.",
+      "strength": 0.9
+    },
+    {
+      "id": "c16",
+      "a": "kitchen-appliances-29",
+      "b": "lava-flow-26",
+      "title": "Squeezed",
+      "text": "Juicero's $400 press could be beaten by bare hands squeezing the pack. Io is squeezed by Jupiter's tides into 400 volcanoes. Same verb; only one of them got refunds.",
+      "strength": 0.7
+    },
+    {
+      "id": "c17",
+      "a": "kitchen-appliances-22",
+      "b": "lava-flow-29",
+      "title": "Toy oven, real lava",
+      "text": "Kenner's Easy-Bake baked cakes over two light bulbs; Syracuse kids roast hot dogs over 1,200 °C basalt from a tilt furnace. The span of home cooking runs from 100 watts to a volcano in a lab.",
+      "strength": 0.85
+    },
+    {
+      "id": "c18",
+      "a": "kitchen-appliances-21",
+      "b": "dinosaurs-11",
+      "title": "Colours with release dates",
+      "text": "Appliance colours launched by year: Coppertone 1964, Avocado 1966, Harvest Gold 1968. Dinosaur colours are being released the same way, study by study: ginger with a striped tail, then a bandit mask added in 2017.",
+      "strength": 0.85
+    },
+    {
+      "id": "c19",
+      "a": "kitchen-appliances-02",
+      "b": "dinosaurs-04",
+      "title": "Known only by the model",
+      "text": "Whiskey, a stuffed turnspit in a Welsh museum, is the best clue to what a vanished breed looked like. Hawkins's Crystal Palace beasts are Victorian guesses frozen in place. Both are extinct animals preserved as someone's best attempt.",
+      "strength": 0.85
+    },
+    {
+      "id": "c20",
+      "a": "kitchen-appliances-03",
+      "b": "dinosaurs-22",
+      "title": "The bone digester",
+      "text": "Papin's machine was built to soften bones under pressure; 68 million years of pressure left a T. rex bone with collagen that matched chicken. Deep time is the slowest pressure cooker, and it also ends at chicken.",
+      "strength": 0.9
+    },
+    {
+      "id": "c21",
+      "a": "kitchen-appliances-20",
+      "b": "dinosaurs-03",
+      "title": "Dinner inside the exhibit",
+      "text": "Nixon and Khrushchev argued in a model house sliced in half for viewing; Owen's party dined inside the mould of a half-built Iguanodon. Both were publicity stunts staged inside a cutaway.",
+      "strength": 0.85
+    },
+    {
+      "id": "c22",
+      "a": "kitchen-appliances-23",
+      "b": "nyc-history-14",
+      "title": "The disposer had legs",
+      "text": "Before John Hammes built a sink grinder for dinner scraps, New York ran on 20,000 pigs eating trash in the street. The garbage disposer is a pig that learned to live under the sink.",
+      "strength": 0.85
+    },
+    {
+      "id": "c23",
+      "a": "kitchen-appliances-06",
+      "b": "nyc-history-18",
+      "title": "Pressure versus gravity",
+      "text": "Cochrane's dishwasher cleaned with water pressure instead of scrubbers; the Croton Aqueduct delivered water by gravity alone, 41 miles in 22 hours. One machine pushes water, one city lets it fall.",
+      "strength": 0.7
+    },
+    {
+      "id": "c24",
+      "a": "kitchen-appliances-24",
+      "b": "graphic-novels-11",
+      "title": "The machine that wakes you",
+      "text": "Teasmade is an alarm clock that pours tea; every Little Nemo episode ends with the boy waking up or falling out of bed. Slumberland needs a kettle on the nightstand.",
+      "strength": 0.75
+    },
+    {
+      "id": "c25",
+      "a": "kitchen-appliances-18",
+      "b": "graphic-novels-30",
+      "title": "Price arcs in opposite directions",
+      "text": "The microwave fell from about $5,000 to $495 in twenty years; Action Comics #1 rose from 10 cents to $15 million. One went from a lab giant to a countertop, the other from newsstand to vault.",
+      "strength": 0.75
+    },
+    {
+      "id": "c26",
+      "a": "kitchen-appliances-14",
+      "b": "graphic-novels-18",
+      "title": "Interlocking",
+      "text": "The Mixmaster's two beaters interlocked; Ben-Day green is cyan and yellow dots interleaved. Mixing, in both cases, is two patterns that never quite touch.",
+      "strength": 0.8
+    },
+    {
+      "id": "c27",
+      "a": "graphic-novels-20",
+      "b": "nyc-history-15",
+      "title": "Everyone moves into Dropsie Avenue",
+      "text": "Eisner set the first 'graphic novel' in a Bronx tenement; New York's tenants all moved house at 9 a.m. on May 1. A tenement is a comic page: stacked panels, and on Moving Day every panel changes at once.",
+      "strength": 0.8
+    },
+    {
+      "id": "c28",
+      "a": "graphic-novels-16",
+      "b": "nyc-history-26",
+      "title": "The week of the Crash",
+      "text": "Lynd Ward's Gods' Man came out a week before the 1929 crash; the Chrysler spire rose from inside its crown the day before it began. An artist who trades his soul for a magic brush, and a tower that hid its spire until the last moment.",
+      "strength": 0.85
+    },
+    {
+      "id": "c29",
+      "a": "graphic-novels-28",
+      "b": "nyc-history-12",
+      "title": "Gotham's handwriting",
+      "text": "Irving's 1807 insult named New York after a village of fools; Comic Sans was modelled on The Dark Knight Returns lettering. A city's mocking nickname and a font everyone mocks, both stuck long past the joke.",
+      "strength": 0.8
+    },
+    {
+      "id": "c30",
+      "a": "graphic-novels-12",
+      "b": "dinosaurs-30",
+      "title": "Rice-paper dinosaur",
+      "text": "Winsor McCay drew about 4,000 rice-paper drawings for Little Nemo and about 10,000 for Gertie the Dinosaur. The first animated dinosaur was hand-written, one frame at a time, like a very long letter.",
+      "strength": 0.8
+    },
+    {
+      "id": "c31",
+      "a": "graphic-novels-27",
+      "b": "dinosaurs-09",
+      "title": "The walking dead are banned",
+      "text": "The 1954 Comics Code outlawed the walking dead; Brontosaurus came back from the dead in 2015 anyway. Science has no Code Authority.",
+      "strength": 0.8
+    },
+    {
+      "id": "c32",
+      "a": "graphic-novels-14",
+      "b": "lava-flow-04",
+      "title": "Brush gone wild",
+      "text": "Hokusai glossed manga as 'brush gone wild'; lava fountains spin Pele's hair, golden glass threads up to 2 m long that snag on power poles. A volcano sketching loose strokes in the wind.",
+      "strength": 0.85
+    },
+    {
+      "id": "c33",
+      "a": "graphic-novels-08",
+      "b": "lava-flow-05",
+      "title": "Sweat drop, volcanic tear",
+      "text": "Manga marks embarrassment with a single sweat drop and sleep with an inflating bubble. Lava's version is Pele's tears: jet-black glass droplets often stuck to the end of a strand of hair.",
+      "strength": 0.75
+    },
+    {
+      "id": "c34",
+      "a": "graphic-novels-05",
+      "b": "lava-flow-19",
+      "title": "To be continued (for 35 years)",
+      "text": "The Glasgow Looking Glass is said to have coined 'To be continued'. Puʻu ʻŌʻō took it literally, running from 1983 to 2018 as the longest-lived rift-zone eruption in two centuries.",
+      "strength": 0.8
+    },
+    {
+      "id": "c35",
+      "a": "dinosaurs-05",
+      "b": "nyc-history-11",
+      "title": "Smashed idols",
+      "text": "Hawkins's Central Park dinosaurs were sledgehammered and buried in the park; the gilded George III at Bowling Green was toppled and melted into bullets. New York has a habit of breaking its statues and keeping the pieces.",
+      "strength": 0.9
+    },
+    {
+      "id": "c36",
+      "a": "dinosaurs-24",
+      "b": "nyc-history-20",
+      "title": "The Western Tornado",
+      "text": "Parasaurolophus blew air through a looping crest for a low rumble; Beach pushed a subway car with a 48-ton blower, and reversed it to suck the car back. Both are giant wind instruments built around a tube.",
+      "strength": 0.8
+    },
+    {
+      "id": "c37",
+      "a": "nyc-history-09",
+      "b": "lava-flow-17",
+      "title": "Making new land",
+      "text": "Lower Manhattan's street names are fossil shorelines, pushed out by landfill; Kīlauea's 2018 eruption built about 875 acres of new land in the ocean. One coast grows by rubbish, the other by rock.",
+      "strength": 0.9
+    },
+    {
+      "id": "c38",
+      "a": "nyc-history-16",
+      "b": "lava-flow-18",
+      "title": "A body of water erased",
+      "text": "Collect Pond, the city's drinking-water source, was filled in and sank into the Five Points slum. In 2018 lava filled Kapoho Bay in two days and boiled away Green Lake. Water bodies vanish under fill, slow or fast.",
+      "strength": 0.85
+    },
+    {
+      "id": "c39",
+      "a": "dinosaurs-26",
+      "b": "lava-flow-11",
+      "title": "Bombs as earth science",
+      "text": "The only undisputed Spinosaurus was lost in a bombing raid on Munich; Army planes bombed a Mauna Loa flow in 1935, and the effect was likely coincidence. One bombing destroyed a fossil, the other barely touched a lava flow.",
+      "strength": 0.8
+    },
+    {
+      "id": "c40",
+      "a": "dinosaurs-29",
+      "b": "lava-flow-14",
+      "title": "Slow poison from a fissure",
+      "text": "The Deccan Traps poured out lava in pulses around the extinction; Laki's fluorine fallout killed 80% of Iceland's sheep. A small-scale rehearsal of how a fissure can kill without ever touching you.",
+      "strength": 0.7
+    }
+  ],
+  "chimeras": [
+    {
+      "title": "Pele's Copperplate",
+      "text": "A quill cut from a crow-black Microraptor feather (dinosaurs-12, penmanship-19), with a nib spun from Pele's hair (lava-flow-04), dipped in iron gall ink that darkens on the page and then burns through it like a lava front (penmanship-14, penmanship-16). Every letter it writes eventually becomes a kīpuka (lava-flow-28).",
+      "topics": [
+        "penmanship",
+        "lava-flow",
+        "dinosaurs"
+      ]
+    },
+    {
+      "title": "The Monitor-Top Iguanodon",
+      "text": "Hawkins's half-built Iguanodon mould, the one men dined inside (dinosaurs-03), fitted with a round compressor turret on its back like GE's Monitor-Top (kitchen-appliances-11) and set in Central Park (dinosaurs-05). It keeps the dinner cold until the sledgehammers arrive.",
+      "topics": [
+        "dinosaurs",
+        "kitchen-appliances",
+        "nyc-history"
+      ]
+    },
+    {
+      "title": "The Slumberland Pneumatic",
+      "text": "Beach's secret air-powered subway car (nyc-history-20) shoots Little Nemo panel to panel (graphic-novels-11) along a tunnel that gets bricked up and found again (nyc-history-21). At the last panel a Teasmade (kitchen-appliances-24) pours tea, and Nemo wakes up.",
+      "topics": [
+        "nyc-history",
+        "graphic-novels",
+        "kitchen-appliances"
+      ]
+    },
+    {
+      "title": "The Laki Digester",
+      "text": "Papin's sealed bone digester (kitchen-appliances-03) scaled up to a 25 km fissure (lava-flow-13), with the Croton Aqueduct (nyc-history-18) feeding it by gravity. The waste heat runs central heating, Heimaey-style (lava-flow-10), and the safety valve sounds like an Instant Pot on Prime Day (kitchen-appliances-28).",
+      "topics": [
+        "kitchen-appliances",
+        "lava-flow",
+        "nyc-history"
+      ]
+    },
+    {
+      "title": "Ben-Day Melanosome Press",
+      "text": "A press that prints dinosaurs in their recovered colours, ginger rings and bandit masks (dinosaurs-11), reddish countershading (dinosaurs-13), using only same-size Ben-Day dots (graphic-novels-18), with each colour given a release year like Avocado and Harvest Gold (kitchen-appliances-21).",
+      "topics": [
+        "dinosaurs",
+        "graphic-novels",
+        "kitchen-appliances"
+      ]
+    },
+    {
+      "title": "The Ductus Trackway",
+      "text": "A Palmer drill at 200 downstrokes a minute (penmanship-05), written boustrophedon like an ox ploughing (penmanship-23), lays down three-toed tracks that Hitchcock would read as giant birds (dinosaurs-10). The ink is ropy pāhoehoe (lava-flow-01), and the whole trail is told without words, like a woodcut novel (graphic-novels-15).",
+      "topics": [
+        "penmanship",
+        "dinosaurs",
+        "lava-flow",
+        "graphic-novels"
+      ]
+    },
+    {
+      "title": "The Minim Palisade",
+      "text": "Wall Street's sharpened-plank wall (nyc-history-04) rebuilt as a line of Gothic minims that nobody can read (penmanship-21). The Chrysler spire hides inside it (nyc-history-26), and the woodcut artist with the magic brush from Gods' Man (graphic-novels-16) carves it one week before the crash.",
+      "topics": [
+        "nyc-history",
+        "penmanship",
+        "graphic-novels"
+      ]
+    },
+    {
+      "title": "Kīpuka Kitchen",
+      "text": "A Frankfurt galley kitchen (kitchen-appliances-13) left standing as an island of older land while new lava flows around it (lava-flow-28), kept cool by a pot-in-pot zeer (kitchen-appliances-26). The scraps go out the door to New York's 20,000 street pigs (nyc-history-14).",
+      "topics": [
+        "kitchen-appliances",
+        "lava-flow",
+        "nyc-history"
+      ]
+    }
+  ]
+}

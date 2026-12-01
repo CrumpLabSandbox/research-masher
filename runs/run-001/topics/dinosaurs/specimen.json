@@ -1,0 +1,638 @@
+{
+  "topic": "Dinosaurs",
+  "slug": "dinosaurs",
+  "tagline": "Fearfully great lizards that turned out to be ginger, glossy, hollow-boned and still pecking at your bird feeder.",
+  "summary": "Dinosaurs entered science as a joke and a dinner party: a thigh bone captioned 'Scrotum humanum' in 1763, Richard Owen's 1842 'fearfully great lizards', and a New Year's Eve banquet served inside a plaster Iguanodon. In America the Cope-Marsh Bone Wars flooded museums with names (and a skull stuck on the wrong end of a tail), while Central Park's first dinosaur museum was smashed with sledgehammers.\n\nModern paleontology reads colour from fossil melanosomes: ginger striped Sinosauropteryx, crow-glossy Microraptor, a reddish armoured Borealopelta still wearing camouflage. Sauropods were air-filled giants with 15-metre necks; Parasaurolophus blew low notes through a looping crest; eggs took months, not weeks, to hatch.\n\nIt ended on a spring day 66 million years ago, when a 10 km asteroid hit Yucatan while India's Deccan Traps bled lava. The survivors are birds, which is why T. rex collagen looked most like chicken.",
+  "style": {
+    "palette": [
+      "#E8DCC4",
+      "#C98E5A",
+      "#B5582A",
+      "#6B3A26",
+      "#121826",
+      "#2E5C8A",
+      "#F4F1E8"
+    ],
+    "materials": [
+      "fossilised bone",
+      "sandstone matrix",
+      "iridescent keratin",
+      "painted Victorian plaster",
+      "osteoderm armour"
+    ],
+    "textures": [
+      "porous pneumatic bone",
+      "ginger-and-cream banding",
+      "pebbled scale skin",
+      "plaster cracks",
+      "feather filament fuzz",
+      "sediment layering"
+    ],
+    "motion": "snap",
+    "motionNotes": "long vertebral chains sway slowly like sauropod necks, then snap shut like jaws or a tail club; occasional bird-like head-bob",
+    "primitive": "segmented",
+    "geometryNotes": "chains of hollow vertebrae tapering to whip tails; three-toed footprint decals; looping hollow crest tubes; scattered egg-shaped nodes; armour plates studding the spine",
+    "speed": 0.35,
+    "roughness": 0.65,
+    "glow": 0.2,
+    "density": 0.55,
+    "sound": {
+      "character": "sub-bass crest honk sliding in pitch, dry bone clacks, rumbling footfalls, distant impact boom",
+      "baseFreqHz": 40,
+      "waveform": "triangle",
+      "noise": 0.35,
+      "rhythm": "sparse",
+      "tempoBpm": 48
+    },
+    "keywords": [
+      "melanosome",
+      "vertebrae",
+      "Bone Wars",
+      "Iguanodon",
+      "countershading",
+      "iridescent",
+      "sauropod",
+      "crest",
+      "ichnology",
+      "Chicxulub",
+      "pheomelanin",
+      "Victorian plaster",
+      "hollow bones",
+      "egg"
+    ]
+  },
+  "findings": [
+    {
+      "id": "dinosaurs-01",
+      "kind": "word",
+      "title": "Scrotum humanum",
+      "text": "The first published name attached to a dinosaur bone (1763) was 'Scrotum humanum': Richard Brookes captioned Robert Plot's drawing of the knobbly end of a Megalosaurus femur after the body part it resembled. The name was later formally set aside as a forgotten name.",
+      "year": 1763,
+      "image": "img/scrotum-humanum.jpg",
+      "source": {
+        "title": "Curious Questions: How did a scrotum joke confuse paleontologists for generations? (Country Life)",
+        "url": "https://www.countrylife.co.uk/nature/curious-questions-how-did-a-scrotum-joke-confuse-paleontologists-for-generations-275404"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "dinosaurs-02",
+      "kind": "word",
+      "title": "'Fearfully great', not 'terrible'",
+      "text": "Richard Owen coined Dinosauria in his 1842 report on British fossil reptiles, grouping just three animals: Megalosaurus, Iguanodon and Hylaeosaurus. Owen's own gloss of deinos was 'fearfully great', a nod to their size, not 'terrible'.",
+      "year": 1842,
+      "source": {
+        "title": "How dinosaurs got their name (Natural History Museum)",
+        "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-got-their-name.html"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "dinosaurs-03",
+      "kind": "object",
+      "title": "Dinner inside an Iguanodon",
+      "text": "On New Year's Eve 1853, around twenty men of science and the press dined inside the mould of Benjamin Waterhouse Hawkins's half-built Iguanodon at the Crystal Palace, with Owen seated in a nook in the beast's head. It was a publicity stunt, illustrated in the Illustrated London News.",
+      "year": 1853,
+      "image": "img/hawkins-iguanodon.jpg",
+      "source": {
+        "title": "Benchmarks: December 31, 1853: Dinner in a dinosaur (Earth Magazine)",
+        "url": "https://www.earthmagazine.org/article/benchmarks-december-31-1853-dinner-dinosaur/"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "dinosaurs-04",
+      "kind": "image",
+      "title": "The Crystal Palace beasts still stand",
+      "text": "Most of Hawkins's 1850s sculptures are still on display around the lake in Crystal Palace Park, south London, stout and quadrupedal, frozen in Victorian guesswork.",
+      "image": "img/crystal-palace-iguanodon.jpg",
+      "source": {
+        "title": "Crystal Palace Dinosaurs (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Crystal_Palace_Dinosaurs"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "dinosaurs-05",
+      "kind": "oddity",
+      "title": "Central Park's smashed dinosaurs",
+      "text": "Hawkins was building a Paleozoic Museum in New York's Central Park when, on 3 May 1871, men with sledgehammers smashed his finished models and their moulds. The pieces were reportedly buried in the park; Boss Tweed took the blame for 150 years, but a 2023 study points instead at park commissioner Henry Hilton.",
+      "year": 1871,
+      "source": {
+        "title": "Culprit behind destruction of New York's first dinosaur museum revealed (University of Bristol)",
+        "url": "https://www.bristol.ac.uk/news/2023/may/culprit-behind-destruction-of-dinosaur-museum-revealed-.html"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "dinosaurs-06",
+      "kind": "oddity",
+      "title": "Head on the wrong end",
+      "text": "In 1868 Edward Drinker Cope restored the sea reptile Elasmosaurus with its skull on the tip of its tail, mistaking tail vertebrae for neck. Joseph Leidy pointed out the error in 1870; Cope tried to recall every copy, and Othniel Marsh brought it up for decades.",
+      "year": 1868,
+      "image": "img/cope-elasmosaurus.jpg",
+      "source": {
+        "title": "Elasmosaurus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Elasmosaurus"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "dinosaurs-07",
+      "kind": "quote",
+      "title": "Cope shrugs",
+      "text": "Answering Marsh in the New York Herald feud of 1890, Cope summed up the Elasmosaurus blunder: \"I made a mistake. I corrected it. It's ancient history.\"",
+      "year": 1890,
+      "source": {
+        "title": "The Cope-Marsh feud in the New York Herald (Oceans of Kansas)",
+        "url": "https://oceansofkansas.com/NYHerald.html"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "dinosaurs-08",
+      "kind": "stat",
+      "title": "Bone Wars body count",
+      "text": "The Cope-Marsh rivalry produced a flood of names: Marsh is credited with about 80 new dinosaur species and Cope with 56, many later found to be duplicates that paleontologists are still pruning.",
+      "value": 136,
+      "unit": "species named (80 + 56)",
+      "source": {
+        "title": "They were rock stars of paleontology—and their feud was legendary (National Geographic)",
+        "url": "https://www.nationalgeographic.com/history/article/bone-wars-paleontology-feud"
+      },
+      "weirdness": 0.45
+    },
+    {
+      "id": "dinosaurs-09",
+      "kind": "oddity",
+      "title": "Brontosaurus came back from the dead",
+      "text": "Elmer Riggs sank Marsh's Brontosaurus into Apatosaurus in 1903. In 2015 a study of nearly 500 anatomical traits across diplodocid specimens split it out again, chiefly on its higher, narrower neck.",
+      "year": 2015,
+      "source": {
+        "title": "Why was the name 'Brontosaurus' brought back from the dead? (Live Science)",
+        "url": "https://www.livescience.com/animals/dinosaurs/why-was-the-name-brontosaurus-brought-back-from-the-dead"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "dinosaurs-10",
+      "kind": "oddity",
+      "title": "Noah's Raven",
+      "text": "Three-toed tracks dug up in Massachusetts in 1802 were explained locally as the footprints of 'Noah's Raven'. Edward Hitchcock later catalogued thousands of such prints, founded ichnology, and insisted to the end they were made by giant birds — which, in a sense, they were.",
+      "year": 1802,
+      "source": {
+        "title": "The First Scientist to Study Dinosaur Footprints Thought Giant Birds Made Them (Atlas Obscura)",
+        "url": "https://atlasobscura.com/articles/edward-hitchcock-dinosaur-fossils-footprints-birds-amherst"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "dinosaurs-11",
+      "kind": "fact",
+      "title": "Ginger with a striped tail",
+      "text": "Sinosauropteryx, the first non-bird dinosaur found with feather-like fuzz, was ginger with pale rings down its tail, read from the shapes of fossil melanosomes. A 2017 study added countershading and a 'bandit mask' across the eyes.",
+      "image": "img/sinosauropteryx.jpg",
+      "source": {
+        "title": "We discovered this dinosaur had stripes (The Conversation)",
+        "url": "https://theconversation.com/we-discovered-this-dinosaur-had-stripes-and-that-tells-us-a-lot-about-how-it-lived-86170"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "dinosaurs-12",
+      "kind": "fact",
+      "title": "Glossy as a crow",
+      "text": "Long, narrow melanosomes in a four-winged Microraptor fossil suggest it was black with a weak blue iridescent sheen like a crow or grackle: the earliest record of iridescent feathers.",
+      "year": 2012,
+      "source": {
+        "title": "New Finding: Dinosaur's Feathers Were Black with Iridescent Sheen (AMNH)",
+        "url": "https://www.amnh.org/explore/news-blogs/research-posts/new-finding-dinosaur-s-feathers-were-black-with-iridescent-sheen"
+      },
+      "weirdness": 0.65
+    },
+    {
+      "id": "dinosaurs-13",
+      "kind": "oddity",
+      "title": "A tank in camouflage",
+      "text": "Borealopelta, an armoured nodosaur found by a mining machine operator in an Alberta oil-sands mine in 2011, kept its skin and armour in 3D. Chemical traces of the reddish pigment pheomelanin suggest it was reddish-brown and countershaded, an armoured tank still dressed in camouflage.",
+      "year": 2011,
+      "image": "img/borealopelta.jpg",
+      "source": {
+        "title": "Nodosaur dinosaur fossil study: Borealopelta coloration (National Geographic)",
+        "url": "https://www.nationalgeographic.com/science/article/nodosaur-dinosaur-fossil-study-borealopelta-coloration-science"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "dinosaurs-14",
+      "kind": "fact",
+      "title": "Bat-winged dinosaur",
+      "text": "Yi qi ('strange wing'), a small Jurassic theropod from China, had a long rod-like bone sprouting from each wrist with patches of membrane between it and the fingers — a bat-like wing on a feathered dinosaur. Its name is among the shortest possible.",
+      "year": 2015,
+      "source": {
+        "title": "Chinese dinosaur had bat-like wings and feathers (National Geographic)",
+        "url": "https://www.nationalgeographic.com/science/article/chinese-dinosaur-had-bat-like-wings-and-feathers"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "dinosaurs-15",
+      "kind": "oddity",
+      "title": "Arms looking for a body",
+      "text": "In 1965 a pair of 6-foot (about 1.8 m) clawed arms was dug out of the Gobi with almost nothing else. Only in 2014 did new skeletons reveal the owner, Deinocheirus: an 11-metre ostrich-dinosaur with a hump, a toothless duck-like bill and fish scales in its gut.",
+      "year": 1965,
+      "source": {
+        "title": "Bigger than a T. rex, with a duck's bill, huge arms and a hump (NPR)",
+        "url": "https://www.npr.org/2014/10/22/357622139/bigger-than-a-t-rex-with-a-ducks-bill-huge-arms-and-a-hump"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "dinosaurs-16",
+      "kind": "stat",
+      "title": "500 teeth, all in front",
+      "text": "Nigersaurus packed more than 500 replaceable teeth into its mouth, with columns of spare teeth stacked behind each working one.",
+      "value": 500,
+      "unit": "teeth",
+      "source": {
+        "title": "What dinosaur has 500 teeth? (National Geographic)",
+        "url": "https://www.nationalgeographic.com/science/article/what-dinosaur-has-500-teeth-nigersaurus"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "dinosaurs-17",
+      "kind": "word",
+      "title": "Destroyer of shins",
+      "text": "The ankylosaur Zuul crurivastator is named for the Ghostbusters demon whose face its horned skull resembles; crurivastator is Latin for 'destroyer of shins', after its sledgehammer tail club.",
+      "year": 2017,
+      "source": {
+        "title": "New dinosaur resurrects a demon from Ghostbusters (Science News)",
+        "url": "https://www.sciencenews.org/article/new-dinosaur-resurrects-demon-ghostbusters"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "dinosaurs-18",
+      "kind": "stat",
+      "title": "A 15-metre neck",
+      "text": "Mamenchisaurus sinocanadorum's neck is estimated at about 15.1 m, the longest confidently inferred for any sauropod — extrapolated from a handful of bones.",
+      "value": 15.1,
+      "unit": "m",
+      "source": {
+        "title": "Longest-ever necked dinosaur discovered in China (Natural History Museum)",
+        "url": "https://www.nhm.ac.uk/discover/news/2023/march/longest-ever-necked-dinosaur-discovered-in-china.html"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "dinosaurs-19",
+      "kind": "fact",
+      "title": "Hollow, air-filled giants",
+      "text": "Sauropod vertebrae were riddled with air sacs, a bird-like trick that kept the bones light yet strong and forced paleontologists to rethink how heavy titanosaurs really were.",
+      "source": {
+        "title": "Why were dinosaurs so big? (Natural History Museum)",
+        "url": "https://www.nhm.ac.uk/discover/why-were-dinosaurs-so-big.html"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "dinosaurs-20",
+      "kind": "stat",
+      "title": "Bite of a tyrant",
+      "text": "Computer models of T. rex jaw muscles put the force at one back tooth at 35,000 to 57,000 newtons, roughly ten times an alligator's bite.",
+      "value": 57000,
+      "unit": "N",
+      "source": {
+        "title": "T. rex bite (National Geographic)",
+        "url": "https://www.nationalgeographic.com/science/article/120228-t-rex-bite-bates-science-biology-letters-dinosaurs"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "dinosaurs-21",
+      "kind": "stat",
+      "title": "Teenage growth spurt",
+      "text": "At its fastest, a growing T. rex may have put on about 1,790 kg a year. Sue, the famous Chicago skeleton, died at around 28.",
+      "value": 1790,
+      "unit": "kg per year",
+      "source": {
+        "title": "Tyrannosaurus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Tyrannosaurus"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "dinosaurs-22",
+      "kind": "fact",
+      "title": "Tastes like chicken (sort of)",
+      "text": "Collagen fragments pulled from a 68-million-year-old T. rex bone in 2007 most closely matched chicken collagen — though chicken was simply the closest relative in the database at the time.",
+      "year": 2007,
+      "source": {
+        "title": "T. rex protein sequenced, similar to chicken (Scientific American)",
+        "url": "https://www.scientificamerican.com/article/t-rex-protein-sequenced-similar-to-chicken/"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "dinosaurs-23",
+      "kind": "stat",
+      "title": "Three to six months in the egg",
+      "text": "Daily growth lines in embryonic teeth show Protoceratops eggs took about 83 days to hatch and Hypacrosaurus eggs about 171 days — reptile-slow, not bird-fast.",
+      "value": 171,
+      "unit": "days",
+      "source": {
+        "title": "Dinosaur eggs took 3 to 6 months to hatch (AMNH)",
+        "url": "https://amnh.org/about/press-center/dinosaur-eggs-took-3-to-6-months-to-hatch"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "dinosaurs-24",
+      "kind": "fact",
+      "title": "A trombone on its head",
+      "text": "Sandia scientists CT-scanned a Parasaurolophus skull and simulated air blowing through the hollow, looping crest. It produced a resonant low rumble that could shift in pitch; one early estimate suggested calls below 10 Hz.",
+      "image": "img/parasaurolophus-skull.jpg",
+      "source": {
+        "title": "Scientists use digital paleontology to produce voice of Parasaurolophus (Sandia)",
+        "url": "https://newsreleases.sandia.gov/scientists-use-digital-paleontology-to-produce-voice-of-parasaurolophus-dinosaur/"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "dinosaurs-25",
+      "kind": "fact",
+      "title": "A feathered link",
+      "text": "Archaeopteryx, the feathered Jurassic bird-dinosaur, arrived just in time to be enlisted: Hitchcock's last book (1865) used it to rescue his claim that the Connecticut Valley tracks were made by birds.",
+      "image": "img/berlin-archaeopteryx.jpg",
+      "source": {
+        "title": "Hitchcock's primeval birds (Smithsonian)",
+        "url": "https://www.smithsonianmag.com/science-nature/hitchcocks-primeval-birds-9861470/"
+      },
+      "weirdness": 0.45
+    },
+    {
+      "id": "dinosaurs-26",
+      "kind": "oddity",
+      "title": "Lost in an air raid",
+      "text": "The only undisputed Spinosaurus aegyptiacus specimen was destroyed in a British bombing raid on Munich on the night of 24/25 April 1944. Ernst Stromer had begged for it to be moved; now only his drawings and a few photos remain.",
+      "year": 1944,
+      "source": {
+        "title": "Ernst Stromer (Linda Hall Library)",
+        "url": "https://www.lindahall.org/about/news/scientist-of-the-day/ernst-stromer/"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "dinosaurs-27",
+      "kind": "timeline",
+      "title": "The day the sky fell",
+      "text": "A roughly 10 km asteroid struck what is now Yucatan 66.043 million years ago, leaving the Chicxulub crater about 180-200 km across and releasing on the order of 10^23-10^24 joules. About 75% of species died, including every non-bird dinosaur.",
+      "year": -66043000,
+      "source": {
+        "title": "Chicxulub crater (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "dinosaurs-28",
+      "kind": "fact",
+      "title": "It was spring",
+      "text": "Growth bands in fish bones killed at Tanis, North Dakota, in the impact's aftermath show the fish died while their growth was ramping up — the asteroid most likely struck in northern-hemisphere spring.",
+      "year": -66043000,
+      "source": {
+        "title": "Dinosaurs spring to extinction (University of Manchester)",
+        "url": "https://www.manchester.ac.uk/discover/news/dinosaurs-spring-to-extinction-springtime-pinpointed-as-the-season-for-dinosaur-extinction"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "dinosaurs-29",
+      "kind": "fact",
+      "title": "Meanwhile, rivers of lava",
+      "text": "The Deccan Traps of India were pouring out more than 1.1 million cubic km of lava in pulses around the same time, beginning about 250,000 years before the extinction; how much it mattered next to the asteroid is still argued.",
+      "value": 1100000,
+      "unit": "km³",
+      "year": -66250000,
+      "source": {
+        "title": "New, tighter timeline confirms ancient volcanism aligned with dinosaurs' extinction (Princeton)",
+        "url": "https://www.princeton.edu/news/2014/12/18/new-tighter-timeline-confirms-ancient-volcanism-aligned-dinosaurs-extinction"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "dinosaurs-30",
+      "kind": "object",
+      "title": "Gertie, drawn 10,000 times",
+      "text": "Cartoonist Winsor McCay hand-drew about 10,000 drawings on rice paper for Gertie the Dinosaur (1914).",
+      "year": 1914,
+      "source": {
+        "title": "Beyond Gertie: 9 films by Winsor McCay (Mental Floss)",
+        "url": "https://www.mentalfloss.com/entertainment/movies/beyond-gertie-9-films-winsor-mccay"
+      },
+      "weirdness": 0.7
+    }
+  ],
+  "datasets": [
+    {
+      "id": "dinosaurs-ds1",
+      "title": "Estimated body mass (midpoint of published ranges)",
+      "unit": "kg",
+      "points": [
+        {
+          "label": "Argentinosaurus (70-80 t)",
+          "value": 75000
+        },
+        {
+          "label": "Patagotitan (2019 est.)",
+          "value": 55000
+        },
+        {
+          "label": "Giraffatitan (30-60 t)",
+          "value": 45000
+        },
+        {
+          "label": "Dreadnoughtus (22.1-38.2 t, 3D est.)",
+          "value": 30150
+        },
+        {
+          "label": "Shantungosaurus (at least)",
+          "value": 13000
+        },
+        {
+          "label": "Tyrannosaurus 'Scotty'",
+          "value": 8870
+        },
+        {
+          "label": "Triceratops (6-10 t)",
+          "value": 8000
+        },
+        {
+          "label": "Parvicursor",
+          "value": 0.162
+        },
+        {
+          "label": "Anchiornis",
+          "value": 0.11
+        }
+      ],
+      "source": {
+        "title": "Dinosaur size (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Dinosaur_size"
+      }
+    },
+    {
+      "id": "dinosaurs-ds2",
+      "title": "Estimated body length",
+      "unit": "m",
+      "points": [
+        {
+          "label": "Supersaurus",
+          "value": 39
+        },
+        {
+          "label": "Argentinosaurus",
+          "value": 36
+        },
+        {
+          "label": "Patagotitan (2019 est.)",
+          "value": 31
+        },
+        {
+          "label": "Diplodocus hallorum",
+          "value": 29.5
+        },
+        {
+          "label": "Diplodocus carnegii",
+          "value": 27
+        },
+        {
+          "label": "Giraffatitan (Berlin mount)",
+          "value": 22
+        },
+        {
+          "label": "Shantungosaurus",
+          "value": 15
+        },
+        {
+          "label": "Triceratops",
+          "value": 8.5
+        },
+        {
+          "label": "Stegosaurus 'Apex'",
+          "value": 8.2
+        },
+        {
+          "label": "Parvicursor",
+          "value": 0.39
+        },
+        {
+          "label": "Anchiornis",
+          "value": 0.34
+        }
+      ],
+      "source": {
+        "title": "Dinosaur size (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Dinosaur_size"
+      }
+    },
+    {
+      "id": "dinosaurs-ds3",
+      "title": "Mesozoic clock: boundaries and markers",
+      "unit": "million years ago",
+      "points": [
+        {
+          "label": "Triassic begins",
+          "value": 251.902
+        },
+        {
+          "label": "Middle Triassic begins (first dinosaurs)",
+          "value": 247
+        },
+        {
+          "label": "Jurassic begins",
+          "value": 201.4
+        },
+        {
+          "label": "Cretaceous begins",
+          "value": 143.1
+        },
+        {
+          "label": "T. rex appears",
+          "value": 69.4
+        },
+        {
+          "label": "Chicxulub impact",
+          "value": 66.043
+        },
+        {
+          "label": "Cretaceous ends (K-Pg)",
+          "value": 66.0
+        }
+      ],
+      "source": {
+        "title": "Mesozoic (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Mesozoic"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/scrotum-humanum.jpg",
+      "caption": "Robert Plot's 1677 illustration of a Megalosaurus femur end, later labelled 'Scrotum humanum'",
+      "author": "Robert Plot (1640–1696)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scrotum_humanum.jpg"
+    },
+    {
+      "file": "img/hawkins-iguanodon.jpg",
+      "caption": "Benjamin Waterhouse Hawkins's painted plaster Iguanodon, 1854 (Muséum national d'histoire naturelle, Paris)",
+      "author": "Benjamin Waterhouse Hawkins (sculpture); photo by Eunostos",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Benjamin_Waterhouse_Hawkins,_%22Iguanodon%22,_1854.png"
+    },
+    {
+      "file": "img/crystal-palace-iguanodon.jpg",
+      "caption": "Hawkins's Iguanodon ('Mantellodon') sculpture in Crystal Palace Park, London",
+      "author": "Ian Wright",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mantellodon_in_Crystal_Palace_Park.jpg"
+    },
+    {
+      "file": "img/cope-elasmosaurus.jpg",
+      "caption": "Cope's 1869 'head-on-the-wrong-end' restoration of Elasmosaurus platyurus",
+      "author": "Edward Drinker Cope",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cope_Elasmosaurus.jpg"
+    },
+    {
+      "file": "img/sinosauropteryx.jpg",
+      "caption": "Sinosauropteryx prima fossil, Hong Kong Science Museum",
+      "author": "Laikayiu",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinosauropteryx_prima.JPG"
+    },
+    {
+      "file": "img/berlin-archaeopteryx.jpg",
+      "caption": "The Berlin specimen of Archaeopteryx lithographica, Museum für Naturkunde",
+      "author": "Emily Willoughby",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg"
+    },
+    {
+      "file": "img/parasaurolophus-skull.jpg",
+      "caption": "Parasaurolophus skull with its long hollow crest, Field Museum, Chicago",
+      "author": "Matt Martyniuk",
+      "license": "CC BY-SA 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parasaurolophus_skull_FMNH.jpg"
+    },
+    {
+      "file": "img/borealopelta.jpg",
+      "caption": "Borealopelta markmitchelli (TMP 2011.033.0001), Royal Tyrrell Museum, Drumheller",
+      "author": "Chris Woodrich",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borealopelta_markmitchelli_(TMP_2011.033.0001),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg"
+    }
+  ]
+}

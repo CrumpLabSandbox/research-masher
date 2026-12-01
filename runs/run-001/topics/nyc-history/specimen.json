@@ -1,0 +1,705 @@
+{
+  "topic": "The history of New York City",
+  "slug": "nyc-history",
+  "tagline": "An oyster reef that got a grid laid on it, a wall, a pneumatic tube and a hidden spire, then kept stacking itself upward and outward onto its own landfill.",
+  "summary": "Before it was a grid, Manhattan was Mannahatta: a Lenape island of hills, streams, marshes and some fifty-odd ecological communities, ringed by hundreds of square miles of oyster beds. The Dutch bought it in 1626 for 60 guilders' worth of goods, walled it in 1653 (hence Wall Street), and left behind words like boss, stoop and cookie and place names like the Bowery, Harlem and Brooklyn.\n\nThe 19th-century city was loud, wet and improbable: 20,000 street pigs, a whole city moving house every May 1, a slum built on a sinking filled-in pond, a fire so cold the hoses froze, and a secret air-powered subway blown through a tube under Broadway. Elevated trains on iron stilts rattled above the streets until blizzards and politics drove transit underground into tiled vaults.\n\nIn the 20th century the city went vertical in a race of crowns and spires, the Chrysler Building smuggling its spire up from inside, the Empire State rising in 410 days, while the island itself kept growing outward on landfill, entombing old ships under its streets. Its history is one of layers: shoreline over shoreline, grid over hills, rails over streets, and a blackout that briefly switched it all off.",
+  "style": {
+    "palette": [
+      "#7a4a33",
+      "#f7b500",
+      "#4f9a8a",
+      "#f2efe6",
+      "#ff9a2e",
+      "#1c1c22",
+      "#9aa0a6"
+    ],
+    "materials": [
+      "brownstone",
+      "riveted iron girders",
+      "white subway tile",
+      "oxidised copper",
+      "oyster shell",
+      "Guastavino terracotta"
+    ],
+    "textures": [
+      "running-bond tile grout lines",
+      "rivet rows",
+      "fire-escape lattice",
+      "verdigris streaks",
+      "nacre layers",
+      "soot"
+    ],
+    "motion": "stack",
+    "motionNotes": "rigid orthogonal growth: segments snap onto a grid and stack upward in setback tiers, with sudden spire extrusions; outer edges creep outward like landfill; occasional flicker-to-dark blackout pulses",
+    "primitive": "lattice",
+    "geometryNotes": "1811 grid blocks, elevated-rail trestles on stilts, setback ziggurat towers with telescoping spires, curved tiled vaults, a cylindrical pneumatic car in a round tube, oyster-reef clusters at the base",
+    "speed": 0.55,
+    "roughness": 0.45,
+    "glow": 0.5,
+    "density": 0.9,
+    "sound": {
+      "character": "subway wheel screech over a low train rumble, car horns, el trains clattering on iron, crowd murmur, the whoosh of a pneumatic fan",
+      "baseFreqHz": 110,
+      "waveform": "square",
+      "noise": 0.55,
+      "rhythm": "chaotic",
+      "tempoBpm": 120
+    },
+    "keywords": [
+      "grid",
+      "landfill",
+      "oyster reef",
+      "elevated",
+      "pneumatic",
+      "brownstone",
+      "setback",
+      "spire",
+      "subway tile",
+      "patina",
+      "blackout",
+      "Gotham",
+      "Mannahatta",
+      "Moving Day"
+    ]
+  },
+  "findings": [
+    {
+      "id": "nyc-history-01",
+      "kind": "timeline",
+      "title": "Mannahatta: the land of many hills",
+      "text": "When Henry Hudson's Halve Maen arrived in 1609, Lenape Manhattan held an estimated 54-55 distinct ecological communities, which ecologist Eric Sanderson compared to the diversity of Yellowstone packed onto one small island.",
+      "year": 1609,
+      "source": {
+        "title": "Mannahatta Project - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mannahatta_Project"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-02",
+      "kind": "fact",
+      "title": "Broadway is a footpath",
+      "text": "Broadway grew out of the Wickquasgeck Trail, a Native north-south trade route that wiggled around swamps and rocky outcrops. The Dutch widened it and called it de Heere Straat, the Gentlemen's Street.",
+      "source": {
+        "title": "New Netherland Institute - Broadway",
+        "url": "https://newnetherlandinstitute.org/history-and-heritage/digital-exhibitions/a-tour-of-new-netherland/manhattan/broadway/"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-03",
+      "kind": "timeline",
+      "title": "An island for 60 guilders",
+      "text": "A 1626 letter from Pieter Schaghen to the Dutch States-General reports that the island of Manhattes was bought 'for the value of 60 guilders' and measured 11,000 morgens. It is the only surviving document of the deal.",
+      "year": 1626,
+      "source": {
+        "title": "New York State Library - Translation of Pieter Schaghen's 1626 letter",
+        "url": "https://www.nysl.nysed.gov/newnetherland/schaghentrans"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "nyc-history-04",
+      "kind": "timeline",
+      "title": "Wall Street was a wall",
+      "text": "In 1653 the Dutch built a palisade of sharpened timber planks from the Hudson to the East River to keep out the English. The English took the town anyway, named the street that ran along it Wall Street, and the wall stood until 1699, half-stripped for firewood.",
+      "year": 1653,
+      "image": "img/castello.jpg",
+      "source": {
+        "title": "Wall Street - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wall_Street"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "nyc-history-05",
+      "kind": "word",
+      "title": "Boss, stoop, cookie",
+      "text": "New Amsterdam left Dutch words in American English: stoop from stoep (step), cookie from koekje, and boss from baas, a Dutch title for a ship's captain.",
+      "source": {
+        "title": "Untapped Cities - 10 Things the Dutch Introduced to NYC",
+        "url": "https://untappedcities.com/2016/03/04/10-things-the-dutch-introduced-to-nyc-and-america-from-bowling-to-democracy/"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "nyc-history-06",
+      "kind": "word",
+      "title": "Bowery = farm",
+      "text": "The Bowery takes its name from the Dutch bouwerij, farm: the road ran north from the city gate to Peter Stuyvesant's farmstead. Harlem echoes Haarlem and Brooklyn echoes Breukelen.",
+      "source": {
+        "title": "Bowery Boys - Haarlem, Breukelen, Utrecht: Exploring New York's Dutch Roots",
+        "url": "https://www.boweryboyshistory.com/2024/07/haarlem-bruekelen-utrecht-exploring-new-yorks-dutch-roots.html"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "nyc-history-07",
+      "kind": "stat",
+      "title": "Half the world's oysters",
+      "text": "When the Dutch arrived, the lower Hudson estuary held about 350 square miles of oyster beds; Mark Kurlansky calls it half of the world supply. The last bed, in Raritan Bay, closed in 1927.",
+      "value": 350,
+      "unit": "sq mi of oyster beds",
+      "source": {
+        "title": "WNYC - Welcome to New York. Enjoy the Oysters",
+        "url": "https://wnyc.org/story/87218-welcome-to-new-york-enjoy-the-oysters/"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-08",
+      "kind": "stat",
+      "title": "A billion oysters a year",
+      "text": "By the early 1900s, more than 1 billion oysters a year were being pulled out of the waters around New York, before sewage closed the beds.",
+      "value": 1000000000,
+      "unit": "oysters per year",
+      "year": 1900,
+      "source": {
+        "title": "Untapped Cities - Aw Shucks: The Tragic History of New York City Oysters",
+        "url": "https://untappedcities.com/2016/02/09/aw-shucks-the-tragic-history-of-new-york-city-oysters/"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "nyc-history-09",
+      "kind": "oddity",
+      "title": "The island grew outward",
+      "text": "Lower Manhattan's original East River shore ran along Pearl Street. Landfill pushed it to Water Street by 1730, Front Street by 1780 and South Street by 1800: the street names are fossil shorelines.",
+      "year": 1730,
+      "source": {
+        "title": "Land reclamation in Lower Manhattan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Land_reclamation_in_Lower_Manhattan"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-10",
+      "kind": "object",
+      "title": "A ship under the World Trade Center",
+      "text": "In July 2010 archaeologists watching the WTC excavation found a 32-foot hull 20-plus feet below street level. Tree rings date its wood to about 1773; it was probably sunk as landfill and now sits in the New York State Museum.",
+      "year": 2010,
+      "source": {
+        "title": "NPR - Workers At World Trade Center Site Unearth Remains Of An Old Ship",
+        "url": "https://www.npr.org/sections/thetwo-way/2010/07/15/128546042/workers-at-world-trade-center-site-unearth-remains-of-an-old-ship"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "nyc-history-11",
+      "kind": "timeline",
+      "title": "The king melted into bullets",
+      "text": "On July 9, 1776, after the Declaration was read, the Sons of Liberty toppled the gilded lead statue of George III at Bowling Green. It was melted into two tons of metal and turned into 42,088 musket balls for the Continental Army.",
+      "year": 1776,
+      "source": {
+        "title": "National Park Service - Bowling Green",
+        "url": "https://www.nps.gov/places/bowling-green.htm"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-12",
+      "kind": "word",
+      "title": "Gotham was an insult",
+      "text": "Washington Irving first called New York 'Gotham' in his satirical Salmagundi in 1807, after an English village whose people were proverbial fools.",
+      "year": 1807,
+      "source": {
+        "title": "Salmagundi (periodical) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salmagundi_(periodical)"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-13",
+      "kind": "timeline",
+      "title": "The grid is laid on the hills",
+      "text": "The Commissioners' Plan of 1811 imposed a rectangular grid of avenues and numbered streets up to 155th Street on a hilly, marshy island. A persistent (probably apocryphal) story says they traced it with a gravel-screening mesh laid over the map.",
+      "year": 1811,
+      "image": "img/grid1811.jpg",
+      "source": {
+        "title": "Commissioners' Plan of 1811 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Commissioners%27_Plan_of_1811"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-14",
+      "kind": "oddity",
+      "title": "A city of 20,000 pigs",
+      "text": "By 1820 the city was home to 20,000 pigs and 122,000 people; the hogs roamed the streets eating trash. Attempts to restrict them sparked riots in 1825, 1826, 1830 and 1832, and in 1859 piggeries were banned south of 86th Street.",
+      "year": 1820,
+      "source": {
+        "title": "Gotham Center - The Pigs of The City of New York: 1624-1895",
+        "url": "https://www.gothamcenter.org/blog/hogsnewamsterdam-d8deabxrnler965"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "nyc-history-15",
+      "kind": "oddity",
+      "title": "Everyone moves on May 1",
+      "text": "From colonial times until after World War II, most of the city's leases expired at 9:00 a.m. on May 1, so on Moving Day huge numbers of New Yorkers moved house at once. An 1820 state law made May 1 the default lease end date; a 1945 headline read 'Housing Shortage Erases Moving Day.'",
+      "year": 1820,
+      "source": {
+        "title": "Moving Day (New York City) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moving_Day_(New_York_City)"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-16",
+      "kind": "fact",
+      "title": "Five Points sank into a pond",
+      "text": "Collect Pond, the city's main drinking-water source for two centuries, was filled in by the early 1800s. The landfill was so poorly engineered that buildings on it sank, and the damp ground became the notorious Five Points slum.",
+      "year": 1811,
+      "image": "img/fivepoints.jpg",
+      "source": {
+        "title": "Collect Pond - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Collect_Pond"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "nyc-history-17",
+      "kind": "timeline",
+      "title": "The fire that froze the hoses",
+      "text": "On December 16, 1835, a fire burned 17 blocks of lower Manhattan at about -17 F. Firefighters cut through river ice for water, which then froze in their pumps and hoses.",
+      "year": 1835,
+      "source": {
+        "title": "Great Fire of New York - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Fire_of_New_York"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "nyc-history-18",
+      "kind": "timeline",
+      "title": "Water arrives by gravity",
+      "text": "Water began flowing through the new Croton Aqueduct on June 22, 1842, and gravity alone took 22 hours to carry it 41 miles to lower Manhattan. The city threw an official celebration in City Hall Park on October 14, 1842.",
+      "year": 1842,
+      "source": {
+        "title": "Central Park Conservancy - Water in Central Park",
+        "url": "https://centralparknyc.org/articles/water-central-park"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "nyc-history-19",
+      "kind": "timeline",
+      "title": "The first el was pulled by a cable",
+      "text": "Charles T. Harvey's experimental elevated railway opened on Greenwich Street on July 1, 1868: a single track on stilts with cars hauled by a moving cable.",
+      "year": 1868,
+      "image": "img/el.jpg",
+      "source": {
+        "title": "Museum of the City of New York - Charles T. Harvey: Elevating Transit",
+        "url": "https://www.mcny.org/node/6614"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-20",
+      "kind": "timeline",
+      "title": "The secret air-powered subway",
+      "text": "Alfred Ely Beach got a permit for a pneumatic mail tube and quietly built a passenger subway instead: a single 22-seat car pushed along a 300-foot tunnel under Broadway by a 48-ton blower nicknamed 'the Western Tornado' (reversed, it sucked the car back). It opened February 26, 1870, at 25 cents a ride.",
+      "year": 1870,
+      "image": "img/pneumatic.jpg",
+      "source": {
+        "title": "Beach Pneumatic Transit - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beach_Pneumatic_Transit"
+      },
+      "weirdness": 1.0
+    },
+    {
+      "id": "nyc-history-21",
+      "kind": "oddity",
+      "title": "The tunnel found again",
+      "text": "In 1912, workers digging a new BMT subway broke into Beach's bricked-up pneumatic tunnel, largely intact, forty-two years after it opened.",
+      "year": 1912,
+      "source": {
+        "title": "Scientific American - The First Subway in New York City Was a Cylindrical Car Pushed by Air",
+        "url": "https://www.scientificamerican.com/article/the-first-subway-in-new-york-city-was-a-cylindrical-car-pushed-by-air/"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-22",
+      "kind": "stat",
+      "title": "Liberty was penny-coloured",
+      "text": "The Statue of Liberty was bright copper in 1886. It dulled to brown within about 15 years, green patina appeared around 1900, and by roughly 1920 it was fully green.",
+      "value": 1886,
+      "unit": "year unveiled (copper-coloured)",
+      "year": 1886,
+      "image": "img/liberty.jpg",
+      "source": {
+        "title": "History.com - Why Is the Statue of Liberty Green?",
+        "url": "https://www.history.com/news/statue-of-liberty-green-color-change"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-23",
+      "kind": "stat",
+      "title": "15,000 trapped on the el",
+      "text": "The Blizzard of March 1888 piled drifts two stories high and stranded an estimated 15,000 passengers on elevated trains, adding urgency to calls to put transit underground.",
+      "value": 15000,
+      "unit": "stranded passengers",
+      "year": 1888,
+      "image": "img/blizzard.jpg",
+      "source": {
+        "title": "nycsubway.org - The Blizzard of 1888 and New York Transit",
+        "url": "https://www.nycsubway.org/articles/1888-blizzard.html"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-24",
+      "kind": "object",
+      "title": "The jewel-box station nobody uses",
+      "text": "City Hall station (1904) has vaults of structural Guastavino tile, skylights and brass chandeliers. It closed December 31, 1945 because newer, longer cars could not fit its curved platform; downtown 6 trains still loop through it.",
+      "year": 1945,
+      "image": "img/cityhall.jpg",
+      "source": {
+        "title": "City Hall station (IRT Lexington Avenue Line) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/City_Hall_(IRT_Lexington_Avenue_Line)"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "nyc-history-25",
+      "kind": "word",
+      "title": "The Big Apple was a racetrack prize",
+      "text": "Sportswriter John J. Fitz Gerald heard Black stablehands in New Orleans call the New York tracks 'the big apple' and used it in the Morning Telegraph from 1921; his column was 'Around the Big Apple'.",
+      "year": 1921,
+      "source": {
+        "title": "Big Apple - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Apple"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-26",
+      "kind": "timeline",
+      "title": "The spire hidden inside",
+      "text": "To beat 40 Wall Street, William Van Alen had the Chrysler Building's steel spire delivered in four sections and assembled inside the crown. On October 23, 1929, the day before the Wall Street Crash began, it was raised and riveted in place within 90 minutes, topping out at 1,046 feet.",
+      "year": 1929,
+      "source": {
+        "title": "Chrysler Building - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chrysler_Building"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "nyc-history-27",
+      "kind": "stat",
+      "title": "A skyscraper in 410 days",
+      "text": "The Empire State Building's construction ran from March 17, 1930 to April 11, 1931: 410 days. In July 1930 crews set 22 stories of steel in 22 working days.",
+      "value": 410,
+      "unit": "days",
+      "year": 1931,
+      "image": "img/esb.jpg",
+      "source": {
+        "title": "ENR - The Race Into the Sky That Built the Empire State Building",
+        "url": "https://www.enr.com/articles/60722-the-race-into-the-sky-that-built-the-empire-state-building"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "nyc-history-28",
+      "kind": "oddity",
+      "title": "Bedrock did not make the skyline",
+      "text": "The popular story says Midtown and Downtown have skyscrapers because the bedrock is shallow there. Economist Jason Barr's research found bedrock depth had little influence: some early Downtown towers stand on bedrock more than 40 m down.",
+      "source": {
+        "title": "Rutgers - Why there's a gap in the Manhattan skyline",
+        "url": "https://www.rutgers.edu/news/why-there-gap-manhattan-skyline-dont-blame-bedrock-its-location-location-location"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "nyc-history-29",
+      "kind": "oddity",
+      "title": "Did the Sixth Avenue El go to war?",
+      "text": "When the Sixth Avenue El was torn down in 1938-39, rumours spread that its scrap was sold to Japan and came back as bombs. Officials denied it, and the contract banned export, but the legend persisted.",
+      "year": 1939,
+      "source": {
+        "title": "IRT Sixth Avenue Line - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IRT_Sixth_Avenue_Line"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "nyc-history-30",
+      "kind": "timeline",
+      "title": "Lightning turns off the city",
+      "text": "At 8:34 p.m. on July 13, 1977, lightning hit the Buchanan South substation and the grid collapsed into a full blackout. Before the whole city was back online at 10:39 p.m. the next day, 1,616 stores were damaged in looting and firefighters answered 1,037 fires.",
+      "year": 1977,
+      "source": {
+        "title": "New York City blackout of 1977 - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/New_York_City_blackout_of_1977"
+      },
+      "weirdness": 0.6
+    }
+  ],
+  "datasets": [
+    {
+      "id": "nyc-history-ds1",
+      "title": "New York City population by census (pre-1898: the city as then bounded; from 1900: five boroughs)",
+      "unit": "people",
+      "points": [
+        {
+          "label": "1698",
+          "value": 4937
+        },
+        {
+          "label": "1771",
+          "value": 21863
+        },
+        {
+          "label": "1790",
+          "value": 33131
+        },
+        {
+          "label": "1800",
+          "value": 60515
+        },
+        {
+          "label": "1820",
+          "value": 123706
+        },
+        {
+          "label": "1840",
+          "value": 312710
+        },
+        {
+          "label": "1860",
+          "value": 813669
+        },
+        {
+          "label": "1880",
+          "value": 1206299
+        },
+        {
+          "label": "1900",
+          "value": 3437202
+        },
+        {
+          "label": "1910",
+          "value": 4766883
+        },
+        {
+          "label": "1930",
+          "value": 6930446
+        },
+        {
+          "label": "1950",
+          "value": 7891957
+        },
+        {
+          "label": "1970",
+          "value": 7894862
+        },
+        {
+          "label": "1980",
+          "value": 7071639
+        },
+        {
+          "label": "2000",
+          "value": 8008288
+        },
+        {
+          "label": "2020",
+          "value": 8804190
+        }
+      ],
+      "source": {
+        "title": "New York City - Wikipedia (Historical populations table, US Census)",
+        "url": "https://en.wikipedia.org/wiki/New_York_City"
+      }
+    },
+    {
+      "id": "nyc-history-ds2",
+      "title": "Manhattan population: peaks in 1910, then empties out",
+      "unit": "people",
+      "points": [
+        {
+          "label": "1656",
+          "value": 1000
+        },
+        {
+          "label": "1790",
+          "value": 33131
+        },
+        {
+          "label": "1850",
+          "value": 515547
+        },
+        {
+          "label": "1880",
+          "value": 1164674
+        },
+        {
+          "label": "1900",
+          "value": 1850093
+        },
+        {
+          "label": "1910",
+          "value": 2331542
+        },
+        {
+          "label": "1930",
+          "value": 1867312
+        },
+        {
+          "label": "1950",
+          "value": 1960101
+        },
+        {
+          "label": "1970",
+          "value": 1539233
+        },
+        {
+          "label": "1980",
+          "value": 1428285
+        },
+        {
+          "label": "2000",
+          "value": 1537195
+        },
+        {
+          "label": "2020",
+          "value": 1694251
+        }
+      ],
+      "source": {
+        "title": "Manhattan - Wikipedia (Historical populations table)",
+        "url": "https://en.wikipedia.org/wiki/Manhattan"
+      }
+    },
+    {
+      "id": "nyc-history-ds3",
+      "title": "Each new tallest building in New York City",
+      "unit": "ft",
+      "points": [
+        {
+          "label": "Trinity Church (1846)",
+          "value": 279
+        },
+        {
+          "label": "Latting Observatory (1853)",
+          "value": 315
+        },
+        {
+          "label": "New York World Building (1890)",
+          "value": 309
+        },
+        {
+          "label": "Manhattan Life Building (1894)",
+          "value": 348
+        },
+        {
+          "label": "Park Row Building (1899)",
+          "value": 391
+        },
+        {
+          "label": "Singer Building (1908)",
+          "value": 612
+        },
+        {
+          "label": "Met Life Tower (1909)",
+          "value": 700
+        },
+        {
+          "label": "Woolworth Building (1913)",
+          "value": 792
+        },
+        {
+          "label": "40 Wall Street (1930)",
+          "value": 927
+        },
+        {
+          "label": "Chrysler Building (1930)",
+          "value": 1046
+        },
+        {
+          "label": "Empire State Building (1931)",
+          "value": 1250
+        },
+        {
+          "label": "World Trade Center North Tower (1971)",
+          "value": 1368
+        },
+        {
+          "label": "One World Trade Center (2012)",
+          "value": 1776
+        }
+      ],
+      "source": {
+        "title": "List of tallest buildings in New York City - Wikipedia (Timeline of tallest buildings)",
+        "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_York_City"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/castello.jpg",
+      "caption": "The Castello Plan: New Amsterdam in 1660, with the wall (future Wall Street) across the top",
+      "author": "Johannes Vingboons (cartographer), Jacques Cortelyou (surveyor)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stad_Amsterdam_in_Nieuw_Nederland_(City_Amsterdam_in_New_Netherland)_Castello_Plan_1660.jpg"
+    },
+    {
+      "file": "img/grid1811.jpg",
+      "caption": "The Commissioners' Plan of 1811 grid for Manhattan, John Randel's map published 1821",
+      "author": "John Randel. Engraved by P. Maverik.",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commissioners%27_Plan_of_1811_by_John_Randel_published_in_1821.jpg"
+    },
+    {
+      "file": "img/fivepoints.jpg",
+      "caption": "Five Points, painted by George Catlin, 1827",
+      "author": "George Catlin",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Points_-_George_Catlin_-_1827.jpg"
+    },
+    {
+      "file": "img/pneumatic.jpg",
+      "caption": "Beach Pneumatic Transit: the air-blown subway car and station under Broadway, 1870",
+      "author": "Unknown photographer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WP_Beach_Pneumatic_Transit.jpg"
+    },
+    {
+      "file": "img/blizzard.jpg",
+      "caption": "Fulton Street toward the ferry after plowing, Blizzard of 1888",
+      "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City._Blizzard_of_1888-_Fulton_St._toward_ferry_after_plowing_LCCN2007678802.jpg"
+    },
+    {
+      "file": "img/esb.jpg",
+      "caption": "Raising the mast on the Empire State Building, photographed by Lewis W. Hine",
+      "author": "Lewis W. Hine",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raising_the_Mast_Empire_State_Building_by_Lewis_W_Hine.jpeg"
+    },
+    {
+      "file": "img/el.jpg",
+      "caption": "Elevated railroad over the Bowery",
+      "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elevated_railroads_in_New_York_City-_in_the_Bowery_LCCN2004682041.jpg"
+    },
+    {
+      "file": "img/liberty.jpg",
+      "caption": "Head of the Statue of Liberty on display in a Paris park before shipping to New York",
+      "author": "Albert Fernique",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Head_of_the_Statue_of_Liberty_on_display_in_a_park_in_Paris_(cropped).jpg"
+    },
+    {
+      "file": "img/cityhall.jpg",
+      "caption": "City Hall subway station: Guastavino tile vaults and skylights (HAER survey photo)",
+      "author": "David Sagarin",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_City_City_Hall_subway_station_HAER_image.jpg"
+    }
+  ]
+}

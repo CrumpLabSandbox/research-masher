@@ -1,0 +1,622 @@
+{
+  "topic": "Penmanship",
+  "slug": "penmanship",
+  "tagline": "A wasp's nursery, ground up and fed to a goose feather, eating slowly through the paper it was meant to preserve while schoolchildren loop ovals at 200 strokes a minute.",
+  "summary": "Penmanship was once drilled like calisthenics. Spencerian script, modelled on stream pebbles and waves, became America's business and government hand after 1850; Austin Palmer then stripped it down for the telegraph and typewriter age and had millions of children rolling their forearms through ovals timed by the second hand of a watch. Writing masters showed off by flourishing swans and eagles out of the same strokes, and the residue survives in the Coca-Cola logo.\n\nThe materials are as strange as the drills. Iron gall ink is brewed from oak galls (tumours an oak grows around wasp larvae) and iron sulfate; it writes pale, darkens to purple-black, then slowly turns acid and burns the letters out of the page. Quills gave way to steel nibs stamped by thousands of women and children in Birmingham, which by the 1850s made more than half the world's nibs.\n\nUnderneath it all is motor science and myth: left-handers tied to their chairs, graphology's 'zero validity', Leonardo writing backwards, and fMRI studies suggesting that only freehand letter-making wires up a child's reading circuit. Its jargon (minims, ductus, boustrophedon) reads like anatomy for a creature made of ink.",
+  "style": {
+    "palette": [
+      "#1c1410",
+      "#3b2a1e",
+      "#704214",
+      "#f3e9c6",
+      "#7fa7d1",
+      "#c0392b",
+      "#8a7a5c"
+    ],
+    "materials": [
+      "iron gall ink",
+      "steel nib",
+      "goose quill",
+      "foolscap rag paper",
+      "oak gall"
+    ],
+    "textures": [
+      "hairline-to-shade swell",
+      "ruled lines",
+      "corroded lace holes",
+      "ink blots",
+      "feather barbs",
+      "acid halo"
+    ],
+    "motion": "scrawl",
+    "motionNotes": "metronomic forearm ovals at 200 downstrokes a minute that suddenly break loose into flourished loops and birds; ink trails darken from grey to purple-black, then brown and fray into holes",
+    "primitive": "ribbon",
+    "geometryNotes": "pressure-shaded ribbons that swell on downstrokes and thin to hairlines on upstrokes; compact spiral ovals; picket-fence minims; boustrophedon zigzags; nib split tines at the tips",
+    "speed": 0.6,
+    "roughness": 0.45,
+    "glow": 0.1,
+    "density": 0.55,
+    "sound": {
+      "character": "scratch of a steel nib on rag paper, the clink of a dip in the inkwell, a schoolroom tick counting downstrokes",
+      "baseFreqHz": 220,
+      "waveform": "triangle",
+      "noise": 0.55,
+      "rhythm": "steady",
+      "tempoBpm": 200
+    },
+    "keywords": [
+      "ductus",
+      "minim",
+      "oval drill",
+      "flourish",
+      "iron gall",
+      "oak gall",
+      "quill",
+      "nib",
+      "copperplate",
+      "Spencerian",
+      "Palmer",
+      "foolscap",
+      "boustrophedon",
+      "ghost writing",
+      "muscular movement"
+    ]
+  },
+  "findings": [
+    {
+      "id": "penmanship-01",
+      "kind": "oddity",
+      "title": "Pebbles and waves",
+      "text": "Platt Rogers Spencer reportedly modelled his script on the smooth ovals of stream pebbles. One account says he picked the oval of the beach pebble and the angle of the rolling wave as nature's commonest forms when he was ten.",
+      "year": 1840,
+      "source": {
+        "title": "Wikipedia: Spencerian script",
+        "url": "https://en.wikipedia.org/wiki/Spencerian_script"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-02",
+      "kind": "oddity",
+      "title": "Coca-Cola is a penmanship specimen",
+      "text": "The Coca-Cola logo keeps every feature of F. M. Robinson's 1886 Spencerian design. In a 1914 court case Robinson said he made it with Frank Ridge, while a pupil of master penman Louis Madarasz claimed Madarasz drew it.",
+      "year": 1886,
+      "source": {
+        "title": "Wikipedia: Spencerian script",
+        "url": "https://en.wikipedia.org/wiki/Spencerian_script"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "penmanship-03",
+      "kind": "fact",
+      "title": "Killed by typewriters and telegraphs",
+      "text": "Spencerian declined after the 1920s as typewriters spread. Telegraph operators needed a faster hand to transcribe Morse code, which pushed Austin Palmer to strip the ornament out and build a plainer script.",
+      "source": {
+        "title": "Wikipedia: Spencerian script",
+        "url": "https://en.wikipedia.org/wiki/Spencerian_script"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-04",
+      "kind": "stat",
+      "title": "A million copybooks in one year",
+      "text": "Palmer's Guide to Business Writing appeared in 1894. In 1912 a million copies of the Palmer textbook sold across the U.S., despite opposition from the big publishers.",
+      "value": 1000000,
+      "unit": "copies sold in 1912",
+      "year": 1912,
+      "source": {
+        "title": "Wikipedia: Palmer Method",
+        "url": "https://en.wikipedia.org/wiki/Palmer_Method"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "penmanship-05",
+      "kind": "stat",
+      "title": "200 strokes a minute, by the second hand",
+      "text": "Palmer told pupils to make straight-line and oval drills at 200 downward strokes a minute, counting only the downstrokes. Until the habit stuck, the second hand of a watch was to be used as a guide.",
+      "value": 200,
+      "unit": "downstrokes per minute",
+      "image": "img/palmer-alphabet.jpg",
+      "source": {
+        "title": "The Palmer Method of Business Writing, Lesson 4 (Palmer's text, republished)",
+        "url": "https://hackernoon.com/the-palmer-method-of-business-writing-lesson-4"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "penmanship-06",
+      "kind": "oddity",
+      "title": "Handwriting as moral reform",
+      "text": "Advocates claimed the Palmer Method's arm-muscle drills would improve school discipline and character, and could even reform delinquents.",
+      "source": {
+        "title": "Wikipedia: Palmer Method",
+        "url": "https://en.wikipedia.org/wiki/Palmer_Method"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "penmanship-07",
+      "kind": "oddity",
+      "title": "A radar named after schoolroom loops",
+      "text": "The 'Palmer Scan', a radar search pattern that swings the antenna in circles, is named after the looping ovals practised by Palmer Method students.",
+      "source": {
+        "title": "Wikipedia: Palmer Method",
+        "url": "https://en.wikipedia.org/wiki/Palmer_Method"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "penmanship-08",
+      "kind": "fact",
+      "title": "An hour a day of forearm rolling",
+      "text": "America's first business schools opened in the 1820s, and by the late 1860s there were hundreds, all requiring penmanship. Students drilled at least an hour a day in 'muscular movement', rolling the forearm to steer the pen.",
+      "year": 1860,
+      "source": {
+        "title": "Engines of Our Ingenuity, episode 3356 (Univ. of Houston)",
+        "url": "https://engines.egr.uh.edu/episode/3356"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "penmanship-09",
+      "kind": "object",
+      "title": "A swan made of business letters",
+      "text": "In the late 1860s S. E. Backus, a student at Eastman National Business College in Poughkeepsie, New York, drew a swan in coloured ink built from the same curves as his cursive. His album held five other birds too.",
+      "source": {
+        "title": "Engines of Our Ingenuity, episode 3356 (Univ. of Houston)",
+        "url": "https://engines.egr.uh.edu/episode/3356"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "penmanship-10",
+      "kind": "object",
+      "title": "A penmanship school's sales pitch, 1884",
+      "text": "D. L. Musselman's Gem City Business College in Quincy, Illinois, advertised by a showpiece Spencerian letter: a 'Life Scholarship' cost $60 and the course usually took about six months.",
+      "value": 60,
+      "unit": "US dollars",
+      "year": 1884,
+      "image": "img/spencerian-example.jpg",
+      "source": {
+        "title": "Wikimedia Commons: Spencerian example (D. L. Musselman, 1884)",
+        "url": "https://commons.wikimedia.org/wiki/File:Spencerian_example.jpg"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "penmanship-11",
+      "kind": "quote",
+      "title": "Dickens on flourishing",
+      "text": "An 1883 penmen's trade journal quoted Little Dorrit, where Mr. Dorrit \"surrounded his subject with flourishes, as writing-masters\" do. Flourish was already a byword for pompous padding.",
+      "year": 1883,
+      "image": "img/penmans-art-journal-1883.jpg",
+      "source": {
+        "title": "Wikimedia Commons: Penman's Art Journal and Teachers' Guide (1883)",
+        "url": "https://commons.wikimedia.org/wiki/File:Penman%27s_Art_Journal_and_Teachers%27_Guide_(1883)_(14804226023).jpg"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-12",
+      "kind": "oddity",
+      "title": "The fastest pen in America",
+      "text": "Louis Madarasz (1859-1910) was said to write faster than any penman before or since. He sold 200-page scrapbooks filled with his own penmanship for $45 each; two survive. On the day he was stricken he wrote a Christmas greeting.",
+      "year": 1910,
+      "source": {
+        "title": "Wikipedia: Louis Madarasz",
+        "url": "https://en.wikipedia.org/wiki/Louis_Madarasz"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-13",
+      "kind": "object",
+      "title": "The Universal Penman",
+      "text": "George Bickham's engraved Universal Penman (1733-1741) collected samples from 25 London writing masters. Copperplate script is named after these engraved copper plates, not the pen.",
+      "year": 1733,
+      "image": "img/bickham-fleuron.jpg",
+      "source": {
+        "title": "Wikipedia: Copperplate script",
+        "url": "https://en.wikipedia.org/wiki/Copperplate_script"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-14",
+      "kind": "fact",
+      "title": "Ink that eats its own words",
+      "text": "Iron gall ink is acidic: it can leave 'ghost writing' on the back of a page and ultimately eat holes through it. Heat and humidity speed the damage, and the heaviest strokes go first.",
+      "image": "img/ink-erosion.jpg",
+      "source": {
+        "title": "Wikipedia: Iron gall ink",
+        "url": "https://en.wikipedia.org/wiki/Iron_gall_ink"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "penmanship-15",
+      "kind": "oddity",
+      "title": "A will that burned through itself",
+      "text": "A 1623 abstract of a will in Surrey's records shows its letters burning through the paper. In advanced cases a document comes to look like a paper doily, and the acid can migrate to the sheets next to it.",
+      "year": 1623,
+      "image": "img/tintenfrass.jpg",
+      "source": {
+        "title": "Surrey History Centre: The development of iron gall ink",
+        "url": "https://www.surreycc.gov.uk/culture-and-leisure/history-centre/depositors/conservation/iron-gall-ink"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "penmanship-16",
+      "kind": "fact",
+      "title": "Ink that darkens after you write",
+      "text": "Freshly made iron gall ink can be a pale grey solution. As it oxidises on the page it darkens to an intense purplish black, turning into an insoluble pigment that can only be removed by scraping the surface away.",
+      "source": {
+        "title": "Wikipedia: Iron gall ink",
+        "url": "https://en.wikipedia.org/wiki/Iron_gall_ink"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-17",
+      "kind": "fact",
+      "title": "Written with wasp nurseries",
+      "text": "Oak galls form when a cynipid wasp lays eggs in an oak and the larvae secrete irritants, so the tree grows a tannin-hard capsule around them. More than 800 gall wasp species live in the U.S. and Canada, about 70% on oaks.",
+      "image": "img/oak-galls-iron-sulfate.jpg",
+      "source": {
+        "title": "Northern Woodlands: It Takes Gall(s) to Make This Ink",
+        "url": "https://northernwoodlands.org/outside_story/article/galls-ink"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "penmanship-18",
+      "kind": "fact",
+      "title": "Who wrote in gall ink",
+      "text": "The Declaration of Independence, Da Vinci's notebooks, Bach's scores, Rembrandt's drawings, Shakespeare's plays and Magna Carta were all written in iron gall ink.",
+      "source": {
+        "title": "Northern Woodlands: It Takes Gall(s) to Make This Ink",
+        "url": "https://northernwoodlands.org/outside_story/article/galls-ink"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-19",
+      "kind": "fact",
+      "title": "Ten good quills per bird",
+      "text": "Goose feathers were the everyday quill, swan for large lettering and crow for tiny accounting hands. Each bird yields only about 10 to 12 good quills, and curing a shaft could take months to a year.",
+      "image": "img/quill-tip.jpg",
+      "source": {
+        "title": "Wikipedia: Quill",
+        "url": "https://en.wikipedia.org/wiki/Quill"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-20",
+      "kind": "stat",
+      "title": "Birmingham's nib-girls",
+      "text": "By the 1850s Birmingham made more than half the world's steel nibs. At its peak around 8,000 workers in about 100 factories turned out some 100,000 varieties, and women were over 70% of the workforce, alongside children aged 10 to 12.",
+      "value": 8000,
+      "unit": "workers",
+      "image": "img/steel-nib-1910.jpg",
+      "source": {
+        "title": "Wikipedia: Birmingham pen trade",
+        "url": "https://en.wikipedia.org/wiki/Birmingham_pen_trade"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-21",
+      "kind": "word",
+      "title": "Minim",
+      "text": "A minim is a short vertical stroke. A 13th-century tongue-twister, 'mimi numinum niuium minimi munium...', looks like a picket fence in Gothic script. The confusion led to the dotted i, separate j and v, and the o in 'come' and 'love'.",
+      "source": {
+        "title": "Wikipedia: Minim (palaeography)",
+        "url": "https://en.wikipedia.org/wiki/Minim_(palaeography)"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "penmanship-22",
+      "kind": "word",
+      "title": "Ductus",
+      "text": "Ductus is the direction, order and speed with which the strokes of a letter are drawn. It is possible to recognise people by their ductus, like a gait made of ink.",
+      "source": {
+        "title": "Wikipedia: Ductus (linguistics)",
+        "url": "https://en.wikipedia.org/wiki/Ductus_(linguistics)"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-23",
+      "kind": "word",
+      "title": "Boustrophedon",
+      "text": "Writing that runs left-to-right then right-to-left on alternate lines, named for the way an ox turns at the end of a furrow. Rapa Nui's rongorongo goes further: alternate lines are rotated upside down.",
+      "source": {
+        "title": "Wikipedia: Boustrophedon",
+        "url": "https://en.wikipedia.org/wiki/Boustrophedon"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "penmanship-24",
+      "kind": "word",
+      "title": "Cursive = running",
+      "text": "'Cursive' comes from Latin currere, to run. The Common Core standards adopted by 44 states by 2011 left it out, then a wave of state laws from 2013 to 2023, including California's in 2023, brought it back.",
+      "year": 2023,
+      "source": {
+        "title": "Wikipedia: Cursive",
+        "url": "https://en.wikipedia.org/wiki/Cursive"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "penmanship-25",
+      "kind": "fact",
+      "title": "The hand that was tied",
+      "text": "In the Soviet Union all left-handed pupils were made to write right-handed; King George VI was switched too. One Irish recollection describes a hand tied behind the back, and some Irish schools still forced the switch into the 1990s.",
+      "source": {
+        "title": "Wikipedia: Bias against left-handed people",
+        "url": "https://en.wikipedia.org/wiki/Bias_against_left-handed_people"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "penmanship-26",
+      "kind": "oddity",
+      "title": "Leonardo wrote backwards",
+      "text": "Leonardo da Vinci wrote most of his private notes in mirror writing, including the notes on the Vitruvian Man. An informal Australian newspaper test found 10 true mirror writers among 65,000 readers.",
+      "source": {
+        "title": "Wikipedia: Mirror writing",
+        "url": "https://en.wikipedia.org/wiki/Mirror_writing"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "penmanship-27",
+      "kind": "fact",
+      "title": "Graphology: zero validity",
+      "text": "The British Psychological Society ranks graphology with astrology, giving both 'zero validity'. Dean's review of about 200 studies found graphologists did no better than untrained amateurs.",
+      "source": {
+        "title": "Wikipedia: Graphology",
+        "url": "https://en.wikipedia.org/wiki/Graphology"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-28",
+      "kind": "fact",
+      "title": "Handwriting wires up the reading brain",
+      "text": "In an fMRI study, 15 pre-literate four- and five-year-olds practised letters by printing, tracing or typing. Only freehand printing made letters light up the left fusiform 'reading circuit'.",
+      "year": 2012,
+      "source": {
+        "title": "James & Engelhardt (2012), Trends in Neuroscience and Education (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4274624"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "penmanship-29",
+      "kind": "word",
+      "title": "Foolscap",
+      "text": "Foolscap paper is named after a jester's cap-and-bells watermark common from the 15th century. The story that Cromwell's Rump Parliament swapped the royal arms for a fool's cap is probably apocryphal.",
+      "source": {
+        "title": "Wikipedia: Foolscap folio",
+        "url": "https://en.wikipedia.org/wiki/Foolscap_folio"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "penmanship-30",
+      "kind": "image",
+      "title": "The pen is mightier than the sword",
+      "text": "An engraved motto from the 1879 Hill's Manual crosses a goose quill with a sabre: Victorian etiquette books sold penmanship as power.",
+      "year": 1879,
+      "image": "img/pen-mightier-hills-manual.jpg",
+      "source": {
+        "title": "Wikimedia Commons: The Pen Is Mightier Than the Sword - Hill's Manual",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Pen_Is_Mightier_Than_the_Sword_-_Hill%27s_Manual.png"
+      },
+      "weirdness": 0.3
+    }
+  ],
+  "datasets": [
+    {
+      "id": "penmanship-ds1",
+      "title": "Handwriting copying speed by school grade (Graham, Berninger, Weintraub & Schafer, 1998)",
+      "unit": "words per minute",
+      "points": [
+        {
+          "label": "Grade 1",
+          "value": 4
+        },
+        {
+          "label": "Grade 2",
+          "value": 7
+        },
+        {
+          "label": "Grade 3",
+          "value": 10
+        },
+        {
+          "label": "Grade 4",
+          "value": 13
+        },
+        {
+          "label": "Grade 5",
+          "value": 15
+        },
+        {
+          "label": "Grade 6",
+          "value": 17
+        },
+        {
+          "label": "Grade 7",
+          "value": 20
+        },
+        {
+          "label": "Grade 8",
+          "value": 23
+        },
+        {
+          "label": "Grade 9",
+          "value": 24
+        }
+      ],
+      "source": {
+        "title": "Montgomery County Public Schools: Handwriting Speeds (Amundson 1995; Graham, Berninger, Weintraub & Schafer 1998)",
+        "url": "https://www.montgomeryschoolsmd.org/departments/hiat/resources/handwriting_speeds.pdf"
+      }
+    },
+    {
+      "id": "penmanship-ds2",
+      "title": "Handwriting copying speed by school grade (Amundson, 1995)",
+      "unit": "words per minute",
+      "points": [
+        {
+          "label": "Grade 1",
+          "value": 5
+        },
+        {
+          "label": "Grade 2",
+          "value": 6
+        },
+        {
+          "label": "Grade 3",
+          "value": 7
+        },
+        {
+          "label": "Grade 4",
+          "value": 8
+        },
+        {
+          "label": "Grade 5",
+          "value": 10
+        },
+        {
+          "label": "Grade 6",
+          "value": 12
+        },
+        {
+          "label": "Grade 7",
+          "value": 14
+        },
+        {
+          "label": "Grade 8",
+          "value": 16
+        }
+      ],
+      "source": {
+        "title": "Montgomery County Public Schools: Handwriting Speeds (Amundson 1995; Graham, Berninger, Weintraub & Schafer 1998)",
+        "url": "https://www.montgomeryschoolsmd.org/departments/hiat/resources/handwriting_speeds.pdf"
+      }
+    },
+    {
+      "id": "penmanship-ds3",
+      "title": "U.S. government 'standard ink' recipe, 1935 (iron gall), solids per litre of water",
+      "unit": "g per 1000 cm3",
+      "points": [
+        {
+          "label": "Iron(II) sulfate",
+          "value": 15
+        },
+        {
+          "label": "Tannic acid",
+          "value": 11.7
+        },
+        {
+          "label": "Gallic acid",
+          "value": 3.8
+        },
+        {
+          "label": "China-blue aniline dye",
+          "value": 3.5
+        },
+        {
+          "label": "Carbolic acid (preservative)",
+          "value": 1
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Iron gall ink",
+        "url": "https://en.wikipedia.org/wiki/Iron_gall_ink"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/ink-erosion.jpg",
+      "caption": "Iron gall ink corrosion: the ink has oxidised the paper until the letters fall out (manuscript in Evora, Portugal)",
+      "author": "Ceinturion",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:InkErosion.jpg"
+    },
+    {
+      "file": "img/tintenfrass.jpg",
+      "caption": "Tintenfrass ('ink-eating') damage to paper",
+      "author": "Dr. Manfred Anders",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tintenfrass01.jpg"
+    },
+    {
+      "file": "img/bickham-fleuron.jpg",
+      "caption": "'Command of Hand' flourish from George Bickham's The Universal Penman (1733)",
+      "author": "George Bickham",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_universal_penman._Engrav%27d_by_George_Bickham._Fleuron_T086160-36.png"
+    },
+    {
+      "file": "img/palmer-alphabet.jpg",
+      "caption": "Palmer Method alphabet, The Palmer Method of Business Writing (1901), p. 29",
+      "author": "A. N. Palmer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmer_Method_alphabet.jpg"
+    },
+    {
+      "file": "img/steel-nib-1910.jpg",
+      "caption": "Stainless steel pen nib by Joseph Schuler, Budapest, 1910",
+      "author": "Takkk",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stainless_steel_pen_nib_by_Joseph_Schuler,_Budapest,_Hungary_1910.jpg"
+    },
+    {
+      "file": "img/oak-galls-iron-sulfate.jpg",
+      "caption": "Oak galls and a jar of iron(II) sulfate, the raw ingredients of iron gall ink, California State Archives",
+      "author": "vlasta2 (bluefootedbooby on Flickr)",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_galls_and_iron(II)_sulfate_-_California_State_Archives.jpg"
+    },
+    {
+      "file": "img/quill-tip.jpg",
+      "caption": "Quill pen with partly stripped barbs and insets of the cut tip",
+      "author": "Billdakelski",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quill_pen_tip.jpg"
+    },
+    {
+      "file": "img/spencerian-example.jpg",
+      "caption": "Spencerian letter from Gem City Business College, Quincy, Illinois, 1884",
+      "author": "D. L. Musselman",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spencerian_example.jpg"
+    },
+    {
+      "file": "img/penmans-art-journal-1883.jpg",
+      "caption": "Flourished initial with swallows, Penman's Art Journal and Teachers' Guide (1883)",
+      "author": "D. T. Ames (publisher); Internet Archive Book Images",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penman%27s_Art_Journal_and_Teachers%27_Guide_(1883)_(14804226023).jpg"
+    },
+    {
+      "file": "img/pen-mightier-hills-manual.jpg",
+      "caption": "'The Pen Is Mightier Than the Sword', engraved motto from Hill's Manual (1879)",
+      "author": "Unknown",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pen_Is_Mightier_Than_the_Sword_-_Hill%27s_Manual.png"
+    }
+  ]
+}

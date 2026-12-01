@@ -24,6 +24,23 @@ Live at https://crumplabsandbox.github.io/research-masher/.
 - `src/audio.js`: Web Audio. Each topic plays a voice built from its sound DNA, mixed by how close you are. You hear a blip when you hover, and datasets can be played as arpeggios.
 - `src/main.js`: loading, camera flight, picking, cards and the tour.
 
+## Design pass: scene.json
+
+A run can also ship `runs/<run-id>/scene.json`, which lets that run's research change how the creature looks and sounds beyond the shared motions and primitives. The file has two parts:
+
+- `environment` sets the background, fog, bloom and camera start, plus scene-wide effects such as marine snow, meteor streaks and the Bloop.
+- `topicFeatures` lists features for each topic's limb.
+
+Features are reusable modules in `src/features/`, named by mechanism. Examples:
+
+- `tip-lure`, `chromatophore-skin`, `cavitation-snap`
+- `conveyor-plates`, `cross-section-discs`
+- `window-bands`, `roof-rack`, `flip-out-arms`, `repaint-bands`
+- `trigger-envelope`, `spark-emitter`, `chain-loop`
+- `periodic-flash`, `ridge-plot`, `absorb-redden`, `theremin-glide`
+
+Each feature names the finding it came from (`basedOn`), and clicking it opens that finding's card. Run 2 uses all of them, and the 1.3373 s pulsar, the kaiten belt (its topping odds come from the 2020 survey) and the grinder sparks all come from its findings. If a run has no scene.json, it looks as it always did. The contract and every feature's params are in [docs/scene-schema.md](docs/scene-schema.md).
+
 **Controls:**
 
 | Action | Input |

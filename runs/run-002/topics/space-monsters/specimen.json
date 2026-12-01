@@ -1,0 +1,676 @@
+{
+  "topic": "Space monsters",
+  "slug": "space-monsters",
+  "tagline": "Bug-eyed things that drip, stride and drink blood from pulp covers and Rose Garden briefings, and a tardigrade that shrugged off space.",
+  "summary": "Space monsters were in newspapers before they were in films. In 1835 the New York Sun put man-bats on the Moon, Lowell mapped canals on Mars (and spokes on Venus that may have been his own retinal blood vessels), and in 1897 Wells sent blood-drinking Martians striding across Surrey on tripods. Pulp magazines turned them into the bug-eyed monster, Lovecraft into colours and geometries nobody could describe, and 1950s cinema into silicone goo, vampire vegetables and robots played by cinema ushers, all to a soundtrack of theremins.\n\nIn the 1950s ordinary people started reporting them too: an ace-of-spades-headed giant in West Virginia, glowing-eyed goblins shot at for four hours in Kentucky, 'star jelly' falling from meteors. Skeptics keep pointing to owls.\n\nReal astrobiology is odder. Tardigrades survived bare vacuum in orbit, and some later crash-landed on the Moon. A bacterium found in irradiated canned meat survives 1,000 times a lethal human dose. A Martian rock was briefly declared a fossil host, and scientists now warn against building mirror-image microbes.",
+  "style": {
+    "palette": [
+      "#0b0716",
+      "#4b1d7a",
+      "#9be22d",
+      "#d8ff4a",
+      "#c2213a",
+      "#e8b04a",
+      "#2fd6c8"
+    ],
+    "materials": [
+      "dyed silicone goo",
+      "wet chitin",
+      "riveted tripod steel",
+      "pulp-cover newsprint",
+      "desiccated tardigrade tun"
+    ],
+    "textures": [
+      "glossy slime",
+      "halftone dots",
+      "veined biomechanical ribbing",
+      "cratered meteorite crust",
+      "faint glowing ooze",
+      "compound-eye facets"
+    ],
+    "motion": "ooze",
+    "motionNotes": "The body creeps like the Blob and swallows things, getting redder as it absorbs findings. Tentacles uncoil from tripod-like legs, and every so often the creature pulses like a 1.34 s pulsar.",
+    "primitive": "blobby",
+    "geometryNotes": "Translucent silicone blob core on three stilt legs; whip tentacles; ace-of-spades hood; incense-burner 'hollow boat' capsule shells; eight stubby tardigrade legs; pulp-cover bulging eyes",
+    "speed": 0.35,
+    "roughness": 0.45,
+    "glow": 0.75,
+    "density": 0.55,
+    "sound": {
+      "character": "Wavering theremin glissandi over a ring-modulated drone, a pulsar click every 1.34 s and wet slime squelches; the Martian 'ulla' wail as the hook",
+      "baseFreqHz": 330,
+      "waveform": "sine",
+      "noise": 0.35,
+      "rhythm": "pulsing",
+      "tempoBpm": 45
+    },
+    "keywords": [
+      "theremin",
+      "bug-eyed",
+      "pwdre ser",
+      "tripod",
+      "heat-ray",
+      "silicone ooze",
+      "man-bat",
+      "tun",
+      "biomechanical",
+      "LGM-1",
+      "red weed",
+      "non-Euclidean",
+      "panspermia",
+      "star snot"
+    ],
+    "wishlist": [
+      {
+        "idea": "Blob absorption: when a finding from another topic is touched, it sinks inside a translucent silicone body and the body's hue shifts from clear toward deep red with each one swallowed",
+        "basedOn": "space-monsters-19"
+      },
+      {
+        "idea": "Theremin voice: a sine oscillator with slow vibrato (about 5-6 Hz) whose pitch glides with the camera's distance to the creature, so flying closer bends the note",
+        "basedOn": "space-monsters-17"
+      },
+      {
+        "idea": "Pulsar heartbeat: every 1.3373 s the whole creature flashes, with a stacked 'Unknown Pleasures' ridge-line waveform scrolling across its back",
+        "basedOn": "space-monsters-23"
+      },
+      {
+        "idea": "Tripod stride: the body is carried on three long jointed stilt legs that step one at a time, dragging red-weed tendrils that creep over nearby specimens",
+        "basedOn": "space-monsters-07"
+      },
+      {
+        "idea": "Star-jelly rain: luminous green-violet meteor streaks that leave quivering gelatinous puddles where they land",
+        "basedOn": "space-monsters-03"
+      },
+      {
+        "idea": "Tun mode: under 'harsh UV' (a bright light event) appendages retract into a dry, wrinkled, barrel-shaped tun and rehydrate and wriggle when it passes",
+        "basedOn": "space-monsters-26"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "space-monsters-01",
+      "kind": "timeline",
+      "title": "The Moon's man-bats",
+      "text": "In August 1835 the New York Sun ran six articles claiming Sir John Herschel had spotted unicorns, tailless bipedal beavers and winged humanoid 'Vespertilio-homo' (man-bats) building temples on the Moon. The paper only admitted the fabrication on 16 September.",
+      "year": 1835,
+      "image": "img/moonhoax.jpg",
+      "source": {
+        "title": "Wikipedia: Great Moon Hoax",
+        "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "space-monsters-02",
+      "kind": "oddity",
+      "title": "The hollow boat of 1803",
+      "text": "Japanese texts describe an incense-burner-shaped vessel, 3.3 m tall and 5.45 m wide, with crystal windows clogged with resin and metal-plated underside, washing up in Hitachi Province. Inside: a red-haired woman clutching a 60 cm box no one was allowed to touch, and writing in an unknown script.",
+      "year": 1803,
+      "image": "img/utsuro.jpg",
+      "source": {
+        "title": "Wikipedia: Utsuro-bune",
+        "url": "https://en.wikipedia.org/wiki/Utsuro-bune"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "space-monsters-03",
+      "kind": "oddity",
+      "title": "Pwdre ser: rot from the stars",
+      "text": "For centuries people believed gelatinous 'star jelly' fell during meteor showers. Its names include the Welsh pwdre ser ('rot from the stars'), German Sternenrotz ('star snot') and Mexican caca de luna ('moon's feces'). Usual culprits: Nostoc cyanobacteria, slime moulds, or regurgitated frog spawn.",
+      "image": "img/nostoc.jpg",
+      "source": {
+        "title": "Wikipedia: Star jelly",
+        "url": "https://en.wikipedia.org/wiki/Star_jelly"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "space-monsters-04",
+      "kind": "timeline",
+      "title": "Philadelphia's sticky light",
+      "text": "On 26 September 1950 Philadelphia police reported a glowing object that felt sticky to the touch and then dissolved. The story is often cited as an inspiration for The Blob.",
+      "year": 1950,
+      "source": {
+        "title": "Wikipedia: Star jelly",
+        "url": "https://en.wikipedia.org/wiki/Star_jelly"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "space-monsters-05",
+      "kind": "fact",
+      "title": "Canals of a dying world",
+      "text": "From his Flagstaff observatory (deliberately sited above 2,100 m) Percival Lowell drew hundreds of Martian 'canals' and argued in three books (1895-1908) that a desperate civilisation was piping water from the polar caps. Mariner probes in the 1960s found craters instead.",
+      "year": 1895,
+      "image": "img/lowell.jpg",
+      "source": {
+        "title": "Wikipedia: Percival Lowell",
+        "url": "https://en.wikipedia.org/wiki/Percival_Lowell"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-06",
+      "kind": "oddity",
+      "title": "Spokes in his own eye",
+      "text": "Lowell also mapped spoke-like features on cloud-covered Venus using a 24-inch telescope stopped down to 3 inches. A 2003 analysis suggested he was seeing the shadows of blood vessels in his own retina.",
+      "source": {
+        "title": "Wikipedia: Percival Lowell",
+        "url": "https://en.wikipedia.org/wiki/Percival_Lowell"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "space-monsters-07",
+      "kind": "fact",
+      "title": "Martians who drank blood",
+      "text": "In H.G. Wells's War of the Worlds (serialised 1897), the Martians are huge-brained, beaked, tentacled bodies that feed by taking human blood. They stride on three-legged fighting machines with a heat-ray and black smoke, plant a creeping red weed, and are killed by Earth bacteria after about three weeks.",
+      "year": 1897,
+      "source": {
+        "title": "Wikipedia: The War of the Worlds",
+        "url": "https://en.wikipedia.org/wiki/The_War_of_the_Worlds"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-08",
+      "kind": "image",
+      "title": "500 copies of a nightmare",
+      "text": "Brazilian artist Henrique Alvim Corrêa drew 132 War of the Worlds illustrations in 1903; 32 became plates in a 1906 Brussels luxury edition of only 500 copies. Wells approved them and preferred them to the British illustrations.",
+      "year": 1906,
+      "image": "img/correa2.jpg",
+      "source": {
+        "title": "Wikipedia: Henrique Alvim Corrêa",
+        "url": "https://en.wikipedia.org/wiki/Henrique_Alvim_Corrêa"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-09",
+      "kind": "stat",
+      "title": "Only 2 percent were listening",
+      "text": "On the night of Orson Welles's 1938 Martian broadcast, the C.E. Hooper ratings service phoned 5,000 households. Only 2% named the play and none named a news broadcast; most of America was listening to the ventriloquist show opposite it. Newspapers, losing ad money to radio, inflated the 'panic'.",
+      "value": 2,
+      "unit": "%",
+      "year": 1938,
+      "source": {
+        "title": "Slate: The Myth of the War of the Worlds Panic",
+        "url": "https://www.slate.com/articles/arts/history/2013/10/orson_welles_war_of_the_worlds_panic_myth_the_infamous_radio_broadcast_did.single.html"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-10",
+      "kind": "word",
+      "title": "Hugo the Rat",
+      "text": "Hugo Gernsback paid H.P. Lovecraft $25, late, for 'The Colour Out of Space' (Amazing Stories, September 1927). Lovecraft called him 'Hugo the Rat' and never submitted again, though it was his own favourite story.",
+      "year": 1927,
+      "value": 25,
+      "unit": "USD",
+      "image": "img/amazing.jpg",
+      "source": {
+        "title": "Wikipedia: The Colour Out of Space",
+        "url": "https://en.wikipedia.org/wiki/The_Colour_Out_of_Space"
+      },
+      "weirdness": 0.65
+    },
+    {
+      "id": "space-monsters-11",
+      "kind": "word",
+      "title": "A colour only by analogy",
+      "text": "Lovecraft's meteorite monster is a colour outside the visible spectrum; the scientists in the story call it a colour 'only by analogy'. He credited a newly built Rhode Island reservoir with inspiring the blighted landscape.",
+      "source": {
+        "title": "Wikipedia: The Colour Out of Space",
+        "url": "https://en.wikipedia.org/wiki/The_Colour_Out_of_Space"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "space-monsters-12",
+      "kind": "fact",
+      "title": "Non-Euclidean R'lyeh",
+      "text": "'The Call of Cthulhu' (Weird Tales, 1928) places the sunken city of R'lyeh at 47 deg 9' S, 126 deg 43' W, where sailors cannot make sense of its non-Euclidean angles. The idol shows an octopus, a dragon and a human caricature at once.",
+      "year": 1928,
+      "source": {
+        "title": "Wikipedia: The Call of Cthulhu",
+        "url": "https://en.wikipedia.org/wiki/The_Call_of_Cthulhu"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "space-monsters-13",
+      "kind": "word",
+      "title": "BEM",
+      "text": "'Bug-eyed monster' (BEM, or 'bemmie') was fan slang for the big-eyed aliens menacing women on 1930s-40s pulp covers. The earliest citation is a reader's letter in Thrilling Wonder Stories, August 1939.",
+      "year": 1939,
+      "source": {
+        "title": "Wikipedia: Bug-eyed monster",
+        "url": "https://en.wikipedia.org/wiki/Bug-eyed_monster"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-14",
+      "kind": "oddity",
+      "title": "Ace-of-spades head, pleated green skirt",
+      "text": "On 12 September 1952 in Flatwoods, West Virginia, a group following a fireball reported a 10-foot figure with a spade-shaped hood around a blood-red face, glowing eyes, claw hands, a pleated green skirt and a nauseating mist. Skeptic Joe Nickell proposed a meteor, an aircraft beacon and a barn owl in a tree.",
+      "year": 1952,
+      "source": {
+        "title": "Wikipedia: Flatwoods monster",
+        "url": "https://en.wikipedia.org/wiki/Flatwoods_monster"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "space-monsters-15",
+      "kind": "oddity",
+      "title": "Bullets like a metal bucket",
+      "text": "On 21 August 1955 a Kentucky farm family said small glowing-eyed creatures with big ears floated through the trees, and they shot at them for nearly four hours; the hits reportedly sounded like a metal bucket. Skeptics suggest great horned owls. The town now holds Little Green Men Days.",
+      "year": 1955,
+      "source": {
+        "title": "Wikipedia: Kelly–Hopkinsville encounter",
+        "url": "https://en.wikipedia.org/wiki/Kelly–Hopkinsville_encounter"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "space-monsters-16",
+      "kind": "fact",
+      "title": "A vampire vegetable",
+      "text": "In The Thing from Another World (1951) the alien is 'an advanced form of plant life' that feeds on blood. A scientist grows seedlings from its severed arm and feeds them the base's blood plasma. The film closes with 'Keep watching the skies.'",
+      "year": 1951,
+      "source": {
+        "title": "Wikipedia: The Thing from Another World",
+        "url": "https://en.wikipedia.org/wiki/The_Thing_from_Another_World"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-17",
+      "kind": "fact",
+      "title": "Two theremins for Klaatu",
+      "text": "Bernard Herrmann's 1951 score for The Day the Earth Stood Still used two theremins (played by Samuel Hoffman and Paul Shure), electric violin, cello and bass, Hammond organs, and four tubas.",
+      "year": 1951,
+      "source": {
+        "title": "Wikipedia: The Day the Earth Stood Still",
+        "url": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "space-monsters-18",
+      "kind": "fact",
+      "title": "Electronic tonalities",
+      "text": "Forbidden Planet (1956) has the first fully electronic film score. Louis and Bebe Barron built their own ring-modulated circuits, and the union dispute left them credited for 'electronic tonalities'. The invisible Id Monster was hand-drawn in pencil by Disney animator Joshua Meador and tinted red.",
+      "year": 1956,
+      "source": {
+        "title": "Wikipedia: Forbidden Planet",
+        "url": "https://en.wikipedia.org/wiki/Forbidden_Planet"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-19",
+      "kind": "object",
+      "title": "Silicone and red vegetable dye",
+      "text": "The Blob (1958) was silicone, dyed redder as it 'ate' people. For the diner attack, a photo of the building sat on a gyroscopic table that was shaken so the blob rolled off. Collector Wes Shank bought the goo in 1965 and it is still liquid in its original pail.",
+      "year": 1958,
+      "source": {
+        "title": "Wikipedia: The Blob",
+        "url": "https://en.wikipedia.org/wiki/The_Blob"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "space-monsters-20",
+      "kind": "stat",
+      "title": "Steve McQueen took the $3,000",
+      "text": "Steve McQueen took $3,000 up front instead of 10% of the profits on The Blob, a $110,000 film that grossed about $4 million. Its theme by Burt Bacharach reached No. 33, sung by 'The Five Blobs', who were one man overdubbed.",
+      "value": 3000,
+      "unit": "USD",
+      "source": {
+        "title": "Wikipedia: The Blob",
+        "url": "https://en.wikipedia.org/wiki/The_Blob"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-21",
+      "kind": "fact",
+      "title": "The gold planet's destroyer",
+      "text": "King Ghidorah debuted in 1964 as a three-headed space dragon that wiped out Venusian civilisation 5,000 years earlier. He is gold because the crew called Venus the 'gold planet', and puppeteers worked his three heads, tails and wings off camera.",
+      "year": 1964,
+      "source": {
+        "title": "Wikipedia: King Ghidorah",
+        "url": "https://en.wikipedia.org/wiki/King_Ghidorah"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-22",
+      "kind": "fact",
+      "title": "Biomechanical",
+      "text": "H.R. Giger based Alien's creature on his own painting Necronom IV and called his style 'biomechanical', a fusion of bodies and machines. He shared the 1980 Academy Award for Visual Effects.",
+      "year": 1979,
+      "source": {
+        "title": "Wikipedia: H. R. Giger",
+        "url": "https://en.wikipedia.org/wiki/H._R._Giger"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-23",
+      "kind": "timeline",
+      "title": "LGM-1",
+      "text": "On 28 November 1967 Jocelyn Bell Burnell found a radio source pulsing every 1.3373 s. It was jokingly logged as 'LGM-1' (little green men) before being recognised as the first pulsar. Its pulse plot became Joy Division's Unknown Pleasures cover.",
+      "year": 1967,
+      "value": 1.3373,
+      "unit": "s",
+      "source": {
+        "title": "Wikipedia: PSR B1919+21",
+        "url": "https://en.wikipedia.org/wiki/PSR_B1919+21"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "space-monsters-24",
+      "kind": "timeline",
+      "title": "Bacteria on a Martian rock",
+      "text": "On 6 August 1996 NASA scientists announced that the 1.93 kg Antarctic meteorite ALH84001, blasted off Mars about 17 million years ago, held 20-100 nm worm-like structures that might be fossil microbes. President Clinton went on TV, but the structures were later explained without life.",
+      "year": 1996,
+      "image": "img/alh.jpg",
+      "source": {
+        "title": "Wikipedia: Allan Hills 84001",
+        "url": "https://en.wikipedia.org/wiki/Allan_Hills_84001"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-25",
+      "kind": "stat",
+      "title": "Naked in orbit",
+      "text": "In September 2007 about 3,000 dried tardigrades spent 12 days exposed on ESA's Foton-M3 mission. Project leader Ingemar Jönsson said the vacuum and cosmic radiation 'were not a problem' for them, and ESA's biologist admitted nobody had known they could do it.",
+      "year": 2007,
+      "value": 3000,
+      "unit": "tardigrades",
+      "image": "img/tardigrade.jpg",
+      "source": {
+        "title": "ESA: Tiny animals survive exposure to space",
+        "url": "https://www.esa.int/Our_Activities/Human_Spaceflight/Research/Tiny_animals_survive_exposure_to_space"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "space-monsters-26",
+      "kind": "oddity",
+      "title": "Tardigrades crashed on the Moon",
+      "text": "The tardigrades' real weakness is sunlight: on Foton-M3, only three Milnesium tardigradum survived vacuum plus full solar UV. In 2019 the Israeli lander Beresheet crashed on the Moon carrying dormant tardigrades, which probably died because the impact shock exceeded the 1.14 GPa they can withstand.",
+      "year": 2019,
+      "value": 1.14,
+      "unit": "GPa",
+      "source": {
+        "title": "Wikipedia: Tardigrades in space",
+        "url": "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+      },
+      "weirdness": 0.85,
+      "image": "img/tardigrade2.jpg"
+    },
+    {
+      "id": "space-monsters-27",
+      "kind": "oddity",
+      "title": "Conan the Bacterium",
+      "text": "Deinococcus radiodurans was found in 1956 in a tin of meat that spoiled after a gamma dose meant to sterilise it. It shrugs off 5,000 grays (about 1,000 times a lethal human dose) and keeps 4-10 copies of its genome to patch shattered DNA.",
+      "year": 1956,
+      "image": "img/deino.jpg",
+      "source": {
+        "title": "Wikipedia: Deinococcus radiodurans",
+        "url": "https://en.wikipedia.org/wiki/Deinococcus_radiodurans"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "space-monsters-28",
+      "kind": "stat",
+      "title": "Baked for 30 hours",
+      "text": "To keep Earth microbes off Mars, the Viking landers were heat-sterilised for 30 hours at 112 C. Modern Mars landers may carry at most 300 spores per square metre of surface.",
+      "value": 300,
+      "unit": "spores/m2",
+      "year": 1975,
+      "source": {
+        "title": "Wikipedia: Planetary protection",
+        "url": "https://en.wikipedia.org/wiki/Planetary_protection"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "space-monsters-29",
+      "kind": "fact",
+      "title": "Why not silicon monsters?",
+      "text": "Silicon is sci-fi's favourite alternative to carbon, but silanes fall apart in water, silica melts at around 1,600 C, and by 1998 astronomers had found 84 carbon-bearing molecules in space against only 8 with silicon. A 2015 model proposed 'azotosome' membranes that could work in Titan's liquid methane.",
+      "source": {
+        "title": "Wikipedia: Hypothetical types of biochemistry",
+        "url": "https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "space-monsters-30",
+      "kind": "fact",
+      "title": "Mirror life",
+      "text": "Earth life uses left-handed amino acids and right-handed sugars. Scientists have warned against building mirror-image microbes, which our immune systems might not recognise: a real space-monster scenario made on Earth.",
+      "source": {
+        "title": "Wikipedia: Hypothetical types of biochemistry",
+        "url": "https://en.wikipedia.org/wiki/Hypothetical_types_of_biochemistry"
+      },
+      "weirdness": 0.85
+    }
+  ],
+  "datasets": [
+    {
+      "id": "space-monsters-ds1",
+      "title": "Radiation doses: what kills what (grays)",
+      "unit": "Gy",
+      "points": [
+        {
+          "label": "Lethal to a human",
+          "value": 5
+        },
+        {
+          "label": "Kills E. coli (low end)",
+          "value": 200
+        },
+        {
+          "label": "Kills E. coli (high end)",
+          "value": 800
+        },
+        {
+          "label": "D. radiodurans: almost no loss",
+          "value": 5000
+        },
+        {
+          "label": "D. radiodurans: ~10% survive",
+          "value": 12000
+        },
+        {
+          "label": "D. radiodurans dried & frozen survives",
+          "value": 140000
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Deinococcus radiodurans",
+        "url": "https://en.wikipedia.org/wiki/Deinococcus_radiodurans"
+      }
+    },
+    {
+      "id": "space-monsters-ds2",
+      "title": "The Blob (1958) by the dollar",
+      "unit": "USD",
+      "points": [
+        {
+          "label": "Steve McQueen's fee",
+          "value": 3000
+        },
+        {
+          "label": "Final budget",
+          "value": 110000
+        },
+        {
+          "label": "Planned budget",
+          "value": 120000
+        },
+        {
+          "label": "First-year US/Canada rentals",
+          "value": 1000000
+        },
+        {
+          "label": "Box office gross",
+          "value": 4000000
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: The Blob",
+        "url": "https://en.wikipedia.org/wiki/The_Blob"
+      }
+    },
+    {
+      "id": "space-monsters-ds3",
+      "title": "Kelly-Hopkinsville 1955: who showed up at the farm",
+      "unit": "people",
+      "points": [
+        {
+          "label": "Witnesses at police station",
+          "value": 12
+        },
+        {
+          "label": "Creatures (newspaper upper count)",
+          "value": 15
+        },
+        {
+          "label": "City police",
+          "value": 4
+        },
+        {
+          "label": "State troopers",
+          "value": 5
+        },
+        {
+          "label": "Deputy sheriffs",
+          "value": 3
+        },
+        {
+          "label": "Fort Campbell military police",
+          "value": 4
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Kelly–Hopkinsville encounter",
+        "url": "https://en.wikipedia.org/wiki/Kelly–Hopkinsville_encounter"
+      }
+    },
+    {
+      "id": "space-monsters-ds4",
+      "title": "The Utsuro-bune hollow boat (Toen Shosetsu account)",
+      "unit": "m",
+      "points": [
+        {
+          "label": "Vessel height",
+          "value": 3.3
+        },
+        {
+          "label": "Vessel width",
+          "value": 5.45
+        },
+        {
+          "label": "Woman's height",
+          "value": 1.5
+        },
+        {
+          "label": "Her mysterious box",
+          "value": 0.6
+        },
+        {
+          "label": "Water bottle (litres)",
+          "value": 3.6
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Utsuro-bune",
+        "url": "https://en.wikipedia.org/wiki/Utsuro-bune"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/moonhoax.jpg",
+      "caption": "Lunar animals and other objects: 1835 lithograph of the Great Moon Hoax, with winged man-bats and unicorns",
+      "author": "Unknown lithographer (Library of Congress, Popular Graphic Arts)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunar_animals_and_other_objects_LCCN2003665049.jpg"
+    },
+    {
+      "file": "img/utsuro.jpg",
+      "caption": "The utsuro-bune 'hollow boat' and its passenger, ink drawing from Toen shosetsu (1825)",
+      "author": "Kyokutei Bakin",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utsurofune.jpg"
+    },
+    {
+      "file": "img/nostoc.jpg",
+      "caption": "Nostoc commune, a gelatinous cyanobacterium often blamed for 'star jelly'",
+      "author": "YAMAMAYA",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nostoc_commune.jpg"
+    },
+    {
+      "file": "img/lowell.jpg",
+      "caption": "Martian canals as drawn by Percival Lowell",
+      "author": "Percival Lowell",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lowell_Mars_channels.jpg"
+    },
+    {
+      "file": "img/correa2.jpg",
+      "caption": "Mars with its canal web, a launch puff and bats: the Martians fire their cylinders toward Earth (Alvim Correa, War of the Worlds)",
+      "author": "Henrique Alvim Correa",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_War_of_the_Worlds_by_Henrique_Alvim_Corr%C3%AAa,_original_graphic_02.jpg"
+    },
+    {
+      "file": "img/amazing.jpg",
+      "caption": "Amazing Stories, September 1927, the issue carrying Lovecraft's 'The Colour Out of Space'",
+      "author": "Frank R. Paul",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazing_stories_192709.jpg"
+    },
+    {
+      "file": "img/alh.jpg",
+      "caption": "Electron microscope view of worm-like structures in Martian meteorite ALH84001",
+      "author": "NASA",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALH84001_structures.jpg"
+    },
+    {
+      "file": "img/tardigrade.jpg",
+      "caption": "SEM image of the tardigrade Milnesium tardigradum, active",
+      "author": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012)",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_active_state_-_journal.pone.0045682.g001-2.png"
+    },
+    {
+      "file": "img/tardigrade2.jpg",
+      "caption": "The same tardigrade species dried into its barrel-shaped 'tun' state",
+      "author": "Schokraie E, Warnken U, Hotz-Wagenblatt A, Grohme MA, Hengherr S, et al. (2012)",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEM_image_of_Milnesium_tardigradum_in_tun_state_-_journal.pone.0045682.g001-3.png"
+    },
+    {
+      "file": "img/deino.jpg",
+      "caption": "Transmission electron micrograph of Deinococcus radiodurans, 'Conan the Bacterium'",
+      "author": "Michael Daly laboratory, Uniformed Services University (via ORNL Review)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deinococcus_radiodurans.jpg"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "creatureName": "The Kaiten Kraken Camioneta",
+  "blurb": "A retired yellow school bus that sank, sprouted ten arms counted like shoes, and now circles the hadal dark on a crescent-chain belt, its roof raised with angle grinders and its riveted ribs colonised by bone-devouring worms. It strikes like a mantis shrimp, hums at 52 hertz, glows in more colours than Lovecraft could name, and every so often a capsule drops from its ceiling carrying hand-rolled sushi from orbit.",
+  "collisions": [
+    {
+      "id": "c01",
+      "a": "underwater-creatures-09",
+      "b": "power-tools-21",
+      "title": "Violence that throws light",
+      "text": "The mantis shrimp's strike boils water into bubbles that collapse with a flash of sonoluminescence. Angle-grinding performers do the same trick with steel costume plates: hit hard enough and light sprays out as a side effect.",
+      "strength": 0.95
+    },
+    {
+      "id": "c02",
+      "a": "underwater-creatures-08",
+      "b": "power-tools-15",
+      "title": "Hot claw, hot saw",
+      "text": "A peacock mantis shrimp punches at 23 m/s with 10,400 g of acceleration; a Timbersports hot saw runs its chain at about 240 km/h through three log discs in under six seconds. Evolution and the 60-80 hp racing motor arrived at the same ethic: maximum speed, minimum ceremony.",
+      "strength": 0.8
+    },
+    {
+      "id": "c03",
+      "a": "underwater-creatures-15",
+      "b": "power-tools-02",
+      "title": "Two ways through bone",
+      "text": "Osedax worms have no mouth and dissolve whale bone with acid; Bernhard Heine added a crank so his chain could be driven through human bone faster. One bores in slowly with chemistry, the other grinds in with a handle, and few surgeons mastered the faster method.",
+      "strength": 0.85
+    },
+    {
+      "id": "c04",
+      "a": "power-tools-09",
+      "b": "space-monsters-26",
+      "title": "Things we left on the Moon",
+      "text": "Mission Control told Dave Scott to leave the stuck drill stem in its hole; in 2019 a crashed lander left dormant tardigrades on the Moon, probably killed by the impact shock. The lunar surface collects stuck tools and shattered survivors.",
+      "strength": 0.85
+    },
+    {
+      "id": "c05",
+      "a": "power-tools-08",
+      "b": "space-monsters-24",
+      "title": "Core samples, two delivery methods",
+      "text": "Apollo astronauts drove joined core stems up to 10 ft into the Moon to bring its soil home. ALH84001 didn't wait for a drill: it was blasted off Mars and delivered itself to Antarctica, worm-like structures and all.",
+      "strength": 0.8
+    },
+    {
+      "id": "c06",
+      "a": "power-tools-01",
+      "b": "space-monsters-22",
+      "title": "Biomechanical birth",
+      "text": "The chainsaw was born as Aitken's saw, a serrated chain pulled through a mother's pelvis to free a stuck baby. Giger called his Alien 'biomechanical', a fusion of bodies and machines, Body horror arrived at the operating theatre about two centuries early.",
+      "strength": 0.95
+    },
+    {
+      "id": "c07",
+      "a": "power-tools-22",
+      "b": "space-monsters-18",
+      "title": "Music from the workshop",
+      "text": "The Barrons built their own ring-modulated circuits and got credited only for 'electronic tonalities'; Einstürzende Neubauten built instruments from scrap and building tools and got halted for drilling through the stage. Both made monster music out of whatever the workbench offered.",
+      "strength": 0.75
+    },
+    {
+      "id": "c08",
+      "a": "underwater-creatures-21",
+      "b": "space-monsters-12",
+      "title": "The Bloop at R'lyeh's doorstep",
+      "text": "Lovecraft sank R'lyeh at 47°9' S, 126°43' W. Decades later NOAA heard the Bloop near 50°S 100°W, a sound carrying over 5,000 km. It turned out to be an icequake, but the neighbourhood was well chosen.",
+      "strength": 0.95
+    },
+    {
+      "id": "c09",
+      "a": "space-monsters-23",
+      "b": "underwater-creatures-22",
+      "title": "Lonely signals",
+      "text": "A radio source pulsing every 1.3373 s was logged as 'LGM-1' before it became the first pulsar. A whale calling at 52 Hz on Navy hydrophones became the 'loneliest whale'. Two strange repeating signals, and in both cases we heard a someone.",
+      "strength": 0.9
+    },
+    {
+      "id": "c10",
+      "a": "underwater-creatures-28",
+      "b": "space-monsters-03",
+      "title": "What falls from above",
+      "text": "Marine snow, the dead plankton and faeces drifting down to feed the deep, is the ocean's version of pwdre ser, the 'rot from the stars' people blamed on meteor showers. One sky rains star snot; the other really does rain rot, and the deep lives on it.",
+      "strength": 0.9
+    },
+    {
+      "id": "c11",
+      "a": "underwater-creatures-05",
+      "b": "space-monsters-04",
+      "title": "Sticky light",
+      "text": "Philadelphia police touched a glowing object that felt sticky and then dissolved. An agitated vampire squid releases a sticky cloud of bioluminescent mucus whose blue orbs glow for nearly ten minutes. The Blob's inspiration has a living twin in the oxygen minimum zone.",
+      "strength": 0.95
+    },
+    {
+      "id": "c12",
+      "a": "underwater-creatures-03",
+      "b": "space-monsters-16",
+      "title": "Vampires on the wrong diet",
+      "text": "The 'vampire squid from hell' eats marine snow rolled into mucus balls, while the Thing, 'an advanced form of plant life', drinks blood. The squid got the scary name; the vegetable got the appetite.",
+      "strength": 0.9
+    },
+    {
+      "id": "c13",
+      "a": "space-monsters-19",
+      "b": "sushi-21",
+      "title": "Fake flesh in a pail",
+      "text": "The Blob was silicone dyed redder as it 'ate' people, and it is still liquid in its original pail. Food samples moved from paraffin wax to PVC because they faded in sunlight. Both industries spend real craft making something look edible.",
+      "strength": 0.85
+    },
+    {
+      "id": "c14",
+      "a": "space-monsters-02",
+      "b": "sushi-10",
+      "title": "Hollow boat, battleship roll",
+      "text": "The utsuro-bune was a hollow vessel with a metal-plated underside carrying a box no one could touch; gunkanmaki is a nori hull named for a battleship, carrying loose cargo of ikura or uni. Japan keeps building small boats with mysterious contents.",
+      "strength": 0.85
+    },
+    {
+      "id": "c15",
+      "a": "sushi-29",
+      "b": "space-monsters-25",
+      "title": "Exposed in orbit",
+      "text": "About 3,000 dried tardigrades spent 12 days in the open vacuum of space and mostly shrugged it off. Soichi Noguchi's hand-rolled sushi in orbit had a shorter mission: offered to the camera, then eaten.",
+      "strength": 0.75
+    },
+    {
+      "id": "c16",
+      "a": "sushi-19",
+      "b": "space-monsters-28",
+      "title": "Planetary protection",
+      "text": "Viking landers were baked for 30 hours at 112 C so Earth microbes wouldn't reach Mars. A teenager licking a shared soy sauce bottle wiped nearly 5% off a sushi chain's shares. Contamination is the same fear from a planet down to a soy sauce bottle.",
+      "strength": 0.85
+    },
+    {
+      "id": "c17",
+      "a": "sushi-28",
+      "b": "underwater-creatures-29",
+      "title": "Ten shoes, one giant",
+      "text": "Sushi counters call squid legs geso because theatre attendants tied collected footwear in strings of ten. Out in the deep, the giant squid wears its ten 'shoes' around eyes at least 27 cm across.",
+      "strength": 0.8
+    },
+    {
+      "id": "c18",
+      "a": "underwater-creatures-29",
+      "b": "sushi-20",
+      "title": "The fake that worked",
+      "text": "A crew finally filmed a giant squid by faking the panicked glow of an Atolla jellyfish; Takizo Iwasaki's first wax omelette fooled his wife. A convincing replica catches what the real thing can't.",
+      "strength": 0.85
+    },
+    {
+      "id": "c19",
+      "a": "underwater-creatures-14",
+      "b": "school-bus-mods-15",
+      "title": "Whale fall, bus fall",
+      "text": "A whale carcass sinks and feeds scavengers, then opportunists, then bacteria for up to a century. Furthur was gutted, worked on a farm, and left in a swamp until a tractor dragged it out. Big bodies keep being useful long after the trip is over.",
+      "strength": 0.95
+    },
+    {
+      "id": "c20",
+      "a": "underwater-creatures-17",
+      "b": "school-bus-mods-03",
+      "title": "Mineral armour",
+      "text": "The scaly-foot snail plates its foot in iron sulphide, the only living animal to build its skeleton from it. The school bus was first painted 'National School Bus Chrome' because lead chromate protected steel. Both put on metal-mineral coats to survive.",
+      "strength": 0.85
+    },
+    {
+      "id": "c21",
+      "a": "underwater-creatures-18",
+      "b": "school-bus-mods-05",
+      "title": "Everything happens at the back door",
+      "text": "The sea cucumber breathes through its rear, rents it to pearlfish, and fires sticky tubules out of it when attacked. The school bus's rear door began as a loading door for kid hacks and survives as the emergency exit. A back door can be a lung, a lodging and an escape.",
+      "strength": 0.9
+    },
+    {
+      "id": "c22",
+      "a": "underwater-creatures-07",
+      "b": "school-bus-mods-20",
+      "title": "There's always room for a reindeer",
+      "text": "A slow, half-blind Greenland shark still turns up with an entire reindeer in its stomach. On a camioneta the ayudantes load produce and livestock onto the roof while moving, and the answer to how many fit is 'Obviously, one more!'",
+      "strength": 0.8
+    },
+    {
+      "id": "c23",
+      "a": "underwater-creatures-20",
+      "b": "school-bus-mods-28",
+      "title": "FULLY and RADICALLY illuminated",
+      "text": "Burning Man only lets mutant vehicles drive at night if they are 'FULLY and RADICALLY illuminated'. The deep sea already passed that test: about 76% of its main animal taxa can make light.",
+      "strength": 0.85
+    },
+    {
+      "id": "c24",
+      "a": "school-bus-mods-16",
+      "b": "space-monsters-01",
+      "title": "Hoaxes that took the press along",
+      "text": "The Sun ran six articles about man-bats on the Moon before admitting the fabrication. Kesey's crew led reporters to ride along for a week with a bus 'going to the Smithsonian' that never went. Both pranks worked because the press wanted the story.",
+      "strength": 0.9
+    },
+    {
+      "id": "c25",
+      "a": "school-bus-mods-29",
+      "b": "space-monsters-28",
+      "title": "An autoclave on wheels",
+      "text": "The million-orchid bus carries laminar flow hoods and an autoclave. Viking was baked for 30 hours to leave Earth microbes behind. Sterility on the move, whether to Mars or to a school's trees.",
+      "strength": 0.75
+    },
+    {
+      "id": "c26",
+      "a": "sushi-17",
+      "b": "school-bus-mods-17",
+      "title": "Circled too long",
+      "text": "RFID tags pull sushi that has circled the belt too long; US school buses go to auction at ten years or 150,000 miles, then ride south to a second life in Guatemala. Retirement by odometer, belt or bus.",
+      "strength": 0.8
+    },
+    {
+      "id": "c27",
+      "a": "sushi-16",
+      "b": "school-bus-mods-06",
+      "title": "Built on borrowed machinery",
+      "text": "Yoshiaki Shiraishi watched beer bottles ride a brewery conveyor and spent five years turning it into a sushi belt; the first Blue Bird was built on a Ford Model T chassis. Some of the best vehicles are someone else's machine wearing a new body.",
+      "strength": 0.85
+    },
+    {
+      "id": "c28",
+      "a": "sushi-14",
+      "b": "school-bus-mods-13",
+      "title": "Spelling that stuck",
+      "text": "Jinzo haran became jinzo-baran and then just baran, the plastic leaf that lost its h. Furthur was corrected but kept its extra U on the back. In both, a slip of the tongue or the brush outlived the right version.",
+      "strength": 0.85
+    },
+    {
+      "id": "c29",
+      "a": "sushi-11",
+      "b": "school-bus-mods-04",
+      "title": "Regional holdouts",
+      "text": "Kansai folds inarizushi into triangular fox ears while Kanto keeps them rectangular; Minnesota kept its own Golden Orange buses for 35 years after the national yellow. Standards are agreed nationally and resisted locally.",
+      "strength": 0.75
+    },
+    {
+      "id": "c30",
+      "a": "sushi-22",
+      "b": "school-bus-mods-28",
+      "title": "Hide what you are",
+      "text": "Los Angeles chefs hid the nori inside the California roll for diners who peeled it off; Burning Man rejects any vehicle that still keeps the shape of a bus. The trick in both is to disguise the original wrapper.",
+      "strength": 0.8
+    },
+    {
+      "id": "c31",
+      "a": "sushi-12",
+      "b": "power-tools-27",
+      "title": "Pictures in every cut",
+      "text": "Kazari-maki hides a flower or face in every slice of the roll. Spilsbury's first puzzles were maps cut with a marquetry saw, and the 'jigsaw' never touched them. Both are images you only see once something has been cut.",
+      "strength": 0.8
+    },
+    {
+      "id": "c32",
+      "a": "sushi-25",
+      "b": "power-tools-17",
+      "title": "The knife and the mechanical knife",
+      "text": "The yanagiba is drawn through fish in a single pulling stroke, never sawing. In Finland a carving chainsaw is a 'konepuukko', a mechanical puukko knife: the saw that wanted to be a blade.",
+      "strength": 0.8
+    },
+    {
+      "id": "c33",
+      "a": "school-bus-mods-24",
+      "b": "power-tools-19",
+      "title": "Raise the roof, flex the steel",
+      "text": "Raising a bus roof means drilling out rivet rows, jacking the roof up, welding in rib extensions and patching the gap, sometimes with thousands of rivets. It is a job for the 'flex', the angle grinder named for its flexible shaft.",
+      "strength": 0.85
+    },
+    {
+      "id": "c34",
+      "a": "school-bus-mods-14",
+      "b": "power-tools-10",
+      "title": "Appliances that went further",
+      "text": "Furthur's observation turret was a washing machine drum set into its roof. The DustBuster descended from a Moon drill motor. Household appliances keep turning up in strange vehicles, or coming home from them.",
+      "strength": 0.8
+    },
+    {
+      "id": "c35",
+      "a": "school-bus-mods-30",
+      "b": "power-tools-04",
+      "title": "The dentist comes on wheels",
+      "text": "People were drilling teeth at Mehrgarh 7,500 to 9,000 years ago, long before metal. Hornby Island now has a dental clinic in a retired school bus. The drill keeps finding new places to sit.",
+      "strength": 0.75
+    },
+    {
+      "id": "c36",
+      "a": "school-bus-mods-06",
+      "b": "power-tools-29",
+      "title": "A drill for an engine",
+      "text": "The first Blue Bird rode on a Model T chassis; Marv Wachendorf's DPX drive lets a single cordless drill power a small motorbike hard enough to pop a wheelie. Vehicles keep getting bolted onto whatever motor is handy.",
+      "strength": 0.75
+    }
+  ],
+  "chimeras": [
+    {
+      "title": "The Whale-Fall Camioneta",
+      "text": "A retired school bus sinks to 1,240 m and becomes a whale fall (underwater-creatures-14), its stripped chassis worked over first by scavengers, then by Osedax worms that root into its ribs (underwater-creatures-15). The ayudante still rides the roof rack shouting destinations (school-bus-mods-20) while its paint, once lead chromate (school-bus-mods-03), slowly flakes into marine snow. Passengers are served shari, rice named for the Buddha's bones (sushi-26).",
+      "topics": [
+        "underwater-creatures",
+        "school-bus-mods",
+        "sushi"
+      ]
+    },
+    {
+      "title": "The Kaiten Utsuro-bune",
+      "text": "A hollow incense-burner boat with resin-clogged crystal windows (space-monsters-02) rides a crescent-chain kaiten belt (sushi-17), first adapted from beer bottles at a brewery (sushi-16). Every plate it carries glows, since most of the deep glows (underwater-creatures-20), and the box inside it still may not be touched.",
+      "topics": [
+        "space-monsters",
+        "sushi",
+        "underwater-creatures"
+      ]
+    },
+    {
+      "title": "Aitken's Biomechanical Midwife",
+      "text": "A Giger-style fusion of body and machine (space-monsters-22) carrying a serrated chain between wooden handles (power-tools-01), cranked through bone like Heine's osteotome (power-tools-02). Its acid-tipped tail borrows the Osedax method (underwater-creatures-15), and like the fused anglerfish it has shut down its own immune system to accept its partner (underwater-creatures-02).",
+      "topics": [
+        "power-tools",
+        "space-monsters",
+        "underwater-creatures"
+      ]
+    },
+    {
+      "title": "The Lunar Skoolie",
+      "text": "A 40-foot Blue Bird with a 16-inch roof raise and 3.6 kW of solar (school-bus-mods-25), parked on the Moon beside a drill stem nobody could pull out (power-tools-09). Its rivets were drilled out by a Black & Decker motor bred for lunar batteries (power-tools-10, school-bus-mods-24), it was baked for 30 hours before launch (space-monsters-28), and dormant tardigrades ride in the glovebox (space-monsters-26).",
+      "topics": [
+        "school-bus-mods",
+        "power-tools",
+        "space-monsters"
+      ]
+    },
+    {
+      "title": "The Geso Kraken Roof Rack",
+      "text": "A kraken large enough to be mistaken for an island (underwater-creatures-24) clings to a camioneta's roof rack, its ten arms strung together like theatre shoes (sushi-28). The bus's women's-name paint job (school-bus-mods-18) reads 'Carmencita' across its mantle, and its 27 cm eyes (underwater-creatures-29) watch for the next stop.",
+      "topics": [
+        "underwater-creatures",
+        "sushi",
+        "school-bus-mods"
+      ]
+    },
+    {
+      "title": "Star-Jelly Omakase",
+      "text": "A counter where the chef slices pwdre ser fallen from meteor showers (space-monsters-03) with a single pull of the yanagiba (sushi-25). The garnish is silicone goo dyed redder as it eats (space-monsters-19), set on plastic baran (sushi-14), and the dessert course arrives via a Dremel Moto-Tool that started life sharpening razors (power-tools-25).",
+      "topics": [
+        "space-monsters",
+        "sushi",
+        "power-tools"
+      ]
+    },
+    {
+      "title": "The Mantis Hot-Saw Dragster",
+      "text": "Six disc cutters bolted to a chassis (power-tools-14) are replaced by a mantis shrimp's club, striking at 10,400 g (underwater-creatures-08) and making light with every cavitation bubble (underwater-creatures-09). It races down a 75-foot sander track (power-tools-11) in Furthur's primary colours (school-bus-mods-12), its turret a washing-machine drum (school-bus-mods-14).",
+      "topics": [
+        "power-tools",
+        "underwater-creatures",
+        "school-bus-mods"
+      ]
+    },
+    {
+      "title": "The Hadal Theremin Choir",
+      "text": "A siphonophore committee of cloned zooids (underwater-creatures-11) whose swimming bells are tuned like Herrmann's two theremins (space-monsters-17), singing at 52 Hz (underwater-creatures-22) and pulsing like LGM-1 (space-monsters-23). Its percussion section is an angle grinder screaming 'rälläkkä' (power-tools-20), and between songs it serves salmon, the belt's most-eaten topping (sushi-30).",
+      "topics": [
+        "underwater-creatures",
+        "space-monsters",
+        "power-tools",
+        "sushi"
+      ]
+    }
+  ]
+}

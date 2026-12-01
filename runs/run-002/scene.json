@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "notes": "Design pass for Run 2. Every feature names the finding it grew from (basedOn); clicking a feature opens that finding's card.",
+  "environment": {
+    "background": "#04040c",
+    "fog": { "color": "#05060f", "density": 0.0058 },
+    "bloom": { "strength": 0.78, "radius": 0.55, "threshold": 0.8 },
+    "camera": { "position": [0, 18, 84], "target": [0, 0, 0] },
+    "effects": [
+      { "type": "particle-weather", "basedOn": "underwater-creatures-28", "why": "Marine snow: the slow fall of dead plankton that feeds the deep.",
+        "count": 1500, "radius": 115, "height": 140, "fall": 0.6, "sway": 0.35, "size": 0.3, "color": "#d8eef5", "opacity": 0.55 },
+      { "type": "meteor-streaks", "target": "space-monsters", "basedOn": "space-monsters-03", "why": "Pwdre ser: star jelly said to fall with meteors.",
+        "rate": 0.2, "colors": ["#9be22d", "#d8ff4a", "#2fd6c8", "#4b1d7a"], "jellyColor": "#9be22d", "maxPuddles": 14, "puddleLife": 12 },
+      { "type": "bloop-sweep", "basedOn": "underwater-creatures-21", "why": "The Bloop: a loud sound rising in pitch for about a minute, heard over 5,000 km.",
+        "first": 40, "every": 200, "duration": 60, "fromHz": 70, "toHz": 230, "gain": 0.03, "pan": -0.75, "direction": [-1, -0.25, -0.6], "color": "#2EF2E0" }
+    ]
+  },
+  "topicFeatures": {
+    "space-monsters": [
+      { "type": "periodic-flash", "basedOn": "space-monsters-23", "why": "LGM-1 pulsed every 1.3373 s.",
+        "period": 1.3373, "amount": 0.4, "decay": 8, "bodyAmount": 0.14 },
+      { "type": "ridge-plot", "basedOn": "space-monsters-23", "why": "The first pulsar's stacked pulse plot became a famous album cover.",
+        "t": 0.55, "offset": 7, "angle": 1.2, "lines": 22, "color": "#f4f0e0" },
+      { "type": "absorb-redden", "basedOn": "space-monsters-19", "why": "The Blob was silicone dyed redder as it 'ate' people. Open findings from other topics and it swallows them.",
+        "color": "#c2213a", "fullAt": 10, "max": 12 },
+      { "type": "theremin-glide", "basedOn": "space-monsters-17", "why": "Two theremins scored The Day the Earth Stood Still.",
+        "lowHz": 196, "highHz": 784, "vibratoHz": 5.6, "gain": 0.02 }
+    ],
+    "underwater-creatures": [
+      { "type": "tip-lure", "basedOn": "underwater-creatures-01", "budsBasedOn": "underwater-creatures-02", "why": "Anglerfish esca, with tiny males fused on for life (6.2 mm male vs 50.5 mm female).",
+        "color": "#2EF2E0", "period": 2.6, "buds": 3, "budRatio": 0.123, "budColor": "#8B0A1A" },
+      { "type": "chromatophore-skin", "basedOn": "underwater-creatures-19", "why": "Octopus skin expands its chromatophores under blue light (about 480 nm). Each lure flash sends a wave down the limb.",
+        "count": 340, "colors": ["#8B0A1A", "#E8A33A", "#5a0a14"], "waveSpeed": 0.3 },
+      { "type": "cavitation-snap", "basedOn": "underwater-creatures-09", "why": "A mantis-shrimp strike hits twice: once with the club, once with the collapsing bubble, which flashes.",
+        "minGap": 9, "maxGap": 22, "color": "#2EF2E0", "flashColor": "#C9F6FF" },
+      { "type": "sonar-ping", "basedOn": "underwater-creatures-22", "why": "The 52-hertz whale was found on Navy SOSUS hydrophones.",
+        "freq": 1250, "gain": 0.03 }
+    ],
+    "sushi": [
+      { "type": "conveyor-plates", "basedOn": "sushi-17", "why": "Kaiten belts: a crescent chain, plate colour sets the price (gold costs most), RFID pulls plates that circle too long. Topping odds follow the 2020 survey (salmon first).",
+        "count": 32, "from": 0.1, "to": 0.85, "turns": 5, "lift": 0.9, "speed": 0.018, "maxLaps": 3,
+        "plates": [ { "color": "#f7f4ea", "weight": 5 }, { "color": "#8fb339", "weight": 3 }, { "color": "#c8102e", "weight": 2 }, { "color": "#1f2a1c", "weight": 1 }, { "color": "#e8b04a", "weight": 0.6 } ],
+        "toppings": [ { "color": "#f47a3a", "weight": 47.3, "name": "salmon" }, { "color": "#b3122a", "weight": 33.5, "name": "akami" }, { "color": "#f2a7a5", "weight": 29.8, "name": "chutoro" }, { "color": "#f3d9c4", "weight": 28.3, "name": "hamachi" }, { "color": "#ff9a6a", "weight": 27.9, "name": "ebi" }, { "color": "#e88a95", "weight": 22.3, "name": "negitoro" }, { "color": "#f7f4ea", "weight": 21.4, "name": "ika" }, { "color": "#efe6d6", "weight": 21.3, "name": "engawa" }, { "color": "#e2471b", "weight": 19.1, "name": "ikura" }, { "color": "#b9bfc6", "weight": 16.5, "name": "aji" } ] },
+      { "type": "cross-section-discs", "basedOn": "sushi-12", "soundBasedOn": "sushi-25", "why": "Kazari-maki: every slice shows a picture. Each cut is a single yanagiba pull-stroke and a knock on hinoki.",
+        "designs": ["flower", "panda", "face", "letter", "butterfly", "blossom", "bird"], "from": 0.16, "to": 0.86, "size": 1.15, "lean": 0.75, "cutEvery": 4 }
+    ],
+    "school-bus-mods": [
+      { "type": "repaint-bands", "basedOn": "school-bus-mods-18", "why": "From stodgy schoolmarm to pop diva: uniform National School Bus yellow at the root, candy murals and chrome further out.",
+        "base": "#F5A500", "colors": ["#E4007C", "#00A6D6", "#7BC043", "#C9CED4", "#F5A500", "#8B3A1A"], "from": 0.42, "to": 0.72, "bands": 14, "creep": 0.12 },
+      { "type": "window-bands", "basedOn": "school-bus-mods-08", "why": "Each segment is a bus bay: a strip of square windows and two black rub rails, warm light leaking out.",
+        "bays": 20, "perBay": 2, "from": 0.04, "to": 0.9, "litColor": "#ffcf7a", "litBoost": 1.3, "litFraction": 0.75 },
+      { "type": "roof-rack", "basedOn": "school-bus-mods-20", "why": "Ayudantes load suitcases, produce and livestock onto the roof rack, one stop at a time.",
+        "stations": [0.25, 0.4, 0.55, 0.7], "max": 7 },
+      { "type": "flip-out-arms", "basedOn": "school-bus-mods-11", "why": "Stop arms snap out at every stop, with an air-brake hiss.",
+        "at": [0.22, 0.46, 0.7], "size": 1.2, "color": "#c8161e", "text": "STOP" }
+    ],
+    "power-tools": [
+      { "type": "trigger-envelope", "basedOn": "power-tools-30", "why": "From 2,000 to 250,000 rpm: the limb spins up, screams, brakes and snaps into reverse; the whine tracks RPM.",
+        "idle": 0.3, "full": 3.2, "reverse": -0.8, "bit": true, "bitColor": "#8a9199" },
+      { "type": "spark-emitter", "basedOn": "power-tools-21", "why": "Angle-grinder performers throw sprays of sparks; showers only fly at high RPM.",
+        "at": [0.42, 0.6], "discRadius": 0.9, "rate": 160, "max": 520, "colors": ["#fff1b0", "#ffb347", "#ff7a1a"] },
+      { "type": "chain-loop", "basedOn": "power-tools-01", "why": "The chainsaw began as a serrated chain for childbirth surgery; here links run round a guide bar and throw chips.",
+        "t": 0.74, "angle": 2.6, "barLength": 5, "barRadius": 0.55, "links": 40, "housingColor": "#ff7a1a", "chipColor": "#d9b98c" }
+    ]
+  }
+}

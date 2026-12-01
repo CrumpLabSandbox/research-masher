@@ -193,7 +193,8 @@ export class Appendage {
   // --- spine animation, by motion type ---
   computeSpine(time) {
     const { M, dir, u, v, L, spine } = this;
-    const tt = time * this.speed;
+    // `phase` lets a scene feature (e.g. trigger-envelope) drive the motion clock; unset = time * speed
+    const tt = this.phase ?? time * this.speed;
     const beat = this.tempo / 60;
     let snapK = 0, snapF = 0;
     if (this.motion === 'snap') { const x = time * beat * 0.5; snapK = Math.floor(x); snapF = Math.min(1, (x - snapK) * 6); }
@@ -258,7 +259,7 @@ export class Appendage {
 
   radius(t, a, time) {
     let base = (1 - t) * 1.9 + 0.22;
-    const tt = time * this.speed;
+    const tt = this.phase ?? time * this.speed;
     switch (this.primitive) {
       case 'blobby': base *= 1 + 0.55 * noise3(t * 7, a * 0.6, tt * 0.3) + 0.25 * Math.sin(t * 20 - tt); break;
       case 'segmented': base *= 0.6 + 0.5 * Math.pow(Math.abs(Math.sin(t * Math.PI * 20)), 0.4); break;

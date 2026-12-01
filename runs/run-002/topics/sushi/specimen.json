@@ -1,0 +1,697 @@
+{
+  "topic": "Sushi styles and presentation",
+  "slug": "sushi",
+  "tagline": "A thousand-year-old fermented fish that learned to ride a beer-bottle conveyor belt and now sells for half a billion yen.",
+  "summary": "Sushi began as narezushi: fish buried in rice for months until it turned sour, after which the rice was thrown away. Lake Biwa's funazushi still works that way, carp eaten bones and all, with roe that smells like cheese. In Edo, vinegar replaced the wait. Hanaya Yohei's street-stall nigiri of the 1820s were three times today's size and topped with soy-marinated tuna, and later inventions added the 1941 battleship roll, fox-eared inari pouches and kazari-maki rolls that hide a picture in every slice.\n\nPresentation turned into its own industry: plastic baran grass descended from real aspidistra leaves, wax-then-PVC food replicas that began with an omelette that fooled its maker's wife, and Yoshiaki Shiraishi's 1958 conveyor belt, inspired by beer bottles. Today robots form 4,800 rice balls an hour, a five-plate slot pays out capsule toys, and one Oma bluefin fetched 510.3 million yen.",
+  "style": {
+    "palette": [
+      "#c8102e",
+      "#f47a3a",
+      "#1f2a1c",
+      "#f7f4ea",
+      "#8fb339",
+      "#f2a7a5",
+      "#7a1712",
+      "#e8d3a9"
+    ],
+    "materials": [
+      "glossy raw fish",
+      "vinegared rice grains",
+      "toasted nori",
+      "red-and-black urushi lacquer",
+      "pale hinoki wood",
+      "PVC food replica"
+    ],
+    "textures": [
+      "marbled fat striations",
+      "sticky granular rice",
+      "matte crinkled seaweed",
+      "mirror-glossy lacquer",
+      "jagged cut leaf edges",
+      "fine wood grain"
+    ],
+    "motion": "spin",
+    "motionNotes": "steady, patient loop: plates ride a crescent-chain belt round and round the limb at walking-snail pace, with occasional snap moments when a knife pull-cut slices a roll and reveals a picture inside",
+    "primitive": "segmented",
+    "geometryNotes": "limb as a long maki roll sliced into discs (cross-sections show kazari-maki flowers/faces); nigiri lozenges riding on coloured round plates; gunkan cylinders with a nori wall; triangular fox-ear inari pouches; jagged baran leaf fins",
+    "speed": 0.35,
+    "roughness": 0.3,
+    "glow": 0.25,
+    "density": 0.75,
+    "sound": {
+      "character": "clean wooden knock of a willow-blade pull cut on hinoki, a steady plastic-chain rattle of the belt, a distant call-and-response 'irasshaimase!' chorus and the crunch of gari",
+      "baseFreqHz": 220,
+      "waveform": "triangle",
+      "noise": 0.35,
+      "rhythm": "steady",
+      "tempoBpm": 96
+    },
+    "keywords": [
+      "shari",
+      "neta",
+      "nori",
+      "kaiten",
+      "conveyor",
+      "lacquer",
+      "hinoki",
+      "baran",
+      "kazari-maki",
+      "fermentation",
+      "wax replica",
+      "black diamond",
+      "gunkan",
+      "fox ears",
+      "agari"
+    ],
+    "wishlist": [
+      {
+        "idea": "Coloured plates (plain to gold by value) circulating on a thin crescent-chain belt that spirals round the creature's limb; plates that circle too long fade out as if pulled by an RFID check",
+        "basedOn": "sushi-17"
+      },
+      {
+        "idea": "Limb as a sliced maki roll whose cross-section discs each show a different kazari-maki picture (flower, panda, face, letter) assembled from tiny coloured sub-rolls",
+        "basedOn": "sushi-12"
+      },
+      {
+        "idea": "Jagged green baran 'grass' fins between segments, cut with mountain-shaped yama-kiri edges, slowly wilting from bright to dull green as a freshness clock",
+        "basedOn": "sushi-15"
+      },
+      {
+        "idea": "A slot that swallows every fifth plate and drops a capsule toy from above with a bright jingle",
+        "basedOn": "sushi-18"
+      },
+      {
+        "idea": "Sound: a single long pull-cut 'shhk' plus wooden knock on each beat, over the steady rattle of the belt",
+        "basedOn": "sushi-25"
+      },
+      {
+        "idea": "Glossy too-perfect PVC sampuru copies of each finding that sit motionless while the 'real' pieces drift and age",
+        "basedOn": "sushi-21"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "sushi-01",
+      "kind": "word",
+      "title": "Sushi means 'sour'",
+      "text": "The word sushi comes from an archaic adjective meaning 'sour', a memory of the original dish: fish packed in rice and left to ferment until it tasted acidic.",
+      "source": {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "sushi-02",
+      "kind": "fact",
+      "title": "The rice used to go in the bin",
+      "text": "In ancient narezushi the rice was only a fermenting medium and was thrown away; only in the Muromachi period (1336-1573) did namanare let people eat the rice along with the fish.",
+      "year": 1336,
+      "source": {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      },
+      "weirdness": 0.6,
+      "image": "img/shinsai-sushi.jpg"
+    },
+    {
+      "id": "sushi-03",
+      "kind": "stat",
+      "title": "One barrel of funazushi",
+      "text": "A single funazushi barrel takes 40-50 nigorobuna carp packed with about 27 kg of cooked rice and 15 kg of salt, weighted down and fermented from summer into winter.",
+      "value": 27,
+      "unit": "kg rice per barrel",
+      "source": {
+        "title": "Wikipedia: Funazushi",
+        "url": "https://en.wikipedia.org/wiki/Funazushi"
+      },
+      "weirdness": 0.5,
+      "image": "img/funazushi.jpg"
+    },
+    {
+      "id": "sushi-04",
+      "kind": "oddity",
+      "title": "Bones you can eat, eggs that smell like cheese",
+      "text": "Lactic acid in funazushi softens the carp's bones so the whole fish is eaten, and its roe smells like strong cheese; a 1916 essay records friends refusing to touch it.",
+      "source": {
+        "title": "Wikipedia: Funazushi",
+        "url": "https://en.wikipedia.org/wiki/Funazushi"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-05",
+      "kind": "timeline",
+      "title": "Vinegar kills the wait",
+      "text": "Edo-period hayazushi skipped fermentation by mixing vinegar into the rice; a cookbook of 1689 already describes it, so sushi no longer needed months of fermenting.",
+      "year": 1689,
+      "source": {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "sushi-06",
+      "kind": "fact",
+      "title": "Hanaya Yohei's marinated tuna",
+      "text": "Hanaya Yohei, credited with Edo-style nigiri in the 1820s, had no refrigeration, so he soaked lean tuna in soy sauce and avoided fatty belly, which spoiled fast: the opposite of today's toro worship.",
+      "year": 1824,
+      "source": {
+        "title": "Wikipedia: Hanaya Yohei",
+        "url": "https://en.wikipedia.org/wiki/Hanaya_Yohei"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-07",
+      "kind": "stat",
+      "title": "Early nigiri was three times bigger",
+      "text": "Nigiri of the 1820s-1830s used about three times the rice of a modern piece and about half the vinegar, a red vinegar made from sake lees.",
+      "value": 3,
+      "unit": "x modern size",
+      "source": {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-08",
+      "kind": "stat",
+      "title": "Eight mon a piece",
+      "text": "An Edo street-stall nigiri cost 8 mon (under 100 yen in today's money, by nippon.com's estimate) while a slice of tamagoyaki cost 16, because eggs were a luxury.",
+      "value": 8,
+      "unit": "mon",
+      "source": {
+        "title": "Nippon.com: When Sushi Became a New Fast Food in Edo",
+        "url": "https://www.nippon.com/en/japan-topics/g00962/"
+      },
+      "weirdness": 0.5,
+      "image": "img/hiroshige-bowl.jpg"
+    },
+    {
+      "id": "sushi-09",
+      "kind": "timeline",
+      "title": "A conveyor belt in 1786",
+      "text": "Utamaro's 1786 picture book Ehon Edo suzume shows customers choosing from toppings on display while the chef makes their sushi, a scene nippon.com compares to a conveyor-belt restaurant.",
+      "year": 1786,
+      "source": {
+        "title": "Nippon.com: When Sushi Became a New Fast Food in Edo",
+        "url": "https://www.nippon.com/en/japan-topics/g00962/"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "sushi-10",
+      "kind": "timeline",
+      "title": "The battleship roll, 1941",
+      "text": "Gunkanmaki, a nori wall holding loose toppings like ikura or uni, was invented at Ginza Kyubey in 1941 and is named for its resemblance to a battleship (gunkan).",
+      "year": 1941,
+      "source": {
+        "title": "Wikipedia: Sushi",
+        "url": "https://en.wikipedia.org/wiki/Sushi"
+      },
+      "weirdness": 0.6,
+      "image": "img/ikura-gunkan.jpg"
+    },
+    {
+      "id": "sushi-11",
+      "kind": "object",
+      "title": "Fox-ear tofu pockets",
+      "text": "Inarizushi is named for the god Inari, whose fox messengers are said to love fried tofu; in Kansai the pouches are triangular like fox ears, while Kanto makes them rectangular.",
+      "source": {
+        "title": "Wikipedia: Inarizushi",
+        "url": "https://en.wikipedia.org/wiki/Inarizushi"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-12",
+      "kind": "fact",
+      "title": "200 pictures inside a roll",
+      "text": "Kazari-maki are rolls built from many small coloured rolls so a flower, animal, letter or face appears in every slice; more than 200 designs are said to exist, though the name itself only dates to a 1996 book by chef Ken Kawasumi.",
+      "year": 1996,
+      "source": {
+        "title": "Sushi Walker dictionary: Kazari-maki-zushi",
+        "url": "https://sushiwalker.com/en/dictionary/91148/"
+      },
+      "weirdness": 0.7,
+      "image": "img/kazari-tulip.jpg"
+    },
+    {
+      "id": "sushi-13",
+      "kind": "fact",
+      "title": "Chiba's festival rolls",
+      "text": "Boso futomaki matsuri-zushi from Chiba shows birds, cherry blossoms, pandas and butterflies in cross-section; men made it until World War II, then women carried the designs on by oral tradition, and in 1955 Eiko Ryusaki went door to door recording them.",
+      "year": 1955,
+      "source": {
+        "title": "MAFF: Futomakizushi (Chiba)",
+        "url": "https://www.maff.go.jp/e/policies/market/k_ryouri/areastory/1025/index.html"
+      },
+      "weirdness": 0.6,
+      "image": "img/futomaki-chiba.jpg"
+    },
+    {
+      "id": "sushi-14",
+      "kind": "word",
+      "title": "Baran: the leaf that lost its h",
+      "text": "Plastic sushi grass was first called jinzo haran, 'artificial aspidistra leaf'; sound-voicing turned it into jinzo-baran and then just baran. The real haran (Aspidistra elatior) leaf was thought to be antibacterial.",
+      "source": {
+        "title": "Sushi University: the green jagged sheet",
+        "url": "https://sushiuniversity.jp/basicknowledge/what-is-the-green-jagged-sheet-placed-in-between-sushi-and-sashimi"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "sushi-15",
+      "kind": "fact",
+      "title": "Leaf-cutting as knife training",
+      "text": "Chefs cut fresh sasa bamboo leaves and haran leaves into jagged mountain shapes (yama-kiri) as dividers; sasa-kiri has long been used to train knife skills, and wilting sasa doubled as a freshness indicator.",
+      "source": {
+        "title": "Sushi University: the green jagged sheet",
+        "url": "https://sushiuniversity.jp/basicknowledge/what-is-the-green-jagged-sheet-placed-in-between-sushi-and-sashimi"
+      },
+      "weirdness": 0.6,
+      "image": "img/sasa-sushi.jpg"
+    },
+    {
+      "id": "sushi-16",
+      "kind": "timeline",
+      "title": "Beer bottles become sushi plates",
+      "text": "Short of staff, Osaka restaurateur Yoshiaki Shiraishi watched beer bottles ride a conveyor at an Asahi brewery, spent about five years tuning belt design and speed, and opened Mawaru Genroku Sushi in Higashiosaka in 1958.",
+      "year": 1958,
+      "source": {
+        "title": "Wikipedia: Conveyor belt sushi",
+        "url": "https://en.wikipedia.org/wiki/Conveyor_belt_sushi"
+      },
+      "weirdness": 0.8,
+      "image": "img/kaiten-belt.jpg"
+    },
+    {
+      "id": "sushi-17",
+      "kind": "object",
+      "title": "A crescent-chain belt and gold plates",
+      "text": "Kaiten belts use a crescent-shaped plastic top chain that can turn tight corners; plate colour, pattern and shape set the price, gold plates cost most, and some chains put RFID tags in plates to pull sushi that has circled too long.",
+      "source": {
+        "title": "Wikipedia: Conveyor belt sushi",
+        "url": "https://en.wikipedia.org/wiki/Conveyor_belt_sushi"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-18",
+      "kind": "oddity",
+      "title": "Five plates in the slot, a capsule from the sky",
+      "text": "At Kura Sushi, dropping five empty plates into a table slot plays a short video that may end in a win and a capsule toy dropping from a machine above; the odds were about one in five.",
+      "source": {
+        "title": "SoraNews24: Kura Sushi premium tier for capsule game",
+        "url": "https://soranews24.com/2023/10/03/kura-sushi-adding-premium-tier-pricing-for-better-chance-at-capsule-machine-game/"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-19",
+      "kind": "oddity",
+      "title": "Sushi terrorism",
+      "text": "In January 2023 a teen filmed licking a shared soy sauce bottle at a Sushiro in Gifu; the video drew over 40 million views, the parent company's shares fell nearly 5%, and Sushiro sought about 67 million yen in damages.",
+      "year": 2023,
+      "source": {
+        "title": "Wikipedia: Sushi terrorism",
+        "url": "https://en.wikipedia.org/wiki/Sushi_terrorism"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-20",
+      "kind": "timeline",
+      "title": "The omelette that fooled his wife",
+      "text": "Takizo Iwasaki got the idea for wax food models from candle drips on his tatami floor; his first fake omelette fooled his wife and went on display in an Osaka department store in 1932. His company now holds an estimated 60-70% of the market.",
+      "year": 1932,
+      "source": {
+        "title": "Wikipedia: Takizo Iwasaki",
+        "url": "https://en.wikipedia.org/wiki/Takizo_Iwasaki"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-21",
+      "kind": "stat",
+      "title": "A million-yen plastic menu",
+      "text": "Food samples were paraffin wax until the mid-1980s, when fading in sunlight pushed makers to PVC; about 95% are still handmade, and a full restaurant menu of replicas can cost over one million yen.",
+      "value": 1000000,
+      "unit": "yen",
+      "source": {
+        "title": "Wikipedia: Fake food in Japan",
+        "url": "https://en.wikipedia.org/wiki/Fake_food_in_Japan"
+      },
+      "weirdness": 0.6,
+      "image": "img/plastic-samples.jpg"
+    },
+    {
+      "id": "sushi-22",
+      "kind": "fact",
+      "title": "Why the California roll is inside out",
+      "text": "The usual story is that American diners peeled the nori off, so Los Angeles chefs hid the seaweed inside; early versions used frozen king crab, and the first print mention was on 25 November 1979.",
+      "year": 1979,
+      "source": {
+        "title": "Wikipedia: California roll",
+        "url": "https://en.wikipedia.org/wiki/California_roll"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-23",
+      "kind": "stat",
+      "title": "A 510-million-yen fish",
+      "text": "At Toyosu's first auction of 2026, Sushi Zanmai's Kiyomura paid 510.3 million yen for a 243 kg Oma bluefin, about 2.1 million yen per kilo, with bids jumping in 100,000-yen-per-kilo steps. It was then sold at the chain's usual 398-598 yen per serving.",
+      "value": 510.3,
+      "unit": "million yen",
+      "year": 2026,
+      "source": {
+        "title": "Nippon.com: ¥510 Million the Winning Tuna Bid",
+        "url": "https://www.nippon.com/en/guide-to-japan/gu900316/"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "sushi-24",
+      "kind": "oddity",
+      "title": "Handbells, flashlights and the black diamond",
+      "text": "The 2019 New Year auction opened at 5:10 am to the ring of handbells; buyers shone flashlights into cut tuna tails and rubbed slices between their fingers. Connoisseurs call scarce bluefin the 'black diamond'.",
+      "year": 2019,
+      "source": {
+        "title": "Phys.org / AFP: Record $3.1 million paid for tuna",
+        "url": "https://phys.org/news/2019-01-million-paid-year-tuna-auction.html"
+      },
+      "weirdness": 0.7,
+      "image": "img/tuna-auction.jpg"
+    },
+    {
+      "id": "sushi-25",
+      "kind": "object",
+      "title": "The willow-leaf blade",
+      "text": "The yanagiba ('willow blade') is a single-bevel slicing knife, usually 25-30 cm long, drawn through fish in one pulling stroke instead of sawing so the cut faces stay glassy-smooth.",
+      "value": 30,
+      "unit": "cm",
+      "source": {
+        "title": "Wikipedia: Yanagiba",
+        "url": "https://en.wikipedia.org/wiki/Yanagiba"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "sushi-26",
+      "kind": "word",
+      "title": "Shari: Buddha's bones",
+      "text": "Sushi rice is called shari, from a Buddhist word for the fragments of bone left after the Buddha's cremation, which were said to look like grains of rice.",
+      "source": {
+        "title": "Nippon.com Japan Data: Sushi jargon",
+        "url": "https://www.nippon.com/en/japan-data/h01735"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-27",
+      "kind": "word",
+      "title": "Counter slang: agari, gari, murasaki, namida",
+      "text": "At the counter tea is agari ('the last flower', geisha-quarter slang), ginger is gari (the sound of the crunch), soy sauce is murasaki ('purple'), and wasabi is namida, 'tears'.",
+      "source": {
+        "title": "Nippon.com Japan Data: Sushi jargon",
+        "url": "https://www.nippon.com/en/japan-data/h01735"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "sushi-28",
+      "kind": "word",
+      "title": "Geso: squid legs counted like shoes",
+      "text": "Squid tentacles are geso because theatre attendants once tied collected footwear in strings of ten, and squid have ten arms.",
+      "source": {
+        "title": "Nippon.com Japan Data: Sushi jargon",
+        "url": "https://www.nippon.com/en/japan-data/h01735"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-29",
+      "kind": "timeline",
+      "title": "Hand-rolled sushi in orbit",
+      "text": "On 24 February 2010 astronaut Soichi Noguchi made the first hand-rolled sushi in space aboard the ISS during a live Fuji TV interview, offered it to the camera, then ate it himself.",
+      "year": 2010,
+      "source": {
+        "title": "Space.com: Astronaut Makes Sushi in Space",
+        "url": "https://www.space.com/7980-astronaut-sushi-space.html"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "sushi-30",
+      "kind": "stat",
+      "title": "Salmon beats tuna on the belt",
+      "text": "In a 2020 survey of 13,595 kaiten diners, salmon was the most-eaten topping (47.3%), while 22% said they often avoid pricey otoro.",
+      "value": 47.3,
+      "unit": "%",
+      "source": {
+        "title": "Nippon.com: Salmon Most Eaten Topping at Conveyor-Belt Sushi",
+        "url": "https://www.nippon.com/en/japan-data/h00784/"
+      },
+      "weirdness": 0.5
+    }
+  ],
+  "datasets": [
+    {
+      "id": "sushi-ds1",
+      "title": "Top bid at Tokyo's New Year tuna auction",
+      "unit": "million yen",
+      "points": [
+        {
+          "label": "2001",
+          "value": 20.2
+        },
+        {
+          "label": "2013",
+          "value": 155.4
+        },
+        {
+          "label": "2019",
+          "value": 333.6
+        },
+        {
+          "label": "2025",
+          "value": 207
+        },
+        {
+          "label": "2026",
+          "value": 510.3
+        }
+      ],
+      "source": {
+        "title": "Nippon.com: ¥510 Million the Winning Tuna Bid",
+        "url": "https://www.nippon.com/en/guide-to-japan/gu900316/"
+      }
+    },
+    {
+      "id": "sushi-ds2",
+      "title": "Most-eaten kaiten sushi toppings (2020 survey)",
+      "unit": "% of respondents",
+      "points": [
+        {
+          "label": "Salmon",
+          "value": 47.3
+        },
+        {
+          "label": "Akami (lean tuna)",
+          "value": 33.5
+        },
+        {
+          "label": "Chutoro",
+          "value": 29.8
+        },
+        {
+          "label": "Hamachi",
+          "value": 28.3
+        },
+        {
+          "label": "Ebi (shrimp)",
+          "value": 27.9
+        },
+        {
+          "label": "Negitoro",
+          "value": 22.3
+        },
+        {
+          "label": "Ika (squid)",
+          "value": 21.4
+        },
+        {
+          "label": "Engawa",
+          "value": 21.3
+        },
+        {
+          "label": "Ikura",
+          "value": 19.1
+        },
+        {
+          "label": "Aji",
+          "value": 16.5
+        }
+      ],
+      "source": {
+        "title": "Nippon.com: Salmon Most Eaten Topping at Conveyor-Belt Sushi",
+        "url": "https://www.nippon.com/en/japan-data/h00784/"
+      }
+    },
+    {
+      "id": "sushi-ds3",
+      "title": "Toppings diners often avoid at kaiten sushi (2020)",
+      "unit": "% of respondents",
+      "points": [
+        {
+          "label": "Otoro",
+          "value": 22
+        },
+        {
+          "label": "Uni",
+          "value": 9.6
+        },
+        {
+          "label": "Chutoro",
+          "value": 9.2
+        },
+        {
+          "label": "Abalone",
+          "value": 5.7
+        },
+        {
+          "label": "Ikura",
+          "value": 4.9
+        },
+        {
+          "label": "Unagi",
+          "value": 4.8
+        },
+        {
+          "label": "Crab",
+          "value": 4.2
+        }
+      ],
+      "source": {
+        "title": "Nippon.com: Salmon Most Eaten Topping at Conveyor-Belt Sushi",
+        "url": "https://www.nippon.com/en/japan-data/h00784/"
+      }
+    },
+    {
+      "id": "sushi-ds4",
+      "title": "Kaiten sushi chains by store count (Sushi Walker, c. 2023)",
+      "unit": "stores",
+      "points": [
+        {
+          "label": "Sushiro",
+          "value": 650
+        },
+        {
+          "label": "Gatten Sushi",
+          "value": 98
+        },
+        {
+          "label": "Nigiri Chojiro",
+          "value": 60
+        },
+        {
+          "label": "Daiki Suisan",
+          "value": 45
+        },
+        {
+          "label": "Kanazawa Maimon",
+          "value": 20
+        },
+        {
+          "label": "Genroku Sushi",
+          "value": 10
+        },
+        {
+          "label": "Mawashi Sushi Katsu",
+          "value": 7
+        }
+      ],
+      "source": {
+        "title": "Sushi Walker: The History of Conveyor Belt Sushi",
+        "url": "https://sushiwalker.com/en/feature/85718"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/hiroshige-bowl.jpg",
+      "caption": "Bowl of Sushi, woodblock print by Utagawa Hiroshige (Edo period)",
+      "author": "Utagawa Hiroshige",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshige_Bowl_of_Sushi.jpg"
+    },
+    {
+      "file": "img/shinsai-sushi.jpg",
+      "caption": "Sushi: surimono print of rolled and shrimp sushi on a tray beside a sake cup (Metropolitan Museum of Art)",
+      "author": "Ryūryūkyo Shinsai",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MET_DP135724.jpg"
+    },
+    {
+      "file": "img/funazushi.jpg",
+      "caption": "Funazushi, fermented crucian carp from Lake Biwa, sliced with its roe",
+      "author": "Kida Yasuo",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Funazushi.jpg"
+    },
+    {
+      "file": "img/futomaki-chiba.jpg",
+      "caption": "Futomaki matsuri-zushi (festival thick roll), Katori, Chiba",
+      "author": "katorisi",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_rolled_sushi,Hutomakizushi,Katori-city,Chiba,Japan.JPG"
+    },
+    {
+      "file": "img/kazari-tulip.jpg",
+      "caption": "Kazari-maki slices with a tulip in the cross-section",
+      "author": "Abcde-89-fj",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%83%97.jpg"
+    },
+    {
+      "file": "img/kaiten-belt.jpg",
+      "caption": "Plates circulating at a conveyor-belt (kaiten) sushi restaurant",
+      "author": "Benjamin Hollis",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaiten_sushi_(2131921293).jpg"
+    },
+    {
+      "file": "img/plastic-samples.jpg",
+      "caption": "Plastic sushi samples (sampuru), Hankyu department store, Umeda, Osaka",
+      "author": "barto",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plastic_sushi_samples_by_barto_in_Umeda,_Osaka.jpg"
+    },
+    {
+      "file": "img/tuna-auction.jpg",
+      "caption": "A bidder examines a tuna before the Tsukiji tuna auction, 2014",
+      "author": "Joe deSousa",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuna_auction_at_Tsukiji_Fish_Market,_Tokyo;_2014.jpg"
+    },
+    {
+      "file": "img/ikura-gunkan.jpg",
+      "caption": "Ikura gunkan-maki, the 'battleship roll', Fukuoka",
+      "author": "LWY",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ikura_gunkan_maki_sushi_by_LWY_in_Fukuoka.jpg"
+    },
+    {
+      "file": "img/sasa-sushi.jpg",
+      "caption": "Sasa-sushi wrapped in bamboo leaves, Nakatsugawa, Gifu",
+      "author": "bizmac",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sasa-sushi,_Tsutsumitei_in_Tsukechi_-_Nov_11,_2015.jpg"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "topic": "Unusual uses for power tools",
+  "slug": "power-tools",
+  "tagline": "A tool born to widen pelvises, raced down plywood lanes, flown to the Moon and played as an instrument until the venue pulled the plug.",
+  "summary": "Power tools keep escaping the workshop. The chainsaw began as a hand-cranked chain of serrated links for childbirth surgery in the 1780s; the oscillating multitool began as a saw for cutting plaster casts off patients; a battery drill now punches a needle into a patient's shin bone in about four seconds. Black & Decker built the power head of a cordless drill that bored 10 feet into the Moon, and the motor research behind it led to the DustBuster.\n\nOff the job site, people race belt sanders down 75-foot plywood channels at up to 60 mph, strap six disc cutters to a dragster, buck logs with 80-horsepower snowmobile-engined 'hot saws', carve bears and owls out of tree trunks and harvest river ice for Harbin's ice city with chainsaws. Performers grind steel plates sewn into their costumes to throw fountains of sparks, and Einstürzende Neubauten drilled through a London stage until the show was stopped.\n\nThe language is as odd as the uses: Germans call an angle grinder a 'flex', Finns call it 'rälläkkä' after its scream, Russians call it a 'bolgarka' because the first ones came from Bulgaria, and the jigsaw puzzle was never cut with a jigsaw at all.",
+  "style": {
+    "palette": [
+      "#febd17",
+      "#1a1a1a",
+      "#008b8b",
+      "#db011c",
+      "#ff7a1a",
+      "#d9b98c",
+      "#8a9199"
+    ],
+    "materials": [
+      "glass-filled nylon housing",
+      "brushed steel",
+      "rubber overmold",
+      "abrasive grit",
+      "titanium core stem"
+    ],
+    "textures": [
+      "knurled grips",
+      "vented motor slots",
+      "serrated chain links",
+      "sawdust film",
+      "spark-streaked"
+    ],
+    "motion": "spin",
+    "motionNotes": "limbs spin up like a motor: idle wobble, trigger squeeze, a whining ramp to full RPM, then a hard brake and a snap of reverse; sanders lurch forward in short drag-race bursts",
+    "primitive": "spiral",
+    "geometryNotes": "twist-drill flutes as spiral limbs, chain-link segments running around guide-bar loops, flat abrasive discs, pistol-grip housings with trigger nubs, hex-bolt heads",
+    "speed": 0.85,
+    "roughness": 0.65,
+    "glow": 0.55,
+    "density": 0.7,
+    "sound": {
+      "character": "rising drill whine, saw rasp, two-stroke chainsaw snarl, impact-driver rattle and grinder scream with bursts of spark hiss",
+      "baseFreqHz": 220,
+      "waveform": "sawtooth",
+      "noise": 0.75,
+      "rhythm": "pulsing",
+      "tempoBpm": 140
+    },
+    "keywords": [
+      "RPM",
+      "trigger",
+      "kickback",
+      "flex",
+      "rälläkkä",
+      "sawzall",
+      "hot saw",
+      "chain osteotome",
+      "core stem",
+      "sparks",
+      "sawdust",
+      "drag strip",
+      "torque",
+      "two-stroke"
+    ],
+    "wishlist": [
+      {
+        "idea": "Grinding-disc nodes that throw arcing spark showers (orange streaks with gravity and short life) whenever a limb touches another limb",
+        "basedOn": "power-tools-21"
+      },
+      {
+        "idea": "Twist-drill spiral limbs whose spin speed ramps up and down with a trigger envelope, the pitch of the whine tracking RPM",
+        "basedOn": "power-tools-30"
+      },
+      {
+        "idea": "Chain-link appendages: segmented loops whose links travel around an oval guide bar like a running saw chain, throwing sawdust chips at the nose",
+        "basedOn": "power-tools-01"
+      },
+      {
+        "idea": "Drag-race lanes: belt-sander creatures that lurch forward along parallel plywood channels, leaving a trailing sawdust plume and a finish-line flash",
+        "basedOn": "power-tools-11"
+      },
+      {
+        "idea": "A Moon-core limb: stacked titanium core-stem segments (each a short tube) that screw downward into the ground plane and occasionally jam and shudder",
+        "basedOn": "power-tools-08"
+      },
+      {
+        "idea": "Sound layer of percussive construction noise (drill bursts, jackhammer stutter, metal clang) that peaks at about 114 dB on a visible decibel meter, as in Neubauten's stage-drilling show",
+        "basedOn": "power-tools-22"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "power-tools-01",
+      "kind": "timeline",
+      "title": "A chainsaw for childbirth",
+      "text": "Around 1785 Scottish doctors John Aitken and James Jeffray devised a fine serrated chain held between two wooden handles to speed up symphysiotomy, cutting through pelvic cartilage and bone when a baby was stuck. It became known as Aitken's saw.",
+      "year": 1785,
+      "source": {
+        "title": "History.com: Why were chainsaws invented?",
+        "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "power-tools-02",
+      "kind": "timeline",
+      "title": "The hand-cranked bone chainsaw",
+      "text": "In 1834 German surgeon Bernhard Heine added a crank so the chain could be driven through bone faster: the chain osteotome. Few surgeons mastered it, and wire saws like Leonardo Gigli's eventually replaced chain saws in surgery.",
+      "year": 1834,
+      "image": "img/heine-osteotome.jpg",
+      "source": {
+        "title": "History.com: Why were chainsaws invented?",
+        "url": "https://www.history.com/articles/chainsaw-invention-origins-delivery-labor"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "power-tools-03",
+      "kind": "timeline",
+      "title": "From bone to timber",
+      "text": "Andreas Stihl patented an electric chainsaw for log bucking in 1926, and Dolmar founder Emil Lerp is credited with a gasoline chainsaw in 1927. Early saws needed two men; the first one-man saw arrived in 1950, and the average saw still weighed about 12 kg in 1959.",
+      "year": 1926,
+      "source": {
+        "title": "Wikipedia: Chainsaw",
+        "url": "https://en.wikipedia.org/wiki/Chainsaw"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "power-tools-04",
+      "kind": "oddity",
+      "title": "Neolithic dentistry with a drill",
+      "text": "A Neolithic graveyard at Mehrgarh, Pakistan, 7,500 to 9,000 years old, held nine adults with a total of eleven drilled teeth. Drilling into people is older than metal.",
+      "year": -7000,
+      "source": {
+        "title": "Wikipedia: Drill",
+        "url": "https://en.wikipedia.org/wiki/Drill"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "power-tools-05",
+      "kind": "timeline",
+      "title": "The electric drill was born in a mine",
+      "text": "In 1889 Melbourne mining engineers Arthur James Arnot and William Blanch Brain patented the electric drill, a large machine for boring rock and coal, not something you could hold.",
+      "year": 1889,
+      "source": {
+        "title": "Wikipedia: Drill",
+        "url": "https://en.wikipedia.org/wiki/Drill"
+      },
+      "weirdness": 0.45
+    },
+    {
+      "id": "power-tools-06",
+      "kind": "timeline",
+      "title": "The first drill you could carry",
+      "text": "In 1895 brothers Wilhelm and Carl Fein of Stuttgart built the first portable handheld electric drill, a two-handed machine. Twenty years earlier, in 1875, Wilhelm Emil Fein had invented the first electric fire alarm.",
+      "year": 1895,
+      "image": "img/fein-drill-1895.jpg",
+      "source": {
+        "title": "Wikipedia: Fein (company)",
+        "url": "https://en.wikipedia.org/wiki/Fein_(company)"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "power-tools-07",
+      "kind": "timeline",
+      "title": "Pistol grip, trigger, hex bolt",
+      "text": "Black & Decker was founded in Baltimore in 1910 with about $1,200, and in 1917 patented the handheld drill with a pistol grip and trigger switch, the shape every drill still has. Its 1912 hexagon logo was based on a hex bolt head.",
+      "year": 1917,
+      "source": {
+        "title": "Wikipedia: Black & Decker",
+        "url": "https://en.wikipedia.org/wiki/Black_%26_Decker"
+      },
+      "weirdness": 0.4
+    },
+    {
+      "id": "power-tools-08",
+      "kind": "object",
+      "title": "A cordless drill for the Moon",
+      "text": "The Apollo Lunar Surface Drill weighed 29.5 lb (13.4 kg) and drove joined core stems, each about 40 cm long, as deep as 10 ft into the lunar soil on Apollo 15, 16 and 17. Black & Decker built the power head; the low-power motor research behind it later fed into the 1979 DustBuster.",
+      "value": 10,
+      "unit": "ft",
+      "image": "img/alsd-core-stem.jpg",
+      "source": {
+        "title": "Smithsonian NASM: Drill, Apollo Lunar Surface (ALSD)",
+        "url": "https://airandspace.si.edu/collection-objects/drill-apollo-lunar-surface-alsd/nasm_A19750038000"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "power-tools-09",
+      "kind": "fact",
+      "title": "Houston said: leave the drill in the hole",
+      "text": "On Apollo 15 the drill stem for the second heat-flow hole stuck and would not come out. With life support running low, Mission Control told Dave Scott to leave it; the next day he pulled it free only with Jim Irwin's help. A faulty drill-stem design was blamed.",
+      "year": 1971,
+      "image": "img/apollo15-scott-drill.jpg",
+      "source": {
+        "title": "NASA SP-4214: Lunar Exploration Concluded",
+        "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4214/ch13-4.html"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "power-tools-10",
+      "kind": "fact",
+      "title": "Moon drill to crumb vacuum",
+      "text": "To make the Apollo drill motor sip as little battery as possible, Black & Decker engineers used a special computer program, and that research became the base of its battery-powered tools, including the DustBuster launched in 1979.",
+      "year": 1979,
+      "source": {
+        "title": "Space.com: How Moon Science Gave Us the DustBuster",
+        "url": "https://www.space.com/10625-space-spinoff-technology-handheld-vacuum.html"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "power-tools-11",
+      "kind": "stat",
+      "title": "2.2103 seconds down 75 feet",
+      "text": "Belt-sander racing sends sanders down parallel wooden channels on long extension cords. The fastest recorded time on the 75-foot track is 2.2103 s by Dudley Harper's 'Sudden Death Racer', and sanders can hit 50 to 60 mph at the finish line, spitting wood dust the whole way.",
+      "value": 2.2103,
+      "unit": "s",
+      "source": {
+        "title": "Wikipedia: Belt-sander racing",
+        "url": "https://en.wikipedia.org/wiki/Belt-sander_racing"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "power-tools-12",
+      "kind": "oddity",
+      "title": "Riding the sander",
+      "text": "At Bertie's Inn near Reading, Pennsylvania, riders sit on hand-held belt sanders and race them for charity; the event has raised over $370,000 for the National Multiple Sclerosis Society. Its 30th race, set for 2020, was cancelled by COVID-19.",
+      "value": 370000,
+      "unit": "USD",
+      "source": {
+        "title": "Wikipedia: Belt-sander racing",
+        "url": "https://en.wikipedia.org/wiki/Belt-sander_racing"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "power-tools-13",
+      "kind": "oddity",
+      "title": "Barbie Airplane vs Heavy Metal Waste",
+      "text": "At a Seattle power tool drag race, a Craftsman belt sander topped with a powder-blue toy plane lost its belt ten feet from the finish, while 'Heavy Metal Waste', a circular saw on skateboard wheels with flaming antennas, won its heat.",
+      "source": {
+        "title": "Make: My belt sander can beat your circular saw",
+        "url": "https://makezine.com/2008/08/06/my-belt-sander-can-beat-y/"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "power-tools-14",
+      "kind": "stat",
+      "title": "Six disc cutters, one dragster",
+      "text": "'Bolt Lightning', built by Toolstation's Barry Lee, bolted six gas-powered Makita disc cutters (6.2 hp each, 37.2 hp total) onto a roughly 450-lb chassis and reached nearly 50 mph, winning the Silverline Power Tool championships in Ilchester, England.",
+      "value": 37.2,
+      "unit": "hp",
+      "source": {
+        "title": "Popular Science: A Disc-Cutter-Powered Drag Racer",
+        "url": "https://www.popsci.com/diy/article/2011-01/disc-cutter-powered-drag-racer-hits-nearly-50-mph"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "power-tools-15",
+      "kind": "stat",
+      "title": "The hot saw: chain at 240 km/h",
+      "text": "In STIHL Timbersports' Hot Saw event, athletes cut three discs from a 46 cm log with a custom racing chainsaw of 60-80 hp, weighing nearly 30 kg, whose chain runs at about 240 km/h. The best times are under six seconds.",
+      "value": 240,
+      "unit": "km/h",
+      "source": {
+        "title": "STIHL Timbersports: Hot Saw",
+        "url": "https://stihl-timbersports.com/en/sports/disciplines/hot-saw"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "power-tools-16",
+      "kind": "timeline",
+      "title": "Bears out of logs",
+      "text": "Chainsaw carving dates to the 1950s: Ray Murphy carved his name with his father's saw in 1952, and Ken Kaiser made 50 carvings for the Trees of Mystery in 1961. Each February hundreds of carvers gather at the Ridgway Chainsaw Carving Rendezvous in Pennsylvania, first held in 1999.",
+      "year": 1952,
+      "image": "img/chainsaw-owl.jpg",
+      "source": {
+        "title": "Wikipedia: Chainsaw carving",
+        "url": "https://en.wikipedia.org/wiki/Chainsaw_carving"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "power-tools-17",
+      "kind": "word",
+      "title": "Dime-tip and konepuukko",
+      "text": "Carving bars have tiny noses about 25 mm across, sold as quarter-, nickel- or dime-tipped bars after the size of the coin. In Finland the carving saw is called 'konepuukko', a 'mechanical puukko' knife.",
+      "image": "img/chainsaw-carvings-monheim.jpg",
+      "source": {
+        "title": "Wikipedia: Chainsaw carving",
+        "url": "https://en.wikipedia.org/wiki/Chainsaw_carving"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "power-tools-18",
+      "kind": "fact",
+      "title": "Chainsawing a river",
+      "text": "For Harbin's ice festival, hundreds of workers on the frozen Songhua River chainsaw ice into blocks about 80 x 40 x 120 cm where it is around 40 cm thick; up to 100,000 cubic metres can be hauled to the park in three weeks.",
+      "value": 100000,
+      "unit": "m³",
+      "image": "img/ice-chainsaw-army.jpg",
+      "source": {
+        "title": "China Daily: In Heilongjiang, river ice takes center stage",
+        "url": "https://www.chinadaily.com.cn/a/202212/08/WS6391a3eca31057c47eba3687.html"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "power-tools-19",
+      "kind": "word",
+      "title": "The 'flex'",
+      "text": "The high-speed angle grinder was invented in 1954 by Ackermann + Schmitt of Steinheim an der Murr. Its flexible shaft gave the tool its nickname in German and Dutch, 'flex', and the company renamed itself FLEX.",
+      "year": 1954,
+      "image": "img/grinder-sparks.jpg",
+      "source": {
+        "title": "Wikipedia: Angle grinder",
+        "url": "https://en.wikipedia.org/wiki/Angle_grinder"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "power-tools-20",
+      "kind": "word",
+      "title": "Rälläkkä and bolgarka",
+      "text": "Finns call the angle grinder 'rälläkkä', an onomatopoeia for its cutting scream. Russians call it 'bolgarka' ('the Bulgarian') because the first units in the USSR were made in Bulgaria. Unloaded, NIOSH measured them at 91 to 103 dBA.",
+      "source": {
+        "title": "Wikipedia: Angle grinder",
+        "url": "https://en.wikipedia.org/wiki/Angle_grinder"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "power-tools-21",
+      "kind": "oddity",
+      "title": "Sparks from the costume",
+      "text": "Angle-grinding performers wear costumes with steel plates on the arms and crotch and grind them in time to music, throwing huge sprays of sparks that can be aimed in any direction, including, in one signature bit, out of the performer's behind.",
+      "source": {
+        "title": "Music Theatre Australia: Angle Grinding",
+        "url": "https://musictheatreaustralia.com.au/entertainer/angle-grinding/"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "power-tools-22",
+      "kind": "fact",
+      "title": "Drilling through the stage",
+      "text": "West Berlin band Einstürzende Neubauten ('Collapsing New Buildings') made instruments from scrap and building tools. At the ICA in London in 1984, the venue halted their 'Concerto for Voices and Machinery' after about 20 minutes when they began digging through the stage with drills and jackhammers.",
+      "year": 1984,
+      "source": {
+        "title": "Wikipedia: Einstürzende Neubauten",
+        "url": "https://en.wikipedia.org/wiki/Einst%C3%BCrzende_Neubauten"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "power-tools-23",
+      "kind": "stat",
+      "title": "A drill into the shin in 3.9 seconds",
+      "text": "The EZ-IO is a battery-powered driver that spins a hollow needle into bone marrow (shin or upper arm) when veins can't be found. In a Singapore emergency department, residents averaged 3.9 s per insertion and all 35 insertions succeeded.",
+      "value": 3.9,
+      "unit": "s",
+      "source": {
+        "title": "PMC (2009): Intraosseous access with the EZ-IO in an adult emergency department",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760700"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "power-tools-24",
+      "kind": "fact",
+      "title": "The multitool began as a cast cutter",
+      "text": "Fein built the first oscillating power tool in 1967 as a saw for cutting off plaster casts: its blade vibrates through hard plaster without cutting the skin underneath. It grew into the MultiMaster multitool.",
+      "year": 1967,
+      "source": {
+        "title": "Wikipedia: Oscillating tool",
+        "url": "https://en.wikipedia.org/wiki/Oscillating_tool"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "power-tools-25",
+      "kind": "fact",
+      "title": "Razor sharpener to rotary tool",
+      "text": "Albert J. Dremel founded his company in Racine, Wisconsin, in 1932 to make electric razor-blade sharpeners, then in 1935 launched the first handheld high-speed rotary tool, the Moto-Tool. Wikipedia notes it was 'reportedly used' during development of the first atomic bomb.",
+      "year": 1935,
+      "source": {
+        "title": "Wikipedia: Dremel",
+        "url": "https://en.wikipedia.org/wiki/Dremel"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "power-tools-26",
+      "kind": "word",
+      "title": "Sawzall",
+      "text": "Milwaukee Electric Tool made the first reciprocating saw in 1951 under the name 'Sawzall', now the generic US word for the tool. Other names include 'hognose', 'recip saw' and 'sawsaw'.",
+      "year": 1951,
+      "source": {
+        "title": "Wikipedia: Reciprocating saw",
+        "url": "https://en.wikipedia.org/wiki/Reciprocating_saw"
+      },
+      "weirdness": 0.5
+    },
+    {
+      "id": "power-tools-27",
+      "kind": "word",
+      "title": "The jigsaw puzzle was never cut by a jigsaw",
+      "text": "John Spilsbury made the first commercial puzzles around 1760 by cutting maps with a marquetry saw. The name 'jigsaw puzzle' (from 1906) came after fretsaws took over around 1880, so it is a misnomer. The record puzzle had 551,232 pieces.",
+      "year": 1760,
+      "source": {
+        "title": "Wikipedia: Jigsaw puzzle",
+        "url": "https://en.wikipedia.org/wiki/Jigsaw_puzzle"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "power-tools-28",
+      "kind": "stat",
+      "title": "Banned for noise since 1975",
+      "text": "Carmel-by-the-Sea, California banned leaf blowers in 1975 as a noise nuisance. A 2011 study found 30 minutes with a leaf blower emits non-methane hydrocarbons comparable to driving a Ford F-150 from Texas to Alaska.",
+      "year": 1975,
+      "source": {
+        "title": "Wikipedia: Leaf blower",
+        "url": "https://en.wikipedia.org/wiki/Leaf_blower"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "power-tools-29",
+      "kind": "oddity",
+      "title": "A motorbike powered by your drill",
+      "text": "Marv Wachendorf, stuck with 150 small bikes after facing $86,000 in liability insurance, fitted them with his DPX drive so a single cordless drill can power one. Newer drills don't cut out at high torque, so the bike can pop a wheelie.",
+      "value": 86000,
+      "unit": "USD",
+      "source": {
+        "title": "ASME: Make Way for Drill-Powered Bikes",
+        "url": "https://www.asme.org/topics-resources/content/make-way-for-drillpowered-bikes"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "power-tools-30",
+      "kind": "stat",
+      "title": "From 2,000 to 250,000 rpm",
+      "text": "The average belt-driven dental handpiece turned about 2,000 rpm in 1938. The 1958 Borden Airotor air turbine hit 250,000 rpm, a 125-fold jump in twenty years, though it slowed to about 150,000 under load.",
+      "value": 250000,
+      "unit": "rpm",
+      "source": {
+        "title": "Pacific Dental Museum: A dynamic decade, speeding up the handpiece",
+        "url": "https://dentalmuseum.pacific.edu/a-dynamic-decade-speeding-up-the-handpiece/"
+      },
+      "weirdness": 0.6
+    }
+  ],
+  "datasets": [
+    {
+      "id": "power-tools-ds1",
+      "title": "Dental handpiece speeds, 1938-2015",
+      "unit": "rpm",
+      "points": [
+        {
+          "label": "1938 belt-driven average",
+          "value": 2000
+        },
+        {
+          "label": "1950 Midwest belt-driven",
+          "value": 6500
+        },
+        {
+          "label": "1953 Turbo-Jet water turbine",
+          "value": 60000
+        },
+        {
+          "label": "1955 Page-Chayes",
+          "value": 100000
+        },
+        {
+          "label": "1957 vacuum turbine (experimental)",
+          "value": 300000
+        },
+        {
+          "label": "1958 Borden Airotor",
+          "value": 250000
+        },
+        {
+          "label": "1960 cord-arm handpieces",
+          "value": 180000
+        },
+        {
+          "label": "2015 StarDental 430SWL (max)",
+          "value": 450000
+        },
+        {
+          "label": "2015 KaVo electric",
+          "value": 200000
+        }
+      ],
+      "source": {
+        "title": "Pacific Dental Museum: A dynamic decade, speeding up the handpiece",
+        "url": "https://dentalmuseum.pacific.edu/a-dynamic-decade-speeding-up-the-handpiece/"
+      }
+    },
+    {
+      "id": "power-tools-ds2",
+      "title": "How loud is it? NIOSH noise levels",
+      "unit": "dB",
+      "points": [
+        {
+          "label": "Pneumatic precision drill",
+          "value": 119
+        },
+        {
+          "label": "Hammer drill",
+          "value": 114
+        },
+        {
+          "label": "Chain saw",
+          "value": 110
+        },
+        {
+          "label": "Spray painter",
+          "value": 105
+        },
+        {
+          "label": "Hand drill",
+          "value": 98
+        },
+        {
+          "label": "NIOSH exposure limit",
+          "value": 85
+        },
+        {
+          "label": "Normal conversation",
+          "value": 60
+        },
+        {
+          "label": "Whisper",
+          "value": 30
+        }
+      ],
+      "source": {
+        "title": "NIOSH/CPWR: Noise levels by decibels (2015)",
+        "url": "https://stacks.cdc.gov/view/cdc/78630"
+      }
+    },
+    {
+      "id": "power-tools-ds3",
+      "title": "Jigsaw puzzle piece counts, from standard to record",
+      "unit": "pieces",
+      "points": [
+        {
+          "label": "Typical '500' puzzle (27x19)",
+          "value": 513
+        },
+        {
+          "label": "Typical '1,000' puzzle (38x27)",
+          "value": 1026
+        },
+        {
+          "label": "Largest-area puzzle, Dubai 2018",
+          "value": 12320
+        },
+        {
+          "label": "Largest commercial puzzle, 2022",
+          "value": 60000
+        },
+        {
+          "label": "Most pieces, Ho Chi Minh City 2011",
+          "value": 551232
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Jigsaw puzzle",
+        "url": "https://en.wikipedia.org/wiki/Jigsaw_puzzle"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/apollo15-scott-drill.jpg",
+      "caption": "Dave Scott carrying the Apollo Lunar Surface Drill, Apollo 15, 1 August 1971",
+      "author": "NASA Johnson Space Center",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Astronaut_David_Scott_using_Apollo_Lunar_Surface_Drill_during_second_EVA_(S71-41501).jpg"
+    },
+    {
+      "file": "img/alsd-core-stem.jpg",
+      "caption": "Titanium core stem, carbide bore tool and sample container for the Apollo Lunar Surface Drill",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_Lunar_Surface_Drill_Titanium_Lunar_Core_Stem,_Carbide_Auger_Bore_Tool,_and_Sample_Container_(50207614488).jpg"
+    },
+    {
+      "file": "img/heine-osteotome.jpg",
+      "caption": "Bernhard Heine's chain osteotome",
+      "author": "Sabine Salfer",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bernhard_Heine%27s_Osteotome.jpg"
+    },
+    {
+      "file": "img/fein-drill-1895.jpg",
+      "caption": "Replica of the first handheld electric drill, C. & E. Fein, Stuttgart, 1895 (Technoseum Mannheim)",
+      "author": "Torana",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fein-Bohrmaschine_1895_-_1.jpg"
+    },
+    {
+      "file": "img/chainsaw-owl.jpg",
+      "caption": "Chainsaw-carved owl by Norbert Varga, Zichyújfalu, Hungary, 2024",
+      "author": "Oruwachichin",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chainsaw_carving_owl,_Zichy%C3%BAjfalu_01.jpg"
+    },
+    {
+      "file": "img/chainsaw-carvings-monheim.jpg",
+      "caption": "Chainsaw carvings in the forest north of Monheim, Bavaria, 2025",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chainsaw_carvings_in_the_forest_north_of_Monheim,_Bavaria,_May_2025_06.jpg"
+    },
+    {
+      "file": "img/ice-sculptor-london.jpg",
+      "caption": "Ice sculptor at the London Ice Sculpting Festival, Canary Wharf, 2014",
+      "author": "Adrian Snood",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_Sculptor_at_the_London_Ice_Sculpting_Festival,_Canary_Wharf.jpg"
+    },
+    {
+      "file": "img/ice-chainsaw-army.jpg",
+      "caption": "US Army Reserve cook cutting a block of ice with a chainsaw at an ice sculpting competition, 2015",
+      "author": "Capt. Rachel Morgan (US Army)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Army_Reserve_team_earns_bronze_in_ice_sculpting_150311-A-AA999-002.jpg"
+    },
+    {
+      "file": "img/grinder-sparks.jpg",
+      "caption": "Sparks flying from a Makita 9557NB angle grinder",
+      "author": "Mark Hunter",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Let_the_Sparks_Fly_-_Makita_9557NB_Angle_Grinder_(4070962245).jpg"
+    }
+  ]
+}

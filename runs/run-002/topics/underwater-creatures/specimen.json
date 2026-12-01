@@ -1,0 +1,707 @@
+{
+  "topic": "Underwater creatures",
+  "slug": "underwater-creatures",
+  "tagline": "A shark that may be older than the United States drifts past a snail in iron armour while a male anglerfish quietly dissolves into his wife.",
+  "summary": "The deep sea runs on strange bargains. Male anglerfish fuse into females and share their blood, which some species manage by giving up chunks of their adaptive immune system. Osedax worms keep up to 100 dwarf husbands in a tube while dissolving whale bones with acid, and a single fallen whale can feed a community for up to a century. At the vents, mouthless tubeworms grow 1.5 m in two years on bacterial chemistry, and a snail wears iron-sulphide armour.\n\nMost deep-sea animal groups make their own light, and many do odd things with it: the vampire squid sneezes clouds of glowing mucus, a siphonophore lures prey with red light, and octopus skin reacts to blue light by itself. Time stretches too. Greenland sharks may pass 390 years, a glass sponge 11,000.\n\nHumans have always filled the gaps with monsters: Olaus Magnus's crowded 1539 sea, krakens mistaken for islands, the Gloucester sea serpent and the 1997 Bloop, which turned out to be ice.",
+  "style": {
+    "palette": [
+      "#02060F",
+      "#0A1F3D",
+      "#2EF2E0",
+      "#3A7BFF",
+      "#8B0A1A",
+      "#E8A33A",
+      "#C9F6FF"
+    ],
+    "materials": [
+      "gelatinous mesoglea",
+      "translucent glass-sponge silica",
+      "iron-sulphide armour",
+      "bioluminescent mucus",
+      "whale bone"
+    ],
+    "textures": [
+      "chromatophore speckle",
+      "photophore dots",
+      "spiny cirri",
+      "bacterial fleece",
+      "marine-snow drift",
+      "Haeckel filigree"
+    ],
+    "motion": "drift",
+    "motionNotes": "near-weightless drift at Greenland-shark pace with slow bell-pulses down a siphonophore chain; long stillness broken by one mantis-shrimp snap",
+    "primitive": "ribbon",
+    "geometryNotes": "siphonophore strings of repeated zooids coiling into a 46 m spiral; webbed cloak arms that fold back inside-out; tubeworm plumes rising from vents; a whale skeleton as a reef",
+    "speed": 0.15,
+    "roughness": 0.35,
+    "glow": 0.85,
+    "density": 0.45,
+    "sound": {
+      "character": "deep 52 Hz whale tone, sparse sonar pings, a minute-long rising bloop sweep, wet crackle of cavitation",
+      "baseFreqHz": 52,
+      "waveform": "sine",
+      "noise": 0.25,
+      "rhythm": "sparse",
+      "tempoBpm": 30
+    },
+    "keywords": [
+      "abyssal",
+      "bioluminescence",
+      "photophore",
+      "esca",
+      "zooid",
+      "chromatophore",
+      "marine snow",
+      "hadal",
+      "whale fall",
+      "cavitation",
+      "trophosome",
+      "kraken",
+      "bloop",
+      "parabiosis"
+    ],
+    "wishlist": [
+      {
+        "idea": "Glowing lure (esca) at the tip of each limb that pulses cyan; tiny fused 'male' nodules bud permanently onto larger limbs when two specimens touch",
+        "basedOn": "underwater-creatures-01"
+      },
+      {
+        "idea": "Chromatophore skin: surface covered in small pigment discs that dilate and shrink in travelling waves, triggered when blue light (about 480 nm) hits them",
+        "basedOn": "underwater-creatures-19"
+      },
+      {
+        "idea": "Marine snow: slow-falling white particles throughout the scene, drifting downward and settling on surfaces",
+        "basedOn": "underwater-creatures-28"
+      },
+      {
+        "idea": "Pineapple defence: when the camera approaches, limbs fold back over the body, exposing spines and releasing drifting blue mucus orbs that fade over ten seconds",
+        "basedOn": "underwater-creatures-05"
+      },
+      {
+        "idea": "Rare one-minute rising sine sweep (the Bloop) from a far direction, with soft sonar pings whenever a finding is hovered",
+        "basedOn": "underwater-creatures-21"
+      },
+      {
+        "idea": "Cavitation snap: an occasional instant strike with a double hit and a tiny white flash of sonoluminescence",
+        "basedOn": "underwater-creatures-09"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "underwater-creatures-01",
+      "kind": "stat",
+      "title": "The male is a 7 mm afterthought",
+      "text": "Mature males of the anglerfish Photocorynus spiniceps measure 6.2-7.3 mm while the female is 50.5 mm. Early naturalists caught only females and took the attached males for parasites.",
+      "value": 6.2,
+      "unit": "mm",
+      "image": "img/anglerfish-melanocetus.jpg",
+      "source": {
+        "title": "Wikipedia: Anglerfish",
+        "url": "https://en.wikipedia.org/wiki/Anglerfish"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-02",
+      "kind": "oddity",
+      "title": "Love by immune shutdown",
+      "text": "Anglerfishes whose males fuse permanently to females have far fewer MHC genes, and killer T-cell function is blunted or gone; some species lack antibodies. The Max Planck team said the same losses would be fatal immunodeficiency in humans.",
+      "year": 2020,
+      "source": {
+        "title": "Max Planck Society: Immune functions traded in for reproductive success (2020)",
+        "url": "https://www.mpg.de/15212439/0728-immu-110988-immune-functions-traded-in-for-reproductive-success"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "underwater-creatures-03",
+      "kind": "timeline",
+      "title": "A detritivore named 'from hell'",
+      "text": "Vampyroteuthis infernalis was described by Carl Chun in 1903 from the Valdivia Expedition and first filed as an octopus. Its name means vampire squid from hell, yet it eats marine snow, rolled into balls with mucus.",
+      "year": 1903,
+      "image": "img/vampire-squid-chun-1910.jpg",
+      "source": {
+        "title": "Wikipedia: Vampire squid",
+        "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "underwater-creatures-04",
+      "kind": "stat",
+      "title": "Breathing almost nothing",
+      "text": "The vampire squid is the only cephalopod known to live its whole life cycle in the oxygen minimum zone, at oxygen saturation as low as 3%.",
+      "value": 3,
+      "unit": "% oxygen saturation",
+      "source": {
+        "title": "Wikipedia: Vampire squid",
+        "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "underwater-creatures-05",
+      "kind": "oddity",
+      "title": "The pineapple posture and the glowing sneeze",
+      "text": "Disturbed, it turns partly inside-out over its spiny cirri with glowing arm tips held above its head; very agitated, it ejects a sticky cloud of bioluminescent mucus full of blue orbs that can glow for nearly 10 minutes.",
+      "image": "img/vampire-squid-juvenile.jpg",
+      "source": {
+        "title": "Wikipedia: Vampire squid",
+        "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-06",
+      "kind": "stat",
+      "title": "Four centuries of slow swimming",
+      "text": "Radiocarbon dating of eye-lens crystals put the oldest Greenland shark at 392 plus or minus 120 years. They grow about 0.5-1 cm a year and are thought to mature around age 150.",
+      "value": 392,
+      "unit": "years",
+      "image": "img/greenland-shark.jpg",
+      "source": {
+        "title": "Wikipedia: Greenland shark",
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "underwater-creatures-07",
+      "kind": "oddity",
+      "title": "Blind, slow, and full of reindeer",
+      "text": "A copepod, Ommatokoita elongata, latches onto Greenland sharks' eyes and can nearly blind them. Cruising at about 0.34 m/s, they still turn up with polar bear remains and once an entire reindeer in the stomach.",
+      "value": 0.34,
+      "unit": "m/s",
+      "source": {
+        "title": "Wikipedia: Greenland shark",
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-08",
+      "kind": "stat",
+      "title": "A punch from a standing start",
+      "text": "The peacock mantis shrimp strikes at 23 m/s with 10,400 g of acceleration; Gonodactylus smithii has been clocked at 30.6 m/s. Impacts reach about 1,500 newtons.",
+      "value": 23,
+      "unit": "m/s",
+      "source": {
+        "title": "Wikipedia: Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "underwater-creatures-09",
+      "kind": "oddity",
+      "title": "Every punch hits twice and makes light",
+      "text": "The strike is so fast it boils water into cavitation bubbles; their collapse hits the prey a second time and emits light (sonoluminescence).",
+      "source": {
+        "title": "Wikipedia: Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-10",
+      "kind": "stat",
+      "title": "Sixteen kinds of seeing",
+      "text": "Mantis shrimp have 12-16 photoreceptor types versus our handful, see from 300 nm ultraviolet to 720 nm far-red, and each eye alone has trinocular depth perception. Six species detect circularly polarised light.",
+      "value": 16,
+      "unit": "photoreceptor types",
+      "image": "img/mantis-shrimp-eyes.jpg",
+      "source": {
+        "title": "Wikipedia: Mantis shrimp",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "underwater-creatures-11",
+      "kind": "fact",
+      "title": "An animal that is a committee",
+      "text": "A siphonophore is a colony of zooids cloned from one fertilised egg, divided into swimming bells, stomachs, floats and reproductive units that act as one body.",
+      "image": "img/haeckel-siphonophore-37.jpg",
+      "source": {
+        "title": "Wikipedia: Siphonophorae",
+        "url": "https://en.wikipedia.org/wiki/Siphonophorae"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "underwater-creatures-12",
+      "kind": "stat",
+      "title": "The 46-metre spiral at Ningaloo",
+      "text": "In 2020 the RV Falkor's ROV filmed an Apolemia siphonophore off Western Australia coiled in a ring estimated at about 150 feet (46 m), 'seemingly the longest animal ever recorded', on a dive trip that turned up up to 30 potential new species.",
+      "value": 46,
+      "unit": "m",
+      "year": 2020,
+      "source": {
+        "title": "EurekAlert! / Schmidt Ocean Institute news release (9 Apr 2020)",
+        "url": "https://www.eurekalert.org/news-releases/784165"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-13",
+      "kind": "oddity",
+      "title": "A red light in the dark",
+      "text": "The siphonophore Erenna sirena was only the second life form found to make red light, after the scaleless dragonfish. Haeckel, who drew siphonophores lavishly, named 46 'new species', some later found not to be siphonophores at all.",
+      "image": "img/haeckel-siphonophore-physophora.jpg",
+      "source": {
+        "title": "Wikipedia: Siphonophorae",
+        "url": "https://en.wikipedia.org/wiki/Siphonophorae"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "underwater-creatures-14",
+      "kind": "timeline",
+      "title": "Found by accident at 1,240 m",
+      "text": "The first whale-fall ecosystem was found in 1987 by Craig Smith's team in the submersible Alvin, in the Catalina Basin. A carcass passes from scavengers (up to 1.5 years) to opportunists (up to 4.5 years) to sulphur-loving bacteria that can feed on bone lipids for 50 to possibly 100 years.",
+      "year": 1987,
+      "image": "img/whale-fall.jpg",
+      "source": {
+        "title": "Wikipedia: Whale fall",
+        "url": "https://en.wikipedia.org/wiki/Whale_fall"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "underwater-creatures-15",
+      "kind": "oddity",
+      "title": "Bone devourers with 100 husbands in a tube",
+      "text": "Osedax ('bone devourer') worms, found in 2002 on a grey whale at 2,893 m, have no mouth or gut, root into bones and dissolve them with acid. Between 50 and 100 microscopic dwarf males live in the tube of a single female, who is over 20,000 times larger.",
+      "year": 2002,
+      "source": {
+        "title": "Wikipedia: Osedax",
+        "url": "https://en.wikipedia.org/wiki/Osedax"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "underwater-creatures-16",
+      "kind": "stat",
+      "title": "A worm with no mouth that grows like a weed",
+      "text": "Giant tubeworms Riftia pachyptila, first met on the Galápagos Rift in 1977, have no mouth, gut or anus and live off sulphur bacteria in a spongy trophosome. Colonisers reached 1.5 m in under two years, the fastest growth known in a marine invertebrate.",
+      "value": 1.5,
+      "unit": "m in under 2 years",
+      "year": 1977,
+      "image": "img/tubeworms-vent.jpg",
+      "source": {
+        "title": "Wikipedia: Riftia pachyptila",
+        "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "underwater-creatures-17",
+      "kind": "object",
+      "title": "The iron-armoured snail",
+      "text": "The scaly-foot gastropod's foot is clad in hundreds of iron-sulphide sclerites (greigite and pyrite), the only living animal known to use the mineral in its skeleton. In 2019 it became the first species listed as Endangered because of deep-sea mining.",
+      "year": 2019,
+      "source": {
+        "title": "Wikipedia: Scaly-foot gastropod",
+        "url": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod"
+      },
+      "weirdness": 0.9
+    },
+    {
+      "id": "underwater-creatures-18",
+      "kind": "oddity",
+      "title": "Breathes through its bottom, rents it out",
+      "text": "Sea cucumbers draw water in through the anus into 'respiratory trees'; pearlfish live inside that cloaca. Under attack, some reef species shoot out sticky Cuvierian tubules, regrown in about 1.5-5 weeks.",
+      "source": {
+        "title": "Wikipedia: Sea cucumber",
+        "url": "https://en.wikipedia.org/wiki/Sea_cucumber"
+      },
+      "weirdness": 0.95
+    },
+    {
+      "id": "underwater-creatures-19",
+      "kind": "fact",
+      "title": "Skin that sees blue",
+      "text": "Isolated skin of the California two-spot octopus expands its chromatophores when lit with blue light, peaking near 480 nm; researchers named it light-activated chromatophore expansion (LACE). Red light did nothing.",
+      "value": 480,
+      "unit": "nm",
+      "source": {
+        "title": "Science News: Octopuses can 'see' with their skin",
+        "url": "https://www.sciencenews.org/article/octopuses-can-see-their-skin"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "underwater-creatures-20",
+      "kind": "stat",
+      "title": "Most of the deep glows",
+      "text": "In the eastern Pacific about 76% of the main taxa of deep-sea animals can make light, and bioluminescence has evolved independently at least 94 times.",
+      "value": 76,
+      "unit": "% of taxa",
+      "source": {
+        "title": "Wikipedia: Bioluminescence",
+        "url": "https://en.wikipedia.org/wiki/Bioluminescence"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "underwater-creatures-21",
+      "kind": "timeline",
+      "title": "The Bloop",
+      "text": "In 1997 NOAA hydrophones caught a loud sound rising in pitch for about a minute near 50°S 100°W, heard over 5,000 km. It was later put down to an icequake, not a monster.",
+      "year": 1997,
+      "source": {
+        "title": "Wikipedia: Bloop",
+        "url": "https://en.wikipedia.org/wiki/Bloop"
+      },
+      "weirdness": 0.85
+    },
+    {
+      "id": "underwater-creatures-22",
+      "kind": "stat",
+      "title": "The 52-hertz whale",
+      "text": "Since 1989, a whale calling at 52 Hz, far above blue whales' 10-39 Hz, has been tracked on declassified US Navy SOSUS hydrophones and nicknamed the world's loneliest whale.",
+      "value": 52,
+      "unit": "Hz",
+      "year": 1989,
+      "source": {
+        "title": "Wikipedia: 52-hertz whale",
+        "url": "https://en.wikipedia.org/wiki/52-hertz_whale"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "underwater-creatures-23",
+      "kind": "timeline",
+      "title": "Carta Marina's monster sea",
+      "text": "Olaus Magnus printed his 1.70 by 1.25 m map of the North in 1539 from nine woodblocks, its sea crowded with whales and monsters. Copies vanished after 1574 until one turned up in Munich in 1886.",
+      "year": 1539,
+      "image": "img/carta-marina.jpg",
+      "source": {
+        "title": "Wikipedia: Carta marina",
+        "url": "https://en.wikipedia.org/wiki/Carta_marina"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "underwater-creatures-24",
+      "kind": "timeline",
+      "title": "The kraken mistaken for islands",
+      "text": "The King's Mirror (c. 1250) describes the hafgufa; Pontoppidan's 1752-53 kraken was sometimes taken for small islands with fish swimming between. In 1861 the French ship Alecton recovered a piece later identified as giant squid.",
+      "year": 1752,
+      "source": {
+        "title": "Wikipedia: Kraken",
+        "url": "https://en.wikipedia.org/wiki/Kraken"
+      },
+      "weirdness": 0.75
+    },
+    {
+      "id": "underwater-creatures-25",
+      "kind": "timeline",
+      "title": "Gloucester sea serpent",
+      "text": "From August 1817 fishermen and townsfolk off Cape Ann reported a 60 ft serpent with a head like a turtle; the Linnaean Society of New England formed a committee to investigate.",
+      "year": 1817,
+      "source": {
+        "title": "Wikipedia: Gloucester sea serpent",
+        "url": "https://en.wikipedia.org/wiki/Gloucester_sea_serpent"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "underwater-creatures-26",
+      "kind": "stat",
+      "title": "The deepest fish on film",
+      "text": "A juvenile Pseudoliparis snailfish was filmed at 8,336 m in the Izu-Ogasawara Trench, likely near the maximum depth any fish can survive.",
+      "value": 8336,
+      "unit": "m",
+      "year": 2023,
+      "source": {
+        "title": "Natural History Museum: Deepest ever fish filmed at 8,336 metres (2023)",
+        "url": "https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"
+      },
+      "weirdness": 0.7
+    },
+    {
+      "id": "underwater-creatures-27",
+      "kind": "word",
+      "title": "Hadal",
+      "text": "Anton Bruun coined 'hadal', after Hades, in 1956 for ocean deeper than 6,000 m; its trenches cover at most about 1% of the seafloor but over 40% of the ocean's depth range.",
+      "year": 1956,
+      "source": {
+        "title": "Wikipedia: Hadal zone",
+        "url": "https://en.wikipedia.org/wiki/Hadal_zone"
+      },
+      "weirdness": 0.6
+    },
+    {
+      "id": "underwater-creatures-28",
+      "kind": "word",
+      "title": "Marine snow",
+      "text": "The drifting fall of dead plankton, faeces and dust that feeds the deep, named (reportedly) by William Beebe from his bathysphere; only about 1% of surface production reaches the seafloor.",
+      "source": {
+        "title": "Wikipedia: Marine snow",
+        "url": "https://en.wikipedia.org/wiki/Marine_snow"
+      },
+      "weirdness": 0.55
+    },
+    {
+      "id": "underwater-creatures-29",
+      "kind": "timeline",
+      "title": "Lured in with a fake jellyfish",
+      "text": "The first photographs of a live giant squid were taken on 30 September 2004. In 2012 a crew finally filmed one by imitating the panicking glow of an Atolla jellyfish. Giant squid eyes reach at least 27 cm.",
+      "year": 2004,
+      "source": {
+        "title": "Wikipedia: Giant squid",
+        "url": "https://en.wikipedia.org/wiki/Giant_squid"
+      },
+      "weirdness": 0.8
+    },
+    {
+      "id": "underwater-creatures-30",
+      "kind": "stat",
+      "title": "An 11,000-year-old sponge",
+      "text": "A deep-sea glass sponge, Monorhaphis chuni, anchored by giant spicules up to 3 m long, was estimated at about 11,000 years old.",
+      "value": 11000,
+      "unit": "years",
+      "source": {
+        "title": "Wikipedia: Monorhaphis chuni",
+        "url": "https://en.wikipedia.org/wiki/Monorhaphis_chuni"
+      },
+      "weirdness": 0.8
+    }
+  ],
+  "datasets": [
+    {
+      "id": "underwater-creatures-ds1",
+      "title": "How deep they go (record or typical depths, metres)",
+      "unit": "m",
+      "points": [
+        {
+          "label": "Sea cucumber Myriotrochus bruuni (deepest record)",
+          "value": 10687
+        },
+        {
+          "label": "Snailfish filmed, Izu-Ogasawara Trench",
+          "value": 8336
+        },
+        {
+          "label": "Osedax first found on grey whale",
+          "value": 2893
+        },
+        {
+          "label": "Scaly-foot snail, Longqi vent",
+          "value": 2780
+        },
+        {
+          "label": "Pompeii worm, East Pacific Rise",
+          "value": 2500
+        },
+        {
+          "label": "Greenland shark deepest sighting",
+          "value": 2200
+        },
+        {
+          "label": "First whale fall, Catalina Basin",
+          "value": 1240
+        },
+        {
+          "label": "Vampire squid (lower typical)",
+          "value": 900
+        },
+        {
+          "label": "Giant squid filmed, Gulf of Mexico 2019",
+          "value": 759
+        },
+        {
+          "label": "Ningaloo siphonophore",
+          "value": 631
+        },
+        {
+          "label": "Colossal squid first filmed 2025",
+          "value": 600
+        }
+      ],
+      "source": {
+        "title": "Compiled from Wikipedia species pages (Sea cucumber, Osedax, Scaly-foot gastropod, Pompeii worm, Greenland shark, Whale fall, Vampire squid, Giant squid, Colossal squid) and NHM 2023",
+        "url": "https://www.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html"
+      }
+    },
+    {
+      "id": "underwater-creatures-ds2",
+      "title": "Deep-time lifespans (years)",
+      "unit": "years",
+      "points": [
+        {
+          "label": "Glass sponge Monorhaphis chuni",
+          "value": 11000
+        },
+        {
+          "label": "Ocean quahog 'Ming'",
+          "value": 507
+        },
+        {
+          "label": "Greenland shark (oldest estimate)",
+          "value": 392
+        },
+        {
+          "label": "Bowhead whale (oldest aged male)",
+          "value": 211
+        },
+        {
+          "label": "Greenland shark age at maturity",
+          "value": 150
+        },
+        {
+          "label": "Vampire squid (hypothesised, over)",
+          "value": 8
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Monorhaphis chuni, Ming (clam), Greenland shark, Bowhead whale, Vampire squid",
+        "url": "https://en.wikipedia.org/wiki/Ming_(clam)"
+      }
+    },
+    {
+      "id": "underwater-creatures-ds3",
+      "title": "Anglerfish sexual dimorphism: male vs female length (mm)",
+      "unit": "mm",
+      "points": [
+        {
+          "label": "Photocorynus spiniceps male",
+          "value": 7.3
+        },
+        {
+          "label": "Photocorynus spiniceps female",
+          "value": 50.5
+        },
+        {
+          "label": "Linophryne arborifera parasitic male",
+          "value": 15
+        },
+        {
+          "label": "Linophryne arborifera female",
+          "value": 77
+        },
+        {
+          "label": "Ceratias holboelli male (max)",
+          "value": 160
+        },
+        {
+          "label": "Ceratias holboelli female (common)",
+          "value": 770
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: Anglerfish",
+        "url": "https://en.wikipedia.org/wiki/Anglerfish"
+      }
+    },
+    {
+      "id": "underwater-creatures-ds4",
+      "title": "Underwater sound and light frequencies",
+      "unit": "Hz / nm",
+      "points": [
+        {
+          "label": "Fin whale call (Hz)",
+          "value": 20
+        },
+        {
+          "label": "Blue whale call, upper (Hz)",
+          "value": 39
+        },
+        {
+          "label": "52-hertz whale (Hz)",
+          "value": 52
+        },
+        {
+          "label": "Octopus skin peak sensitivity (nm)",
+          "value": 480
+        },
+        {
+          "label": "Mantis shrimp vision, UV limit (nm)",
+          "value": 300
+        },
+        {
+          "label": "Mantis shrimp vision, far-red limit (nm)",
+          "value": 720
+        }
+      ],
+      "source": {
+        "title": "Wikipedia: 52-hertz whale; Mantis shrimp; Science News",
+        "url": "https://en.wikipedia.org/wiki/52-hertz_whale"
+      }
+    }
+  ],
+  "images": [
+    {
+      "file": "img/anglerfish-melanocetus.jpg",
+      "caption": "Humpback anglerfish Melanocetus johnsonii, caught by NOAA Ship Delaware II",
+      "author": "Personnel of NOAA Ship DELAWARE II",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melanocetus_johnsonii_by_NOAA.jpg"
+    },
+    {
+      "file": "img/vampire-squid-chun-1910.jpg",
+      "caption": "Vampyroteuthis infernalis as drawn by Carl Chun, 1910",
+      "author": "Carl Chun",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vampyroteuthis_infernalis_Chun_1910.jpg"
+    },
+    {
+      "file": "img/vampire-squid-juvenile.jpg",
+      "caption": "Juvenile vampire squid, Monterey Bay National Marine Sanctuary",
+      "author": "National Marine Sanctuaries (NOAA)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MBNMS_juvenile_vampire_squid_(49041024167).jpg"
+    },
+    {
+      "file": "img/greenland-shark.jpg",
+      "caption": "Greenland shark Somniosus microcephalus seen by Okeanos Explorer",
+      "author": "NOAA Okeanos Explorer Program",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg"
+    },
+    {
+      "file": "img/mantis-shrimp-eyes.jpg",
+      "caption": "Eyes of the peacock mantis shrimp Odontodactylus scyllarus",
+      "author": "Cédric Peneau",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_eyes.jpg"
+    },
+    {
+      "file": "img/haeckel-siphonophore-37.jpg",
+      "caption": "Siphonophorae, Ernst Haeckel, Kunstformen der Natur plate 37",
+      "author": "Ernst Haeckel",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haeckel_Siphonophorae_37.jpg"
+    },
+    {
+      "file": "img/haeckel-siphonophore-physophora.jpg",
+      "caption": "Siphonophorae, Ernst Haeckel, Kunstformen der Natur plate 7",
+      "author": "Ernst Haeckel",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haeckel_Siphonophorae_7.jpg"
+    },
+    {
+      "file": "img/whale-fall.jpg",
+      "caption": "A whale fall on the deep seafloor",
+      "author": "NOAA's Undersea Research Program",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Whale_fall.jpg"
+    },
+    {
+      "file": "img/tubeworms-vent.jpg",
+      "caption": "Hydrothermal vent tubeworms",
+      "author": "C. Van Dover, OAR/National Undersea Research Program; College of William & Mary",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nur04505.jpg"
+    },
+    {
+      "file": "img/carta-marina.jpg",
+      "caption": "Carta Marina, Olaus Magnus, 1539",
+      "author": "Olaus Magnus",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carta_Marina.jpeg"
+    }
+  ]
+}

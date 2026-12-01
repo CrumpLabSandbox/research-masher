@@ -1,0 +1,453 @@
+{
+  "topic": "Ways of modifying school buses",
+  "slug": "school-bus-mods",
+  "tagline": "A yellow box designed by committee in 1939 escapes the school run and becomes a home, a temple on wheels, a greenhouse, an orchid lab and a chrome pop diva named Esmeralda.",
+  "summary": "The American school bus is one of the most standardised objects on Earth: a 1939 conference agreed 44 rules for it, down to a single shade of yellow first called National School Bus Chrome. It is capped at 102 inches wide and 45 feet long, and about half a million of them carry some 27 million children every school day. Then it retires, and the standardisation runs backwards.\n\nIn Guatemala, auctioned buses are driven south, stripped of their district lettering, fitted with truck engines, chrome, lights and roof racks, renamed after women and run as 'camionetas' carrying people, produce and livestock. Ken Kesey bought a 1939 International for $1,250, painted it in primary colours, bolted a washing-machine drum into the roof as a lookout turret and drove it to New York in 1964. Skoolie builders cut the roof off along the windows, jack it up 12 to 25 inches with thousands of rivets, and add solar arrays, composting toilets and the occasional race track painted on the floor.\n\nSchools and cities keep reinventing the same box: a mobile library, an orchid-propagation lab with an autoclave, a garden with solar hydroponics, a dental clinic on an island, a $385,000 shower bus. At Burning Man the rule is that the bus must stop looking like a bus at all.",
+
+  "style": {
+    "palette": ["#F5A500", "#141414", "#C9CED4", "#E4007C", "#00A6D6", "#8B3A1A", "#7BC043"],
+    "materials": ["glossy enamel over sheet steel", "polished chrome", "riveted aluminium panels", "safety glass", "rusted steel"],
+    "textures": ["rows of rivets", "black rub-rail stripes", "hand-lettered names", "airbrushed murals", "flaking yellow over rust", "psychedelic drips"],
+    "motion": "stack",
+    "motionNotes": "Lumbering stop-start convoy. Segments idle and shudder, then hiss to a halt. At each halt the roof jacks upward a notch (roof raise), cargo piles higher on top, and side arms snap out like stop signs before folding flush again. The long limb drifts south slowly while its paint mutates from uniform yellow to candy murals.",
+    "primitive": "segmented",
+    "geometryNotes": "Long boxy segments, each a bus bay with a row of square windows and two black rub rails. Rounded-front cowl at the head (Type C nose), flat rear with an emergency door. Roof can split along the window line and lift on welded posts. Roof racks, ladders, turrets and solar panels sprout on top.",
+    "speed": 0.35,
+    "roughness": 0.45,
+    "glow": 0.35,
+    "density": 0.65,
+    "sound": {
+      "character": "low diesel idle with a lumpy six-cylinder throb, sharp air-brake hiss at each stop, the clack of a stop arm folding out, door seals sighing, distant kids' chatter and a helper shouting destinations",
+      "baseFreqHz": 41,
+      "waveform": "sawtooth",
+      "noise": 0.5,
+      "rhythm": "pulsing",
+      "tempoBpm": 72
+    },
+    "keywords": ["skoolie", "roof raise", "camioneta", "ayudante", "rub rail", "stop arm", "Furthur", "National School Bus Chrome", "kid hack", "short bus", "mutant vehicle", "Type C", "chrome", "roof rack", "composting toilet"],
+    "wishlist": [
+      { "idea": "Each limb segment is a bus bay with a strip of small square windows along both sides and two black rub-rail stripes; warm interior light leaks out of the windows at night.", "basedOn": "school-bus-mods-08" },
+      { "idea": "Roof-raise animation: the top of a segment splits cleanly along the window line and rises on thin welded posts, leaving a bright new band of sheet metal and rivets in the gap.", "basedOn": "school-bus-mods-24" },
+      { "idea": "Roof racks that accumulate clutter over time (crates, sacks, bicycles, a live chicken) piled higher at every stop, wobbling when the limb moves.", "basedOn": "school-bus-mods-20" },
+      { "idea": "Octagonal red stop-sign arms that snap out sideways from the body with an air-brake hiss, plus a wire crossing arm that swings out in front of the head.", "basedOn": "school-bus-mods-11" },
+      { "idea": "Paint mutation along the limb: segments near the root are uniform #F5A500 with black lettering; further out they turn into chrome-trimmed candy murals with women's names lettered across the windshield.", "basedOn": "school-bus-mods-18" },
+      { "idea": "A rotating washing-machine-drum turret on the roof of the lead segment, with a tinny external-intercom sound coming from it.", "basedOn": "school-bus-mods-14" }
+    ]
+  },
+
+  "findings": [
+    {
+      "id": "school-bus-mods-01",
+      "kind": "timeline",
+      "title": "Seven days that standardised the bus",
+      "text": "In April 1939 professor Frank Cyr gathered transportation officials from all 48 states, bus makers and paint experts from DuPont and Pittsburgh Paints at Teachers College for seven days. Funded by a $5,000 Rockefeller grant, they agreed 44 national standards, from aisle width to body colour.",
+      "year": 1939,
+      "source": { "title": "Wikipedia: School bus yellow", "url": "https://en.wikipedia.org/wiki/School_bus_yellow" },
+      "weirdness": 0.3
+    },
+    {
+      "id": "school-bus-mods-02",
+      "kind": "fact",
+      "title": "Paint strips on a wall",
+      "text": "Colour strips were hung on a wall and the delegates narrowed them to three slightly different shades of yellow, since paint could not always be mixed exactly. Cyr, the 'Father of the Yellow School Bus', reportedly thought the winner was more orange than yellow.",
+      "source": { "title": "Wikipedia: Frank W. Cyr", "url": "https://en.wikipedia.org/wiki/Frank_W._Cyr" },
+      "weirdness": 0.45
+    },
+    {
+      "id": "school-bus-mods-03",
+      "kind": "word",
+      "title": "National School Bus Chrome",
+      "text": "The colour was first named 'National School Bus Chrome' because its pigment was lead chromate (chrome yellow), which protected steel well. It is now 'National School Bus Glossy Yellow', Federal Standard 595 colour 13432, roughly hex #F5A500.",
+      "source": { "title": "Wikipedia: School bus yellow", "url": "https://en.wikipedia.org/wiki/School_bus_yellow" },
+      "weirdness": 0.4
+    },
+    {
+      "id": "school-bus-mods-04",
+      "kind": "timeline",
+      "title": "Minnesota Golden Orange",
+      "text": "Minnesota was the last holdout against the national yellow, keeping its own 'Minnesota Golden Orange' buses until it switched in 1974, 35 years after the conference.",
+      "year": 1974,
+      "source": { "title": "Wikipedia: Frank W. Cyr", "url": "https://en.wikipedia.org/wiki/Frank_W._Cyr" },
+      "weirdness": 0.55
+    },
+    {
+      "id": "school-bus-mods-05",
+      "kind": "oddity",
+      "title": "The back door is for the horses",
+      "text": "Before buses there were 'kid hacks', horse- or mule-drawn wagons carrying up to 20 farm children. They loaded from the rear, possibly so as not to frighten the animals in front, and that rear door survives on today's yellow bus as the emergency exit.",
+      "source": { "title": "Wikipedia: Kid hack", "url": "https://en.wikipedia.org/wiki/Kid_hack" },
+      "weirdness": 0.65
+    },
+    {
+      "id": "school-bus-mods-06",
+      "kind": "timeline",
+      "title": "Blue Bird hatched on a Model T",
+      "text": "Wayne Works built a horse-drawn 'school car' for an Ohio district in 1892. The first Blue Bird bus was built by A.L. Luce in 1927 on a Ford Model T chassis.",
+      "year": 1927,
+      "source": { "title": "Wikipedia: School bus", "url": "https://en.wikipedia.org/wiki/School_bus" },
+      "weirdness": 0.3
+    },
+    {
+      "id": "school-bus-mods-07",
+      "kind": "stat",
+      "title": "26.9 million children a day",
+      "text": "In 2015 nearly 484,000 school buses carried 26.9 million children each school day. One school bus replaces about 36 cars.",
+      "value": 484000,
+      "unit": "buses",
+      "source": { "title": "Wikipedia: School bus", "url": "https://en.wikipedia.org/wiki/School_bus" },
+      "weirdness": 0.2
+    },
+    {
+      "id": "school-bus-mods-08",
+      "kind": "stat",
+      "title": "The box has hard edges",
+      "text": "US and Canadian school bus bodies are capped at 102 inches (2.59 m) wide and 45 feet (13.7 m) long. The Type C, the familiar long-nosed bus, makes up about 70% of production; Types A and B are the 'short buses'.",
+      "value": 45,
+      "unit": "ft max length",
+      "source": { "title": "Wikipedia: School bus", "url": "https://en.wikipedia.org/wiki/School_bus" },
+      "weirdness": 0.25
+    },
+    {
+      "id": "school-bus-mods-09",
+      "kind": "oddity",
+      "title": "Dangerous only from the outside",
+      "text": "A school bus is said to be over 70 times safer than going to school by car, and only about 5% of school-bus-related deaths are occupants. Roughly two-thirds of students killed outside the bus are struck by their own bus.",
+      "value": 70,
+      "unit": "times safer than a car",
+      "source": { "title": "Wikipedia: School bus", "url": "https://en.wikipedia.org/wiki/School_bus" },
+      "weirdness": 0.5
+    },
+    {
+      "id": "school-bus-mods-10",
+      "kind": "fact",
+      "title": "Kentucky's eight exits",
+      "text": "Kentucky requires eight emergency exits on its school buses, more than any other state, a rule that followed the 1988 Carrollton bus collision in which 27 people died.",
+      "value": 8,
+      "unit": "emergency exits",
+      "source": { "title": "Wikipedia: School bus", "url": "https://en.wikipedia.org/wiki/School_bus" },
+      "weirdness": 0.35
+    },
+    {
+      "id": "school-bus-mods-11",
+      "kind": "object",
+      "title": "The crossing arm",
+      "text": "A wire or plastic arm swings out from the front bumper when the door opens, forcing children to cross at least 5 feet in front of the bus where the driver can see them. Washington State fitted them to all its buses by 1992 after six-year-old Betsy Anderson was killed in 1990.",
+      "value": 5,
+      "unit": "ft",
+      "source": { "title": "Wikipedia: School bus crossing arm", "url": "https://en.wikipedia.org/wiki/School_bus_crossing_arm" },
+      "weirdness": 0.4
+    },
+    {
+      "id": "school-bus-mods-12",
+      "kind": "stat",
+      "title": "Furthur cost $1,250",
+      "text": "Ken Kesey bought a retired 1939 International Harvester school bus for $1,250 from Andre Hobson of Atherton, California. Its licence plate read MAZ 804. The Pranksters painted it in primary colours, not DayGlo, sometimes repainting within a day.",
+      "value": 1250,
+      "unit": "USD (1964)",
+      "image": "img/furthur-original.jpg",
+      "source": { "title": "Wikipedia: Furthur (bus)", "url": "https://en.wikipedia.org/wiki/Furthur_(bus)" },
+      "weirdness": 0.5
+    },
+    {
+      "id": "school-bus-mods-13",
+      "kind": "word",
+      "title": "Furthur, with two U's",
+      "text": "Roy Sebern painted the destination sign as 'Furthur'. The misspelling was quickly corrected but stuck anyway. Kesey's 1990 bus, built from a 1947 International, says 'Further' on the front and 'Furthur' on the back.",
+      "image": "img/furthur-1990.jpg",
+      "source": { "title": "Wikipedia: Furthur (bus)", "url": "https://en.wikipedia.org/wiki/Furthur_(bus)" },
+      "weirdness": 0.6
+    },
+    {
+      "id": "school-bus-mods-14",
+      "kind": "object",
+      "title": "Washing-machine turret",
+      "text": "Furthur had a railing and seating platform on its roof, plus an observation turret made from a washing machine drum fitted into a hole cut in the roof. It also had an interior and an external intercom.",
+      "source": { "title": "Wikipedia: Furthur (bus)", "url": "https://en.wikipedia.org/wiki/Furthur_(bus)" },
+      "weirdness": 0.8
+    },
+    {
+      "id": "school-bus-mods-15",
+      "kind": "timeline",
+      "title": "Out of the swamp",
+      "text": "Woodstock in 1969 was the original Furthur's last journey. It was gutted, used on Kesey's Oregon farm until at least 1983, then left in a swamp until a tractor dragged it out. In 2026 Zane Kesey announced it would leave Oregon for the first time since 1969 for display in San Francisco from 5 September 2026.",
+      "year": 1969,
+      "source": { "title": "Wikipedia: Furthur (bus)", "url": "https://en.wikipedia.org/wiki/Furthur_(bus)" },
+      "weirdness": 0.55
+    },
+    {
+      "id": "school-bus-mods-16",
+      "kind": "oddity",
+      "title": "The Great Smithsonian Caper",
+      "text": "In a media prank, reporters were led to believe the original bus was being donated to the Smithsonian and rode along with it for about a week. It never was donated.",
+      "source": { "title": "Wikipedia: Furthur (bus)", "url": "https://en.wikipedia.org/wiki/Furthur_(bus)" },
+      "weirdness": 0.7
+    },
+    {
+      "id": "school-bus-mods-17",
+      "kind": "stat",
+      "title": "Ten years or 150,000 miles",
+      "text": "US school buses go to auction at about ten years or 150,000 miles. One Guatemalan bus owner travels to the US every two weeks to buy them for $2,000 to $5,000, then drives them south through Mexico.",
+      "value": 150000,
+      "unit": "miles",
+      "image": "img/chicken-buses-xela.jpg",
+      "source": { "title": "Brooklyn College journalism blog: Old American School Buses Live a Second, Colorful Life in Guatemala", "url": "https://journalism.blog.brooklyn.edu/?p=11150" },
+      "weirdness": 0.4
+    },
+    {
+      "id": "school-bus-mods-18",
+      "kind": "fact",
+      "title": "From schoolmarm to pop diva",
+      "text": "New owners turn each yellow bus 'from stodgy schoolmarm to pop diva' with hot-rod paint and plenty of chrome. Women's names like Carmencita, Esmeralda and Norma replace lettering such as 'Allegheny County Schools'.",
+      "image": "img/chicken-bus-zunil.jpg",
+      "source": { "title": "ITDP: Guatemala's chicken buses", "url": "https://itdp.org/?p=981" },
+      "weirdness": 0.7
+    },
+    {
+      "id": "school-bus-mods-19",
+      "kind": "fact",
+      "title": "The workshops of Ciudad Vieja",
+      "text": "In towns like Ciudad Vieja and San Miguel Dueñas, shops strip the school colours, fit a more powerful truck engine for mountain climbs, and add chrome, lights and a roof rack. One driver calls his paint scheme 'Power Ranger'; another keeps plain yellow and says it costs him riders.",
+      "image": "img/chicken-bus-antigua.jpg",
+      "source": { "title": "Ecoportal: Chicken buses, retired American school buses", "url": "https://www.ecoportal.net/en/chicken-buses-school-retired-american-routes/41349/" },
+      "weirdness": 0.55
+    },
+    {
+      "id": "school-bus-mods-20",
+      "kind": "fact",
+      "title": "The ayudante on the roof",
+      "text": "Each camioneta has one or two young helpers, ayudantes, who collect fares, shout destinations and load suitcases, produce and livestock onto the roof rack, often while the bus is moving. How many people fit in a chicken bus? 'Obviously, one more!'",
+      "image": "img/chicken-on-bus.jpg",
+      "source": { "title": "Amusing Planet: Chicken Buses of Guatemala", "url": "https://www.amusingplanet.com/2012/10/chicken-buses-of-guatemala.html" },
+      "weirdness": 0.65
+    },
+    {
+      "id": "school-bus-mods-21",
+      "kind": "word",
+      "title": "Camioneta, trambilla, Diablo Rojo",
+      "text": "'Chicken bus' is a foreigners' term that some locals find offensive. Locals say camioneta, or trambilla, a hypercorrection of tranvía (tram). In Panama the converted buses were called Diablos Rojos, Red Devils.",
+      "image": "img/diablo-rojo.jpg",
+      "source": { "title": "Wikipedia: Bus transport in Central America", "url": "https://en.wikipedia.org/wiki/Bus_transport_in_Central_America" },
+      "weirdness": 0.5
+    },
+    {
+      "id": "school-bus-mods-22",
+      "kind": "stat",
+      "title": "400 quetzales a week",
+      "text": "Guatemalan bus drivers on thousands of routes paid gangs an average of 400 quetzales (about $51) a week, and more than 500 drivers were killed between 2007 and 2011. Extortion of public transport was estimated at nearly $40 million a year.",
+      "value": 400,
+      "unit": "quetzales per week",
+      "source": { "title": "InSight Crime: Bus Drivers Demand Protection in Guatemala's Most Violent Region", "url": "https://insightcrime.org/news/brief/guatemala-bus-drivers-violence-extortion/" },
+      "weirdness": 0.45
+    },
+    {
+      "id": "school-bus-mods-23",
+      "kind": "word",
+      "title": "Skoolie, and the 'shorty'",
+      "text": "A skoolie is a retired school bus converted into a home. EJ, 20, and her dad turned a short bus named Loki into a raised-roof tiny home with a hidden toilet and shower for $12k, bus included.",
+      "value": 12000,
+      "unit": "USD",
+      "source": { "title": "Tiny House Talk: $12k short bus tiny house build with dad", "url": "https://tinyhousetalk.com/12k-short-bus-tiny-house-build-with-dad/" },
+      "weirdness": 0.35
+    },
+    {
+      "id": "school-bus-mods-24",
+      "kind": "fact",
+      "title": "How to raise a roof",
+      "text": "Most school buses are about six feet tall inside. To raise the roof, builders drill out the rivet rows above and below the windows, crib and jack the roof up evenly, weld in new rib extensions and patch the gap. One couple needed thousands of quarter-inch rivets; DIY can cost about $1,000, a pro about $10,000.",
+      "value": 72,
+      "unit": "inches stock headroom",
+      "image": "img/converted-bus-vegas.jpg",
+      "source": { "title": "Trail and Summit: How do you raise the roof of a skoolie?", "url": "https://trailandsummit.com/how-do-you-raise-the-roof-of-a-skoolie/" },
+      "weirdness": 0.45
+    },
+    {
+      "id": "school-bus-mods-25",
+      "kind": "stat",
+      "title": "A family of five, 3.6 kW on the roof",
+      "text": "A family converted a 40-foot 2003 Blue Bird with a 16-inch roof raise, 18 solar panels totalling about 3.6 kW, a 1,200Ah battery bank and a composting toilet. The bus cost $18,000, the conversion $60,000 and the off-grid power $16,000, about $94,000 over two and a half years.",
+      "value": 94000,
+      "unit": "USD",
+      "image": "img/skoolie-livin.jpg",
+      "source": { "title": "autoevolution: DIY family skoolie with 16-inch roof raise", "url": "https://www.autoevolution.com/news/this-remarkable-diy-family-skoolie-has-a-16-inch-roof-raise-a-full-kitchen-and-an-angled-bathroom-276374.html" },
+      "weirdness": 0.3
+    },
+    {
+      "id": "school-bus-mods-26",
+      "kind": "oddity",
+      "title": "A race track on the floor",
+      "text": "One 2007 International was cut and raised 18 inches, given a house door in place of the folding bus door, a 100-gallon fresh water tank, a roof deck and a toy race-track layout painted directly onto the floor between the couches.",
+      "source": { "title": "Motor1: Raised-roof school bus camper has a race track painted on the floor", "url": "https://www.motor1.com/news/718260/custom-school-bus-camper-conversion/" },
+      "weirdness": 0.7
+    },
+    {
+      "id": "school-bus-mods-27",
+      "kind": "stat",
+      "title": "$169,000 Blue Bird",
+      "text": "A 35-foot 1994 Blue Bird TC2000 with a 20-inch roof raise, 2,700 W of bifacial solar, a 460Ah lithium bank, a Nature's Head composting toilet and a Cummins 5.9L 12-valve diesel was listed for $169,000, cash only.",
+      "value": 169000,
+      "unit": "USD",
+      "source": { "title": "Tiny House Talk: Off-grid luxury skoolie, roof raise, solar, Cummins", "url": "https://tinyhousetalk.com/off-grid-luxury-skoolie-roof-raise-solar-cummins/" },
+      "weirdness": 0.3
+    },
+    {
+      "id": "school-bus-mods-28",
+      "kind": "fact",
+      "title": "It must stop looking like a bus",
+      "text": "Burning Man's Department of Mutant Vehicles says a vehicle that 'keeps the shape of a bus' may not qualify: it must be unrecognisable as a street vehicle, drive at 5 mph or less, and to drive at night be 'FULLY and RADICALLY illuminated'. Around 1,000 apply each year for about 650 licences.",
+      "value": 5,
+      "unit": "mph speed limit",
+      "image": "img/burning-man-art-car.jpg",
+      "source": { "title": "Burning Man: Mutant Vehicle criteria and licensing", "url": "https://burningman.org/event/participate/mutant-vehicles/mv-criteria-and-licensing/" },
+      "weirdness": 0.75
+    },
+    {
+      "id": "school-bus-mods-29",
+      "kind": "object",
+      "title": "The million-orchid bus",
+      "text": "Miami-Dade schools and Fairchild Tropical Botanic Garden turned a decommissioned yellow bus into a mobile orchid propagation lab with two laminar flow hoods, an autoclave, reverse-osmosis water and solar power. Students sow orchid seeds aboard to help plant 'one million orchids' in trees around 30+ schools.",
+      "source": { "title": "University of Miami School of Architecture: The Million Orchid Project STEMLab", "url": "https://www.arc.miami.edu/academics/design-build/the-million-orchid-project-stemlab.html" },
+      "weirdness": 0.75
+    },
+    {
+      "id": "school-bus-mods-30",
+      "kind": "fact",
+      "title": "Library, food truck, dentist, garden",
+      "text": "Retired buses have become a Cincinnati mobile library (2018), a Texas district food truck, a 35-foot Salt Lake City garden bus with solar-powered hydroponics, and a dental clinic on Hornby Island, BC, that took four years and $60,000 CAD to convert. Brooklyn budgeted $385,000 for a two-stall shower bus for homeless people.",
+      "value": 385000,
+      "unit": "USD (shower bus)",
+      "source": { "title": "Transfinder: Creative school bus reuse projects", "url": "https://www.transfinder.com/resources/from-classroom-to-community" },
+      "weirdness": 0.5
+    }
+  ],
+
+  "datasets": [
+    {
+      "id": "school-bus-mods-ds1",
+      "title": "Skoolie roof raises: inches added in documented builds",
+      "unit": "inches",
+      "points": [
+        { "label": "Okie Nomads bus", "value": 12 },
+        { "label": "2003 Blue Bird family build", "value": 16 },
+        { "label": "2007 International (race-track floor)", "value": 18 },
+        { "label": "1994 Blue Bird TC2000 listing", "value": 20 },
+        { "label": "Couple's 'massive' raise", "value": 25 }
+      ],
+      "source": { "title": "Trail and Summit; autoevolution; Motor1; Tiny House Talk (two articles)", "url": "https://trailandsummit.com/how-do-you-raise-the-roof-of-a-skoolie/" }
+    },
+    {
+      "id": "school-bus-mods-ds2",
+      "title": "Price tags of a school bus's second life",
+      "unit": "USD",
+      "points": [
+        { "label": "Kesey's Furthur, bought 1964", "value": 1250 },
+        { "label": "Used US bus bought for Guatemala (top of range)", "value": 5000 },
+        { "label": "Loki short-bus tiny home, all in", "value": 12000 },
+        { "label": "Professional roof raise", "value": 10000 },
+        { "label": "Family Blue Bird skoolie, all in", "value": 94000 },
+        { "label": "Luxury raised-roof Blue Bird listing", "value": 169000 },
+        { "label": "Brooklyn two-stall shower bus", "value": 385000 }
+      ],
+      "source": { "title": "Wikipedia Furthur; Brooklyn College journalism blog; Tiny House Talk; Trail and Summit; autoevolution; Bklyner", "url": "https://bklyner.com/retrofitted-bus-will-offer-homeless-brooklyn-safe-place-shower" }
+    },
+    {
+      "id": "school-bus-mods-ds3",
+      "title": "North American school bus bodies built, Nov 2014 to Oct 2015",
+      "unit": "buses",
+      "points": [
+        { "label": "Type A (short bus)", "value": 8230 },
+        { "label": "Type C (conventional)", "value": 28640 },
+        { "label": "Type D (transit-style)", "value": 4344 },
+        { "label": "All school bus bodies", "value": 41200 },
+        { "label": "Incl. activity and white buses", "value": 49100 }
+      ],
+      "source": { "title": "School Transportation News: Total school bus body production grows by 5 percent", "url": "https://stnonline.com/news/total-school-bus-body-production-grows-by-5-percent/" }
+    },
+    {
+      "id": "school-bus-mods-ds4",
+      "title": "People killed in attacks on Guatemalan public transport, by reported period",
+      "unit": "deaths",
+      "points": [
+        { "label": "Drivers, 2007-2011", "value": 500 },
+        { "label": "All victims, 2010-2017", "value": 2000 },
+        { "label": "Chiquimula drivers, 2012", "value": 12 },
+        { "label": "Chiquimula drivers, Jan-Apr 2013", "value": 6 },
+        { "label": "All victims, 2018", "value": 200 },
+        { "label": "All victims, first two weeks of 2019", "value": 8 }
+      ],
+      "source": { "title": "InSight Crime: Gang extortion spurs deadly bus attacks in Guatemala (2019) and Bus drivers demand protection (2013)", "url": "https://insightcrime.org/news/analysis/gang-extortion-spurs-deadly-bus-attacks-guatemala/" }
+    }
+  ],
+
+  "images": [
+    {
+      "file": "img/furthur-original.jpg",
+      "caption": "Ken Kesey's original 1939 International bus 'Further'",
+      "author": "Rcarlberg",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Further_(original_bus).jpg"
+    },
+    {
+      "file": "img/furthur-1990.jpg",
+      "caption": "Kesey's second bus 'Further/Furthur' (1947 International) at Bumbershoot, Seattle, 1994",
+      "author": "Joe Mabel",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furthur_01.jpg"
+    },
+    {
+      "file": "img/chicken-buses-xela.jpg",
+      "caption": "Colourful converted buses in Quetzaltenango, Guatemala, 2014",
+      "author": "Christopher William Adach",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_Buses_in_Quetzaltenango_City,_Guatemala,_2014.jpg"
+    },
+    {
+      "file": "img/chicken-bus-antigua.jpg",
+      "caption": "Painted chrome-trimmed bus in Antigua, Guatemala",
+      "author": "Juan Francisco",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antigua_Guatemala_bus_-_Awesome.jpg"
+    },
+    {
+      "file": "img/chicken-bus-zunil.jpg",
+      "caption": "The bus 'Esmeralda' at Zunil, Guatemala, 2011",
+      "author": "Twinkletoes (Wikitravel shared)",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esmeralda_Bus,_Zunil_Guatemala_2011.jpg"
+    },
+    {
+      "file": "img/chicken-on-bus.jpg",
+      "caption": "A man carrying a chicken on a bus in Guatemala City",
+      "author": "Geoff Gallice",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Man_carrying_chicken_riding_on_bus,_Guatemala_City.jpg"
+    },
+    {
+      "file": "img/diablo-rojo.jpg",
+      "caption": "A 'Diablo Rojo' (Red Devil) bus in Panama",
+      "author": "Nico2panama",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diablo_rojo_panama.jpg"
+    },
+    {
+      "file": "img/skoolie-livin.jpg",
+      "caption": "Skoolie Livin's 2000 International 3800 school bus conversion",
+      "author": "Rupshare",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skoolie_Livin_School_Bus_Conversion.jpg"
+    },
+    {
+      "file": "img/converted-bus-vegas.jpg",
+      "caption": "A converted school bus",
+      "author": "Love_Haight from Las Vegas, USA",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Converted_school_bus_(1).jpg"
+    },
+    {
+      "file": "img/burning-man-art-car.jpg",
+      "caption": "Painted school bus with a roof rack of bikes at Burning Man 2013",
+      "author": "BLM Nevada",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burning_Man_2013_Cargo_Cult_(3).jpg"
+    }
+  ]
+}

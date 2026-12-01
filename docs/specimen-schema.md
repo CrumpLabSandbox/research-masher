@@ -40,7 +40,12 @@ The mash pass writes `runs/<run-id>/mash.json`, and `runs/<run-id>/run.json` lis
       "rhythm": "sparse",      // steady | sparse | pulsing | chaotic
       "tempoBpm": 40
     },
-    "keywords": ["viscosity", "basalt", "pahoehoe"]          // 8-15 evocative words
+    "keywords": ["viscosity", "basalt", "pahoehoe"],         // 8-15 evocative words
+    // Free-text ideas for the design pass: visual or sonic features unique to this topic
+    // that the existing motions/primitives can't express (e.g. "bioluminescent lures that
+    // pulse along the limb", "stacked roof racks", "nigiri laid on a lacquer board").
+    // 3-6 concrete ideas, each grounded in a specific finding id.
+    "wishlist": [ { "idea": "...", "basedOn": "lava-flow-07" } ]
   },
 
   "findings": [

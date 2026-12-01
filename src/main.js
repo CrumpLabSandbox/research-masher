@@ -8,6 +8,7 @@ import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { Appendage, Body } from './creature.js';
 import { buildFindingNodes, buildDataFlowers, buildCollisions, buildChimeras, buildClutter, fmt, fmtYear, scaler } from './nodes.js';
 import { MasherAudio } from './audio.js';
+import { buildFeatures, applyEnvironment } from './features/index.js';
 import { fibonacciDirs, col, darkest, escapeHtml as esc } from './util.js';
 
 const $ = s => document.querySelector(s);
@@ -24,7 +25,9 @@ async function loadRun() {
   const specs = (await Promise.all(run.topics.map(slug =>
     getJSON(`${base}topics/${slug}/specimen.json`).then(s => ({ ...s, slug: s.slug || slug })).catch(() => null)))).filter(Boolean);
   const mash = await getJSON(base + 'mash.json').catch(() => null);
-  return { index, runMeta, run, specs, mash, base };
+  // optional design pass: runs/<id>/scene.json (missing = default look)
+  const sceneCfg = await getJSON(base + 'scene.json').catch(() => null);
+  return { index, runMeta, run, specs, mash, base, sceneCfg };
 }
 
 // ---------------- scene ----------------
@@ -64,7 +67,7 @@ addEventListener('resize', () => {
 
 const audio = new MasherAudio();
 const pickables = [];
-let apps = [], body, updaters = [], nodeIndex = new Map(), allNodes = [], collisions, data;
+let apps = [], body, updaters = [], nodeIndex = new Map(), allNodes = [], collisions, data, features = null;
 const lights = [];
 
 function build(d) {
@@ -98,6 +101,13 @@ function build(d) {
   const appsBySlug = new Map(apps.map(a => [a.spec.slug, a]));
   collisions = buildCollisions(mash, nodeIndex, scene, pickables);
   updaters.push(collisions, buildChimeras(mash, appsBySlug, scene, pickables), buildClutter(apps, scene));
+
+  // per-run design pass: environment overrides plus research-driven features
+  if (d.sceneCfg) {
+    applyEnvironment(d.sceneCfg.environment, { scene, bloom, camera, controls });
+    features = buildFeatures(d.sceneCfg, { scene, apps, body, pickables, nodeIndex, audio, bloom });
+    updaters.push(features);
+  }
 }
 
 // ---------------- camera focus / flying ----------------
@@ -157,13 +167,14 @@ function pick() {
   const hit = ray.intersectObjects(pickables, false).find(h => h.object.visible);
   const obj = hit ? hit.object : null;
   if (obj !== hovered) {
-    if (hovered) hovered.scale.multiplyScalar(1 / 1.25);
+    if (hovered && !hovered.userData.noHoverScale) hovered.scale.multiplyScalar(1 / 1.25);
     hovered = obj;
     const tip = $('#tooltip');
     if (obj) {
-      obj.scale.multiplyScalar(1.25);
+      if (!obj.userData.noHoverScale) obj.scale.multiplyScalar(1.25);
       const t = obj.userData.target;
-      const label = t.type === 'finding' ? [t.app.spec.topic + ' · ' + t.finding.kind, t.finding.title]
+      const label = t.feature ? [t.app.spec.topic + ' · ' + t.feature, t.label || t.finding.title]
+        : t.type === 'finding' ? [t.app.spec.topic + ' · ' + t.finding.kind, t.finding.title]
         : t.type === 'dataset' ? [t.app.spec.topic + ' · data', t.dataset.title]
         : t.type === 'collision' ? ['collision', t.collision.title]
         : ['chimera', t.chimera.title];
@@ -171,6 +182,7 @@ function pick() {
       tip.hidden = false;
       canvas.classList.add('hovering');
       audio.blip(t.app || t.A?.app || t.apps?.[0], (t.finding?.title || '').length);
+      features?.emit('hover', t);
     } else { tip.hidden = true; canvas.classList.remove('hovering'); }
   }
 }
@@ -205,6 +217,7 @@ function openTarget(t, obj) {
 }
 
 function openFinding(f, app) {
+  features?.emit('open', { finding: f, app });
   const n = nodeIndex.get(f.id);
   if (n) flyTo(() => n.g.getWorldPosition(new THREE.Vector3()), f.image ? 9 : 7, app);
   const im = f.image ? imgMeta(app.spec, f.image) : null;
@@ -356,8 +369,8 @@ function frame() {
   $('#legend').querySelectorAll('button').forEach(b => b.onclick = () => openTopic(apps[+b.dataset.i]));
   const enter = $('#enter');
   enter.disabled = false;
-  enter.onclick = () => { $('#intro').classList.add('gone'); audio.start(apps); };
+  enter.onclick = () => { $('#intro').classList.add('gone'); audio.start(apps); features?.startAudio(audio); };
   frame();
 })();
 // debug handle for poking at the scene from the console
-window.__masher = { scene, camera, controls, bloom, renderer, get apps() { return apps; } };
+window.__masher = { scene, camera, controls, bloom, renderer, get apps() { return apps; }, get features() { return features; } };

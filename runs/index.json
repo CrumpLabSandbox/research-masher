@@ -1,5 +1,12 @@
 {
   "runs": [
-    { "id": "run-001", "title": "Run 1 · appliances, comics, NYC, dinosaurs, lava, penmanship" }
+    {
+      "id": "run-001",
+      "title": "Run 1 · appliances, comics, NYC, dinosaurs, lava, penmanship"
+    },
+    {
+      "id": "run-002",
+      "title": "Run 2 · space monsters, sea creatures, sushi, bus mods, power tools"
+    }
   ]
 }
